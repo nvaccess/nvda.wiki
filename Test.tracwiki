@@ -1,0 +1,14 @@
+= Test NVDA =
+
+Everyone is welcome to test NVDA and provide feedback! If you are looking for the current production release of NVDA, you can get it from the [http://www.nvaccess.org/download/ NV Access Download page].
+
+== Release Candidate ==
+Just before a stable/production release of NVDA is made, one or more release candidates will be made available for final testing by the public.
+
+[[NVDARc]]
+
+== Snapshots ==
+If you are even more adventurous and want to test upcoming developments very soon after they occur, you can download [wiki:Snapshots development snapshots]. These are builds of NVDA made daily, based on the source code at the time they were built. Because of this, the snapshots may have serious bugs or in some cases not function at all, though of course we do try to minimise this.
+
+== Old Releases ==
+Old releases can be downloaded from [http://sourceforge.net/projects/nvda/files/ SourceForge].

@@ -1,0 +1,27 @@
+= Support with Using NVDA =
+There are many different ways you can get support in using NVDA. This page lists  documentation, email lists, community groups and 3rd party service agencies providing training and support. If you however wish to report bugs, request features or help out with development, please see our [wiki:Development Development page]. To offer support in other ways, please consider making a [http://www.nvaccess.org/wiki/Donate Donation] to NV Access, the organisation that develops NVDA.
+
+On this page:
+[[PageOutline(2)]]
+== Included Documentation ==
+NVDA already comes with a detailed user guide and a useful key command quick reference built right in. You can find these  under Help in the NVDA menu (press NVDA+n when running NVDA or activate the System tray icon). The latest NVDA User Guide and other useful user articles can also be found in our [wiki:Documentation Documentation section] on this website.
+== Official Support email list ==
+NV Access provides an email list where users of NVDA can ask questions related to using NVDA. For more information or to join the list, please visit the [http://lists.nvaccess.org/listinfo/nvda-support NVDA-support email list page].
+== Community Resources ==
+Our [wiki:Community Community page] lists many different community-run websites and email lists specific to particular languages or locations. Check this page out to find a group in your area or language which may be able to help you with using NVDA.
+== Community Addons ==
+You can find [http://addons.nvda-project.org NVDA Community Addons] which provides/extends NVDA's existing functionality.
+Please note that many of these add-ons are not provided by NV Access. While some effort is made to moderate add-ons listed here, NV Access cannot be held responsible for these add-ons, nor is there any guarantee of quality.
+If you would like to submit an add-on for inclusion here or update information for an existing add-on, please email the [http://lists.nvaccess.org/listinfo/nvda-dev NVDA development email list]. Include the name of the add-on, a short description, its author, the current version number, a web site (if any) and a URL from which it can be downloaded. Add-ons will be added at the discretion of the moderators, considering factors such as quality, usefulness and interest from the community. Please be aware that this process may take some time.
+== 3rd Party Training and Support Services ==
+=== Vision Australia Training and Support ===
+Vision Australia offers free phone-based technical support in NVDA through out Australia. Free face to face or distance learning computer training courses specific to NVDA are also available, covering such topics as typing, email, word processing and browsing the web. Please visit the [http://www.visionaustralia.org/info.aspx?page=2494 Vision Australia Adaptive Technology Course Outlines page] or call 1300 84 74 66 for more information.  
+=== Babbage Automation (The Netherlands) ===
+Babbage offers paid support, training courses, and custom scripting for NVDA.
+For more info visit [http://www.babbage.com/ www.babbage.com].
+=== Associated Services for the blind (Philadelphia Pennsylvania, U.S.) === 
+Associated Services for the blind offers training for using NVDA. The cost may be covered by particular state agencies, though in general training is $50.00 per hour.
+More information can be found at [http://www.asb.org www.asb.org].   
+=== The VI Trainer ===
+The VI Trainer, [http://www.VITrainer.com VITrainer.com], offers professional instruction online or by phone, world wide.
+Training is offered at a flat fee, rather than an hourly rate. For example, learning to use NVDA with iTunes costs $100.00 US, whether it takes two or three hours. Training costs may be covered by agencies in each student's area. 

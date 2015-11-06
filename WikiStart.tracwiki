@@ -1,0 +1,17 @@
+= NVDA Community =
+
+Welcome to the NVDA community hub!
+
+NVDA is a free, open source screen reader for Microsoft Windows. It is developed by NV Access in collaboration with a global community of contributors. To learn more about NVDA, download a copy or make a donation, visit the main [http://www.nvaccess.org/ NV Access] website.
+
+== What would you like to do? ==
+* [wiki:Connect Connect with other NVDA users right around the world]
+* [wiki:Guides Access articles, tutorials and demonstrations about NVDA]
+* [wiki:Issues Report a bug or request a feature]
+* [wiki:Test Help test NVDA]
+* [http://addons.nvda-project.org/ Get add-ons to enhance NVDA]
+* [wiki:Translate Translate NVDA into another language]
+* [wiki:Development Get involved with NVDA development]
+
+== [/blog Community News] ==
+[[BlogList(recent=5, max_size=500, format=full, heading_level=3)]]

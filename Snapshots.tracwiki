@@ -1,0 +1,4 @@
+= NVDA Development Snapshots =
+Included here are automatically generated snapshots of the project in its current state of development. This allows for testing of new code, but be warned that this is 'bleeding edge' code. There will very possibly be nasty bugs and broken code, and we will not provide any support for these snapshots. Constructive feedback is nevertheless welcome.
+
+[[NVDASnapshotIndex]]

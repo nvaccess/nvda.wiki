@@ -1,0 +1,72 @@
+{{{
+#!html
+<h1>Goals for the Mozilla Grant of December 2007</h1>
+<p>The following is the exact goals section from the grant aplication that was approved by the Mozilla Foundation in December 2007.</p>
+<h2>1. NVDA Core Development</h2>
+<p>These goals concern developments to the core of NVDA. Thus, they benefit access to all software.</p>
+<ul>
+<li>General core improvements: This includes speed improvements, memory usage optimisation, fixing memory leaks and improvements to user experience.</li>
+<li>Debugging and testing: Improvements to the debugging facilities in NVDA will assist in finding and fixing problems. In addition, an automated testing system needs to be developed to allow for faster discovery of problems and to prevent unnoticed regressions in functionality.</li>
+<li>IAccessible 2 support: IAccessible 2 is an emerging accessibility API that has the potential to vastly improve the accessibility of many applications and is thus very important for NVDA's success. It is already used by a growing amount of important applications, including such applications as Mozilla Firefox, Mozilla Thunderbird and Chatzilla which use Mozilla Gecko / XUL.</li> 
+</ul>
+<h2>2. Braille Output Support</h2>
+<p>Braille is an important medium for blind and vision impaired people. Therefore, the implementation of support for output to refreshable braille displays is an important goal for NVDA. This is a standard, built-in feature of many other popular screen readers. The representation and concepts for braille output are vastly different to those for speech output. Braille output will thus require some significant modifications and additions to the core architecture of NVDA. NVDA should support dynamic output of both contracted and uncontracted braille on various popular refreshable braille displays.
+</p>   
+<h2>3. NVDA Customisation for Applications and Web Pages</h2>
+<p>NVDA already supports customisation for specific applications through the use of application modules. These are modules of code loaded into NVDA that only apply to the application for which they were developed. However, the API and documentation supporting this functionality needs to be expanded. It may also be beneficial to create simpler ways to customise NVDA that do not require the development of code. A similar feature that requires research and possible implementation is the ability to customise NVDA for specific web pages or sites.</p>
+<h2>4. Static Web Support</h2>
+<p>This encompasses access to basic web content using html in many web browsers, though most importantly open-source browsers such as Mozilla Firefox. Goals in this area include:</p>
+<ul>
+<li>Fast, efficient access to basic html content in a flat representation</li>
+<li>support for dynamic updates to a page resultant to JavaScript events</li>
+<li>Synchronicity between the flat representation and the actual controls to provide access to forms, and to facilitate navigation of a page using a hierarchical structure</li>
+</ul>
+<h2>5. Research and Development of New Accessibility Concepts</h2>
+<p>There are some upcoming technologies and standards which aim to facilitate new, innovative concepts in accessibility. These areas are still in the very early phases of development. The NVDA development team will participate in the research and development of these technologies and, if they are successful, eventually implement them in NVDA. These areas include:</p>
+<ul>
+<li>Accessible drag and drop</li>
+<li>Custom accessible widgets</li>
+<li>Mathematics accessibility</li>
+<li>Diagram accessibility</li>
+</ul>
+<h2>6. Web Application Support</h2>
+<p>Resultant to developments and trends in web technology in recent times, there has been an increasing move towards providing rich applications via the web, allowing users to perform tasks on the web which were previously limited to traditional stand-alone desktop applications. The following areas should be researched and potentially implemented:</p>
+<ul>
+<li>ARIA widgets</li>
+<li>Rich text editing in rich internet applications</li>
+<li>Live regions</li>
+<li>ARIA drag and drop</li>
+<li>HTML 5</li>
+</ul>
+<p>Note that much of the accessibility of these web applications will be facilitated by the implementation of the new accessibility concepts discussed above, and thus, their success depends on the outcome of those developments.</p>
+<h2>7. XUL Application Support</h2>
+<p>As well as Firefox, NVDA should ideally support applications written using Mozilla's XUL framework. These applications include:</p>
+<ul>
+<li>Thunderbird</li>
+<li>Komodo</li>
+<li>Songbird</li>
+<li>Miro</li>
+<li>Popular Mozilla extensions; e.g. AdBlock Plus</li>
+</ul>
+<h2>8. Mozilla Accessibility Community Interaction</h2>
+<p>There are many benefits for accessibility in general from interaction between the Mozilla accessibility team and the developers of NVDA. This interaction would include:</p>
+<ul>
+<li>Filing bugs for Mozilla issues</li>
+<li>General interaction with the Mozilla accessibility community</li>
+<li>Involvement in and Contribution to the development of accessibility frameworks and standards</li>
+</ul>
+<h2>9. NVDA Community Development</h2>
+<p>A strong community of both users and contributors is essential to the continued progress and acceleration of any open source project. Thus, it is important to encourage and facilitate the growth of the NVDA community. In order to achieve this, the following resources should be developed, maintained and promoted:</p>
+<ul>
+<li>Development documentation</li>
+<li>Issue database</li>
+<li>Community resources; e.g. mailing lists, wiki, blog, etc.</li>
+</ul>
+<h2>10. Assisting Application Developers to Implement Accessibility</h2>
+<p>In order to increase the body of accessible applications, better encouragement and assistance needs to be provided to application developers. Ways in which this can be achieved include:</p>
+<ul>
+<li>Promoting application accessibility</li>
+<li>Documenting strategies, techniques and examples for implementing optimal accessibility</li>
+<li>Providing tools and consultation to assist application developers in implementing accessibility</li>
+</ul>
+}}}

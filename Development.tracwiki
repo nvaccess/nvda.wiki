@@ -1,0 +1,37 @@
+= NVDA Development =
+
+Here, you can find information and resources related to all aspects of NVDA development.
+
+On this page:
+[[PageOutline(2)]]
+
+== Code contribution ==
+If you are interested in the NVDA source code in order to contribute, you can [/browser browse the source online] or you may fetch a copy of the source. To find out how, read the [wiki:AccessingAndRunningSourceCode accessing and running the source code] page.
+
+Please provide contributions either as a diff or a link to a public Git branch.
+
+All contributions must be attached to or referenced from a Trac ticket specific to that feature or fix.
+
+== Development Documentation ==
+=== NVDA Developer Guide ===
+For people wishing to learn about NVDA development, including the development of components for NVDA, please read the [http://www.nvaccess.org/files/nvda/documentation/developerGuide.html NVDA developer guide]. This guide includes various examples.
+
+=== Other Development Articles ===
+Following is a list of development related articles that currently exist in our Wiki:
+[[ListTagged(DevelopmentArticles)]]
+
+== NVDA API for external applications (NVDA Controller Client) ==
+If you wish for your application to communicate with NVDA in order to speak or braille custom messages, you can make use of the [/nvdaControllerClient/nvdaControllerClient_20100219.7z NVDA controller client 2010-02-19]. Provided in this 7zip archive is A dll with which your application can use to communicate with NVDA. The archive also includes documentation which explains the available functions. 
+
+== Project Workflow ==
+Check out the [/timeline timeline] for recent code, ticket, wiki and other changes.
+
+The [/roadmap roadmap] provides access to information on future NVDA milestones/releases.
+
+== Development email list ==
+For discussion about NVDA development, including questions about translating, contributing code and testing, please join the [http://lists.sourceforge.net/lists/listinfo/nvda-devel nvda-devel eemail list].
+
+For automatic notifications of source code and ticket changes, please join the [http://lists.sourceforge.net/lists/listinfo/nvda-commits nvda-commits eemail list].
+
+== Development News ==
+[[BlogList(category=DevelopmentNews, recent=10, max_size=500, format=full, heading_level=3)]]

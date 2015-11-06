@@ -1,0 +1,48 @@
+= External Bugs =
+
+This page lists bugs, enhancements or tasks regarding external packages that were filed by NVDA developers or are of interest for NVDA.
+
+== Mozilla ==
+
+=== core ===
+ * MozillaBug:414491: Too many accessible events when typing in Firefox3 location bar
+ * MozillaBug:414721: state change to denote deselection of list items gets fired after user requests focus change but before focus change event gets fired 
+ * MozillaBug:423409: All user interaction script events should be exposed as accessible actions
+ * MozillaBug:360510: checkbox table cells in subscribe dialog do not provide checked/unchecked state
+ * MozillaBug:439205: IAccessible2 role exposed as IA2_ROLE_UNKNOWN for child elements in lists styled as tables
+ * MozillaBug:414302: Incorrect selection events in HTML, XUL and ARIA (originally filed because of XUL tabs) 
+ * MozillaBug:466772: No events fired on a combo box when it is closed
+ * MozillaBug:474893: When tabbing, HTML <select> lists should fire a focus event on the selected child
+ * MozillaBug:475869: NODE_CHILD_OF relationship broken for the list inside some combo boxes created with HTML <select>
+
+=== Firefox ===
+ * MozillaBug:470158: Alert accessible event should not be fired for bookmark page dialog
+
+=== Thunderbird ===
+ * MozillaBug:339227: Moving entries between address books using the keyboard (cut/copy/paste cards) 
+ * MozillaBug:370437: Button popup for selecting columns to display (in message list pane) must be keyboard accessible
+
+== µTorrent ==
+ * [http://forum.utorrent.com/viewtopic.php?pid=347985 accessibility: Torrent Contents list, main torrents list]
+
+== Notepad++ ==
+ * [http://sourceforge.net/tracker/index.php?func=detail&atid=612382&aid=2074610&group_id=95717 Bug 2074610]: accessibility: Cannot tab to controls in Preferences dialog
+
+== !VirtualBox ==
+ * VirtualBox:ticket:629: the virtualbox GUI isn't accessible to those using screen readers
+ * VirtualBox:ticket:3588: !WindowFromAccessibleObject() fails for !VirtualBox IAccessible objects
+ * VirtualBox:ticket:3589: Editable text controls are inaccessible using API based accessibility
+ * VirtualBox:ticket:3590: Many lists and trees are inaccessible
+ * VirtualBox:ticket:3591: Tab control in main window does not report the focused tab via accessibility APIs
+ * VirtualBox:ticket:3592: Menus not accessible from keyboard in running machine window
+ * VirtualBox:ticket:13816: Random crashes when NVDA or Narrator are running
+
+== wxWidgets/wxPython ==
+ * [http://trac.wxwidgets.org/ticket/10052 #10052]: bogus timer id assertion in wxTimerProc if timer stopped when it is about to fire
+
+== !WebKit ==
+ * WebKitBug:38882: Implement support for IAccessible2
+
+
+== !TeXstudio ==
+ * [https://sourceforge.net/p/texstudio/feature-requests/795/ Feature Request #795]: Accessibility API / Assistive Technology Support
