@@ -1,6 +1,0 @@
-Changes from rc1 to rc2:
-* NVDA no longer reads the title of browse mode documents twice. (#3446)
-* Fixed a crash in Firefox 3.6. (#3456)
-* Updated translations.
-
-[[NVDAReleaseDownload(2013.1rc2)]]
