@@ -23,7 +23,7 @@ The translation list and status for existing NVDA localizations are provided bel
 Information updated pre 2015.2.
 When 2015.2 is listed in the last updated column, it means that the localization is fully up to date and will be ready for the next release.
 
-|= Language =|= Status =|= Last updated =|
+| Language | Status | Last updated |
 |------------|----------|----------------|
 | af_ZA: Afrikaans | Not complete/out of date, maintainer needed. | Oct 2009 |
 | am: Amharic | Not complete/out of date, maintainer needed. | Jul 2012 |
@@ -77,9 +77,9 @@ When 2015.2 is listed in the last updated column, it means that the localization
 ## New Localization
 Start by subscribing to the translation list above, so that you can get help and advice.
 
-It is recommended that you use our new more automated workflow, which will allow you to focus only on translation. See [#AdvantagesoftheAutomaticWorkflowProcess the automated workflow section] below.
+It is recommended that you use our new more automated workflow, which will allow you to focus only on translation. See [the automated workflow section](#advantages-of-the-automatic-workflow-process ) below.
 
-If you still wish to go through the manual process, then follow the instructions on the TranslatingUsingManualProcess page after first reading [#FilestobeLocalized Files to be Localized] below.
+If you still wish to go through the manual process, then follow the instructions on the [[TranslatingUsingManualProcess]] page after first reading [Files to be Localized](#files-to-be-localized) below.
 
 ## Improving an Existing Localization
 You should contact the existing maintainer of your language, and discuss your suggestions and changes. Together you should be able to agree on the best translation and terms to be used, and the necessary changes can be made.
@@ -91,12 +91,12 @@ If your language is no longer maintained, you can request to be the new maintain
 ## Files to be Localized
 These files are listed in order of importance.
 
-- nvda.po: NVDA's interface messages, see TranslatingTheInterface page for more info.
-- characterDescriptions.dic: names of characters in your language, see TranslatingCharacterDescriptions for more info.
-- symbols.dic: names of symbols and punctuation in your language, see TranslatingSymbols for more information.
-- userGuide.t2t: the User Guide, see TranslatingUserGuide for more information.
-- changes.t2t (optional): a list of changes between releases, see TranslatingChanges for more information.
-- Add-ons (optional): a set of optional features that users can install, see TranslatingAddons for more information.
+- nvda.po: NVDA's interface messages, see [[TranslatingTheInterface]] page for more info.
+- characterDescriptions.dic: names of characters in your language, see [[TranslatingCharacterDescriptions]] for more info.
+- symbols.dic: names of symbols and punctuation in your language, see [[TranslatingSymbols]] for more information.
+- userGuide.t2t: the User Guide, see [[TranslatingUserGuide]] for more information.
+- changes.t2t (optional): a list of changes between releases, see [[TranslatingChanges]] for more information.
+- Add-ons (optional): a set of optional features that users can install, see [[TranslatingAddons]] for more information.
 
 ## Advantages of the Automatic Workflow Process
 - No need of a full NVDA development environment.
@@ -112,7 +112,7 @@ These files are listed in order of importance.
 - Auto generated structure difference between the English and your localized user guide, to quickly spot missing paragraphs, tables and lists.
 - Automatic checking of po files, making sure that there are no mistakes that could cause any runtime errors.
 
-If you want to follow the automatic workflow process, visit the TranslatingUsingAutomaticProcess page.
+If you want to follow the automatic workflow process, visit the [[TranslatingUsingAutomaticProcess]] page.
 
 ## Missing information
 Please feel free to update this or any subsequent page with any tips or hints that you feel may be of use to other translators.

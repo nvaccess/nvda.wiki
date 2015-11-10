@@ -15,7 +15,7 @@ This is the general release workflow. Information for specific community groups 
 * Only bug fixes and translation updates should be committed to the master branch.
 
 ### Release Candidate
-* After the translatable string freeze, the "rc" branch will be created based on the master branch. The master branch will continue with normal [#Development development].
+* After the translatable string freeze, the "rc" branch will be created based on the master branch. The master branch will continue with normal [development](#development).
 * The first release candidate will immediately be released from the rc branch.
 * After this, only major bug fixes should be committed to the rc branch.
 * Subsequent release candidates may be released.
