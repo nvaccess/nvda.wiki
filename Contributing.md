@@ -14,6 +14,21 @@ If this is a minor/trivial change which definitely wouldn't require design, user
 
 If this is your first contribution, you will first need to "fork" the NVDA repository on GitHub.
 
+When you fork the repository, GitHub will create a copy of the master branch. However, this branch will not be updated when the official master branch is updated. To ensure your work is always based on the latest commit in the official master branch, it is recommended that your master branch be linked to the official master branch, rather than the master branch in your GitHub fork. If you have cloned your GitHub fork, you can do this from the command line as follows:
+
+```
+# Add a remote for the NV Access repository.
+git remote add nvaccess https://github.com/nvaccess/nvda.git
+# Fetch the nvaccess branches.
+git fetch nvaccess
+# Switch to the local master branch.
+git checkout master
+# Set the local master to use the nvaccess master as its upstream.
+git branch -u nvaccess/master
+# Update the local master.
+git pull
+```
+
 You should use a separate "topic" branch for each issue.
 All code should usually be based on the latest commit in the official master branch at the time you start the work unless the code is entirely dependent on the code for another issue.
 Branches should *never* be based on the "next" branch.
