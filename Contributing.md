@@ -8,12 +8,14 @@ For anything other than minor bug fixes, please comment on an existing issue or 
 Unrelated changes should be addressed in separate issues.
 Include information about use cases, design, user experience, etc.
 This allows us to discuss these aspects and any other concerns that might arise, thus potentially avoiding a great deal of wasted time.
-Please understand that we very likely will not accept changes that are not discussed first.
+You should generally wait for acceptance of your proposal before you start coding. Please understand that we very likely will not accept changes that are not discussed first.
+
+If this is a minor/trivial change which definitely wouldn't require design, user experience or implementation discussion (e.g. a fix for a typo/obvious coding error or a simple synthesizer/braille display driver), you can just create a pull request rather than using an issue first. However, this should be fairly rare. If in doubt, use an issue first.
 
 If this is your first contribution, you will first need to "fork" the NVDA repository on GitHub.
 
 You should use a separate "topic" branch for each issue.
-All code should usually be based on the latest commit in the master branch at the time you start the work unless the code is entirely dependent on the code for another issue.
+All code should usually be based on the latest commit in the official master branch at the time you start the work unless the code is entirely dependent on the code for another issue.
 Branches should *never* be based on the "next" branch.
 
 If you are adding a feature or changing something that will be noticeable to the user, you should update the User Guide accordingly.
