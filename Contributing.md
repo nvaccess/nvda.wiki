@@ -40,6 +40,14 @@ Code review will then be done on this pull request.
 
 ## Code Style
 
+### Encoding
+* Where Python files contain non-ASCII characters, they should be encoded in UTF-8.
+ * There should be no Unicode BOM at the start of the file, as this unfortunately breaks one of the translation tools we use (xgettext). Instead, include this as the first line of the file (only if the file contains non-ASCII characters):
+  ```
+# -*- coding: UTF-8 -*-
+```
+* Most files should contain CRLF line endings, as this is a Windows project and can't be used on Unix-like operating systems.
+
 ### Indentation
 * Indentation must be done with tabs (one per level), not spaces.
 * When splitting a single statement over multiple lines, just indent one or more additional levels. Don't use vertical alignment; e.g. lining up with the bracket on the previous line.
