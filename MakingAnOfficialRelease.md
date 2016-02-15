@@ -2,11 +2,18 @@
 
 The following instructions are for the release manager and detail how to make an official release.
 
- * If this is rc1, update translations. See [[MergingTranslations]].
+ * If this is rc1, update translations:
+  1. Log into exbi and su to nvdal10n.
+  2. `cd ~/mr/mainNVDACode`
+  3. `mr up`
+  4. `cd ../srt`
+  5. `mr up`
+  6. `mr svn2nvda`
  * If this is rc1, reset the rc branch to master. Otherwise, merge rc into master if necessary.
  * If this is a final release, remove the "dev" suffix from the version in source/versionInfo.py and commit this to the rc branch.
- * Create an annotated tag for the release with a "release-" prefix; e.g. release-2011.1beta1.
- * Build and publish the release. On exbi, su to the nvaccess user and do, for example: `nvdaRelease 2011.1beta1`
+ * Create an annotated tag for the release with a "release-" prefix; e.g. release-2016.1rc1.
+ * This will start an AppVeyor build, so wait for the build to complete. As part of this, the release will be staged.
+ * Publish the staged release. On exbi, su to the nvaccess user and run `nvdaRelease`
  * Make a blog post on www.nvaccess.org, placing it in the Development category but not the News category.
   * Use a previous blog post as a base.
   * If this is not the first pre-release, include a list of changes since the last pre-release.
