@@ -14,7 +14,7 @@ The following instructions are for the release manager and detail how to make an
  * Create an annotated tag for the release with a "release-" prefix; e.g. release-2016.1rc1.
  * This will start an AppVeyor build, so wait for the build to complete. As part of this, the release will be staged.
  * Publish the staged release. On exbi, su to the nvaccess user and run `nvdaRelease`
- * Make a blog post on www.nvaccess.org, placing it in the Development category but not the News category.
+ * If this is an rc, make a blog post on www.nvaccess.org, placing it in the Development category. It should never be placed in the News category.
   * Use a previous blog post as a base.
   * If this is not the first pre-release, include a list of changes since the last pre-release.
  * Spread the word via the nvda-devel and nvda-translations lists and Twitter.
@@ -22,6 +22,6 @@ The following instructions are for the release manager and detail how to make an
 
 If this is a final release:
  * Mark the release milestone as done on GitHub.
- * Make a blog post on www.nvaccess.org in the News and Releases categories.
+ * Make a blog post on www.nvaccess.org in the Releases category.
  * Post on Facebook.
  * Post to the NV Access News email list.
