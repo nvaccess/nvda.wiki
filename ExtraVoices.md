@@ -35,20 +35,6 @@ NVDA supports Microsoft SAPI5 voices. There are many commercial SAPI5 voices ava
 ### Pre-installed voices
 For English versions of Windows XP, Microsoft Sam is already included, and on Windows 7, you have access to the rather popular Microsoft Anna. Non-English versions of Windows may have other voices available.
 
-## SAPI4 compliant voices
-SAPI 4 is an older Microsoft standard for software speech synthesizers.
-The following synthesizers, once installed on your system, can be accessed by selecting Microsoft Speech API version 4 from NVDA's Synthesizer dialog.
-If you can't see the Microsoft Speech API version 4 synthesizer in the Synthesizer dialog, you may need to also install the [SAPI4 runtime](http://activex.microsoft.com/activex/controls/sapi/spchapi.exe) 
-
-### SAPI4 Microsoft Speech Synthesis Engine (Free)
-The rather popular Mike Mary and Sam voices from Microsoft can be downloaded and installed for use with NVDA on any Windows Operating System. Mike and Mary are certainly a good choice for those who are looking for a free but friendly sounding voice.
-[Download SAPI4 Microsoft Synthesis Engine](http://activex.microsoft.com/activex/controls/sapi/msttsl.exe)
-
-### L&H TruVoice (Free)
-TruVoice is another English SAPI4 synthesizer that can be used with NVDA. There are 8 male voices and 2 female voices in this engine.
-
-[Download TruVoice - American English](http://activex.microsoft.com/activex/controls/agent2/tv_enua.exe)
-
 ## Portable voices
 The following speech synthesizers can all be installed in to your NVDA user configuration directory, meaning that they can be carried around with NVDA on a USB key or other storage device where ever you go. The voices will of course also work with an installed copy of NVDA. 
 
