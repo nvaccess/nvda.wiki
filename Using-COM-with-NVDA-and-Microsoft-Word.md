@@ -27,3 +27,39 @@ You will notice (in `winword.cpp`) that there are calls to `_com_dispatch_raw_me
     idisp = tInfo._rangeObj._comobj
     idisp.GetIDsOfNames('hyperlinks')
     # should output: [156]
+
+## _com_dispatch_raw_method and _com_dispatch_raw_propget
+These functions are used by NVDA to perform the method/property calls that we explored above.
+
+Its hard to find any documentation on these functions!
+
+(Adapted from info on a forum: http://www.progtown.com/topic94739-function-comdispatchmethod.html)
+Here is a short description of the functions:
+
+    // Get properties from the object
+    HRESULT __ cdecl _com_dispatch_raw_propget(IDispatch * pDisp, DISPID dispid, VARTYPE vt, void * pResult);
+    
+    // Call a method on the object
+    HRESULT __ cdecl _com_dispatch_raw_method (IDispatch * pDisp, DISPID dispid, WORD w, VARTYPE vt, void * pResult, const wchar_t * szFormat...);
+    
+    // Where:
+    pDisp - IDispatch of the method's object. This seems to be the object on which you wish to call a method, access a property.
+    dispid - The DISPID of the method to call. The ID of the method to call, as returned by `GetIDsOfNames()`
+    w - Always DISPATCH_METHOD.
+    vt - The return type. Must be a Variant type (one of: VT_I4, VT_DISPATCH, VT_BSTR, VT_BOOL, VT_EMPTY, VT_R4 see below)
+    pResult - Pointer to the memory location to place the return value. The type should match the vt param.
+    SzFormat - String where each byte represents the variant type of each of the arguments being passed to the method.
+    ... - var args. The argument(s) to the method, as specified by SzFormat.
+
+vt param:
+* `VT_I4` - pass in address of `int` type as `pResult` (4 bytes)
+* `VT_DISPATCH` - pass in `IDispatchPtr` as `pResult`. Returns a complex data type, which can then be queried further.
+* `VT_BSTR` - Some kind of string type. Pass address of a `BST` as `pResult`
+* `VT_BOOL` - Boolean type.
+* `VT_EMPTY` - no argument??
+* `VT_R4` - Real (floating point) number. (4 bytes)
+
+SzFormat param known values:
+* `L"\x0003"` - one `int`
+* `L"\x0003\x0003` - two `int`s
+* `L"\x0009"` - `IDispatchPtr`
