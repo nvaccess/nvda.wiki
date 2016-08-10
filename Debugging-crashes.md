@@ -5,6 +5,8 @@ For information on how to produce and find crash dumps, please look at the [Log 
 ## Debugging with WinDBG
 ### GetWinDBG
 * Available in the Visual Studio 2015 Community installer
+
+
 ### Configure WinDBG UI
 By default, WinDBG handles its windows such that you can't easily get to the menu bar with the keyboard while in one of the debugger windows. To fix:
 * Open Windbg from the start menu
@@ -12,21 +14,26 @@ By default, WinDBG handles its windows such that you can't easily get to the men
 * Say Yes.
 * Choose File -> Save Workspace.
 * Close windbg
+
+
 ### WinDBG Symbol Paths
 To successfully debug an application, WinDBG requires symbol files for the application. WinDBG needs to know where these can be fetched. This usually only needs to be done once, though it depends on the project:
 * Open Windbg
 * Choose File -> Symbol file Paths...
-* Type in the addresses for both the Microsoft Symbol server and NV Access symbol server. Example:
- > srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
+* Type in the addresses for both the Microsoft Symbol server and NV Access symbol server. Example: srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
 * Press Okay.
 * Choose File -> Save Workspace.
 * Close Windbg
+
+
 ### Viewing the crash dump
 Open the crash dump in windbg, either from Open With in File Explorer, or File -> Open Crash dump from within Windbg.
 Then, you can analyze the crash, using commands such as:
 * Analyze (useful general info about the crash): !analyze -v,
 * Show a clean call stack where the crash occured: .ecxr; kc
 * Show a call stack with source path and line numbers where possible: .ecxr; kp
+
+
 ### Extra notes:
 * Some Windows insider builds do not have their symbols uploaded to the Microsoft symbol server. You may need to download a specific symbols archive from Microsoft if available.
 * Symbols for NVDA snapshots and releases are available on the NV Access symbol server. However, if running from source, or a custom build, then you will need to point Windbg to the PDB files produced by that build.
