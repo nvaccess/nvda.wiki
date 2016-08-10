@@ -4,8 +4,7 @@ For information on how to produce and find crash dumps, please look at the [Log 
 
 ## Debugging with WinDBG
 ### GetWinDBG
-* Available in the Visual Studio 2015 Community installer
-
+You will need to download the Debugging Tools for Windows. Please see instructions at: https://developer.microsoft.com/en-us/windows/hardware/windows-driver-kit
 
 ### Configure WinDBG UI
 By default, WinDBG handles its windows such that you can't easily get to the menu bar with the keyboard while in one of the debugger windows. To fix:
@@ -20,7 +19,10 @@ By default, WinDBG handles its windows such that you can't easily get to the men
 To successfully debug an application, WinDBG requires symbol files for the application. WinDBG needs to know where these can be fetched. This usually only needs to be done once, though it depends on the project:
 * Open Windbg
 * Choose File -> Symbol file Paths...
-* Type in the addresses for both the Microsoft Symbol server and NV Access symbol server. Example: srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
+* Type in the addresses for both the Microsoft Symbol server and NV Access symbol server. Example: > 
+```
+srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
+```
 * Press Okay.
 * Choose File -> Save Workspace.
 * Close Windbg
