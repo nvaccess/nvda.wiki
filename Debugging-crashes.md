@@ -19,10 +19,10 @@ By default, WinDBG handles its windows such that you can't easily get to the men
 To successfully debug an application, WinDBG requires symbol files for the application. WinDBG needs to know where these can be fetched. This usually only needs to be done once, though it depends on the project:
 * Open Windbg
 * Choose File -> Symbol file Paths...
-* Type in the addresses for both the Microsoft Symbol server and NV Access symbol server. Example: > 
-```
-srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
-```
+* Type in the addresses for both the Microsoft Symbol server and NV Access symbol server. Example:
+ ```
+ srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
+ ```
 * Press Okay.
 * Choose File -> Save Workspace.
 * Close Windbg
