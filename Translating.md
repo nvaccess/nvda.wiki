@@ -20,59 +20,61 @@ Translators should ensure their translation is up to date by (UTC 00:00 on 14 Fe
 ## Translation Status
 
 The translation list and status for existing NVDA localizations are provided below. If you would like to improve or would like to work on a new language, please write to NVDA translations email list.
-Information updated pre 2015.2.
-When 2015.2 is listed in the last updated column, it means that the localization is fully up to date and will be ready for the next release.
+Information updated as of August 2016 (2016.3).
+When 2016.3 is listed in the last updated column, it means that the localization is fully up to date and will be ready for the next release. For the purposes of the information below, "up to date" refers to interface translation of at least 95%.
 
 | Language | Status | Last updated |
 |------------|----------|----------------|
 | af_ZA: Afrikaans | Not complete/out of date, maintainer needed. | Oct 2009 |
 | am: Amharic | Not complete/out of date, maintainer needed. | Jul 2012 |
-| an: Aragonese | Up to date. | 2015.2 |
-| ar: Arabic | Up to date. | 2015.2 |
-| bg: Bulgarian | Up to date. | 2015.2 |
-| CA: Catalan | Translation worked on, not complete | May 2015 |
-| cs: Czech | Not complete, intermitant, help needed. | 2015.2 | 
-| da: Danish | Up to date. | 2015.2 | 
-| de: German | Up to date. | 2015.2 | 
-| el: Greek | The nvda interface is up to date. There is work to be done on the user's guide. | 2015.2 |
-| es: Spanish | Up to date. | 2015.2 | 
-| es_CO: Spanish (Columbia) | The nvda interface is up to date. There is work to be done on the user's guide. | 2015.2 |
-| fa: Farsi | Worked on, not complete, help needed. | 2015.2 |
-| fi: Finnish | Up to date. | 2015.2 | 
-| fr: French | Up to date. | 2015.2 | 
-| ga: Gaeilge | worked on, not complete, help needed. | 2015.2 |
-| gl: Galician | Up to date. | 2015.2 | 
-| he: Hebrew | Not complete/out of date, maintainer needed. | Feb 2015 |
-| hi: Hindi | Not complete, intermitant, help needed. | Jan 2015 |
-| hr: Croatian | Up to date. | 2015.2 |
-| hu: Hungarian | Up to date. | 2015.2 |
-| is: Icelandic | Not complete, intermitant, help needed. | Apr 2013 |
-| it: Italian | Up to date. | 2015.2 | 
-| ja: Japanese | Up to date. | 2015.2 | 
+| an: Aragonese | Up to date. | 2016.3 |
+| ar: Arabic | Up to date. | 2016.3 |
+| bg: Bulgarian | Up to date. | 2016.3 |
+| CA: Catalan | Up to date. | 2016.3 |
+| cs: Czech | Up to date. | 2016.3 | 
+| da: Danish | Up to date. | 2016.3 | 
+| de: German | Up to date. | 2016.3 | 
+| el: Greek | The NVDA interface is up to date. There is work to be done on the user's guide. | 2016.3 |
+| es: Spanish | Up to date. | 2016.3 | 
+| es_CO: Spanish (Columbia) | NVDA interface needs updating. There is work to be done on the user's guide. | July 2016 |
+| fa: Farsi | Up to date. | 2016.3 |
+| fi: Finnish | Up to date. | 2016.3 | 
+| fr: French | Up to date. | 2016.3 | 
+| ga: Gaeilge (Ireland) | Update in progress. | 2016.3 |
+| gl: Galician | Up to date. | 2016.3 | 
+| he: Hebrew | Serious issues with NVDA interface translations found that makes it unusable. | August 2016 |
+| hi: Hindi | Not complete, intermittent, help needed. | Jan 2015 |
+| hr: Croatian | Up to date. | 2016.3 |
+| hu: Hungarian | Up to date. | 2016.3 |
+| is: Icelandic | Not complete, intermittent, help needed. | Apr 2013 |
+| it: Italian | Up to date. | 2016.3 | 
+| ja: Japanese | Up to date. | 2016.3 | 
 | ka: Georgian | Not complete/out of date, maintainer needed. | May 2015 |
-| ko: Korean | Up to date | 2015.2 | 
-| nb_NO: Norwegian | Not complete, intermitant, help needed. | Mar 2013 |
-| ne: Nepali  | Interface up to date, Userguide not complete. | 2015.2 | 
-| nl: Dutch | Up to date. | 2015.2 | 
+| kn: Kannada | Out of date, help needed. | Date unknown |
+| ko: Korean | Up to date. | 2016.3 |
+| nb_NO: Norwegian | Out of date. | 2012 |
+| ne: Nepali  | Translator deceased. | 2016 |
+| nl: Dutch | Up to date. | 2016.3 |
 | Pa: Punjabi | Not complete, help needed. | Nov 2014 |
-| pl: Polish | Up to date. | 2015.2 |
-| pt_BR: Portuguese (Brazil) | Up to date. | 2015.2 | 
-| pt_PT: Portuguese (Portugal) | Up to date. | 2015.2 |
-| ro: Romanian | Not complete/out of date, maintainer needed. | Dec 2010 |
-| ru: Russian | Up to date. | 2015.2 |
-| sk: Slovak | Up to date. | 2015.2 | 
-| sl: Slovenian | Not complete. | 2015.2 |
+| pl: Polish | Up to date. | 2016.3 |
+| pt_BR: Portuguese (Brazil) | Up to date. | 2016.3 |
+| pt_PT: Portuguese (Portugal) | Up to date. | 2016.3 |
+| ro: Romanian | Up to date. | 2016.3 |
+| ru: Russian | Up to date. | 2016.3 |
+| sk: Slovak | Up to date. | 20156.3 |
+| sl: Slovenian | Up to date. | 2016.3 |
 | sq: Albanian | Not complete/out of date, maintainer needed. | Jul 2011 |
-| sr: Serbian | Interface Up to date, not complete. | 2015.2 |
+| sr: Serbian | Interface Up to date, not complete. | 2016.3 |
 | sv: Swedish | Not complete/out of date. | May 2015 |
-| ta: Tamil | Up to date. | 2015.2 | 
-| th: Tai | Not complete/out of date, maintainer needed. | Feb 2011 |
-| tr: Turkish | Worked on, not complete. | 2014.3 | 
-| uk: Ukranian | Worked on, not complete. | May 2015 |
+| ta: Tamil | Up to date. | 2016.3 |
+| th: Tai | Out of date. | Feb 2011 |
+| tr: Turkish | Worked on, not complete. | 2016.3 |
+| uk: Ukranian | Up to date. | 2016.3 |
+| ur: Urdu | Incomplete, barely translated. | 2016 |
 | vi: Vietnamese | Not complete/out of date, maintainer needed. | Jul 2011 |
-| zh_CN: Simplified Chinese | Not complete, intermitant, help needed. | Apr 2015 |
-| zh_HK: Traditional Chinese Hong Kong | Interface up to date, intermitant, not complete. | 2013.2 |
-| zh_TW: Traditional Chinese Taiwan | Interface up to date, Not complete, intermitant. | 2015.2 |
+| zh_CN: Simplified Chinese | Up to date using old catalog. | 2016.3 |
+| zh_HK: Traditional Chinese Hong Kong | Interface almost up to date. | 2016.3 |
+| zh_TW: Traditional Chinese Taiwan | Up to date. | 2016.3 |
 
 ## New Localization
 Start by subscribing to the translation list above, so that you can get help and advice.
