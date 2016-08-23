@@ -61,7 +61,7 @@ When 2016.3 is listed in the last updated column, it means that the localization
 | pt_PT: Portuguese (Portugal) | Up to date. | 2016.3 |
 | ro: Romanian | Up to date. | 2016.3 |
 | ru: Russian | Up to date. | 2016.3 |
-| sk: Slovak | Up to date. | 20156.3 |
+| sk: Slovak | Up to date. | 2016.3 |
 | sl: Slovenian | Up to date. | 2016.3 |
 | sq: Albanian | Not complete/out of date, maintainer needed. | Jul 2011 |
 | sr: Serbian | Interface Up to date, not complete. | 2016.3 |
