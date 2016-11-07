@@ -70,3 +70,5 @@ SzFormat param known values:
  * `L"\x0008` - `BSTR`
  * `L"\x4009` - `IDispatch * *`
  * `L"\x4003` - `LONG *`
+
+In order to be sure of the types required by a function, you can search for the function in the `*.tlh` and `*.tli` files that are created via the process documented in the message for commit: [e2aa0cc0d2d](https://github.com/nvaccess/nvda/commit/e2aa0cc0d2d38f6749763ba20dcd67bb36da632b) (on branch: [experiment_useCompiledMSWordInterface](https://github.com/nvaccess/nvda/tree/experiment_useCompiledMSWordInterface))
