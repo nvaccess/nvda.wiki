@@ -63,3 +63,10 @@ SzFormat param known values:
 * `L"\x0003"` - one `int`
 * `L"\x0003\x0003` - two `int`s
 * `L"\x0009"` - `IDispatchPtr`
+* The following values were found by inspecting: https://github.com/svn2github/FDM/blob/master/shdocvw.tli
+ * `L"\x400c` - `VARIANT *`
+ * `L"\x400b` - `VARIANT_BOOL *`
+ * `L"\x000b` - `VARIANT_BOOL`
+ * `L"\x0008` - `BSTR`
+ * `L"\x4009` - `IDispatch * *`
+ * `L"\x4003` - `LONG *`
