@@ -7,8 +7,8 @@ This page provides a rough set of notes on getting started with COM calls via NV
 
 Test the size of this range with:
 
-       tInfo._rangeObj.start
-       tInfo._rangeObj.end
+    tInfo._rangeObj.start
+    tInfo._rangeObj.end
 
 You can modify these and then use `tInfo._rangeObj.text` to see what is in the range.
 
@@ -45,13 +45,18 @@ Here is a short description of the functions:
     // Where:
     pDisp - IDispatch of the method's object. This seems to be the object on which you wish to call a method, access a property.
     dispid - The DISPID of the method to call. The ID of the method to call, as returned by `GetIDsOfNames()`
-    w - Always DISPATCH_METHOD.
+    w - DISPATCH_METHOD or DISPATCH_PROPERTYGET.
     vt - The return type. Must be a Variant type (one of: VT_I4, VT_DISPATCH, VT_BSTR, VT_BOOL, VT_EMPTY, VT_R4 see below)
     pResult - Pointer to the memory location to place the return value. The type should match the vt param.
     SzFormat - String where each byte represents the variant type of each of the arguments being passed to the method.
     ... - var args. The argument(s) to the method, as specified by SzFormat.
 
-vt param:
+### w param
+
+When fetching `range.Information`use `DISPATCH_PROPERTYGET`
+
+### vt param
+
 * `VT_I4` - pass in address of `int` type as `pResult` (4 bytes)
 * `VT_DISPATCH` - pass in `IDispatchPtr` as `pResult`. Returns a complex data type, which can then be queried further.
 * `VT_BSTR` - Some kind of string type. Pass address of a `BST` as `pResult`
@@ -59,7 +64,8 @@ vt param:
 * `VT_EMPTY` - no argument??
 * `VT_R4` - Real (floating point) number. (4 bytes)
 
-SzFormat param known values:
+### SzFormat param known values
+
 * `L"\x0003"` - one `int`
 * `L"\x0003\x0003` - two `int`s
 * `L"\x0009"` - `IDispatchPtr`
