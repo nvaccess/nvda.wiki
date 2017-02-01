@@ -12,6 +12,12 @@ For more information or to try or buy the product, please visit the official [El
 Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NVDA, in several languages. Acapela TTS voices for NVDA is a highly responsive speech synthesizer that provides a seamless navigation experience together with NVDA. Two type of voices are available, the High-Quality voices with a very natural and pleasant sound, and the Colibri voices with a slightly more robotic sound but highly performing and intelligible, particularly at higher speech rates. Acapela TTS voices for NVDA can be purchased online, for each sale a donation of 10 Euros is donated to NV Access to support the NVDA project.
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
+## Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
+This add-on brings the popular Eloquence and Vocalizer voices including
+Lekha and Sangita to NVDA, bundled as a single product. 10% of all sales
+will go towards supporting the development of the NVDA project.
+For more information or to buy the product, please visit [www.saksham.org](http://www.saksham.org).
+
 ## Nuance Vocalizer
 The Vocalizer range of voices from Nuance, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. Whether you use NVDA installed on one computer, or carry it around with you for access at anytime on a USB flash drive, these performant and high-quality voices will be there when you need them. Purchasing Vocalizer from Tiflotecnia or its resellers today gives you access to over 50 different voices covering more than 30 major languages. A minimum of 10 EURO is also donated to NV Access and the NVDA project for each purchase made. 
 
