@@ -10,7 +10,6 @@ The following instructions are for the release manager and detail how to make an
   5. `mr up`
   6. `mr svn2nvda`
  * If this is rc1, reset the rc branch to master. Otherwise, merge rc into master if necessary.
- * If this is a final release, remove the "dev" suffix from the version in source/versionInfo.py and commit this to the rc branch.
  * Create an annotated tag for the release with a "release-" prefix; e.g. release-2016.1rc1.
  * This will start an AppVeyor build, so wait for the build to complete. As part of this, the release will be staged.
  * Publish the staged release. On exbi, su to the nvaccess user and run `nvdaRelease`
