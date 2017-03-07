@@ -3,16 +3,13 @@
 The following information is for NVDA committers and details how to trigger the creation of automated builds that can be tested by users.
 
 ## Continual Snapshots
-Snapshots are automatically built once each day for a predefined list of branches and made available on the [wiki:Snapshots] page. However, if you need to trigger a build, you can do this by using the nvdaSnapshot command from the shell on pebi.nvaccess.org. You may wish to run it with the -v option so you have some idea of its progress.
+Snapshots are automatically built for every commit to the master, next and rc branches. They are then listed on the [Snapshots](http://www.nvda-project.org/snapshots/) page. Generally, we don't build snapshots for other branches, but if this is needed for some reason, you can add another branch to the branches section of appveyor.yml. If you want to see the build log, you can access it on [AppVeyor](https://ci.appveyor.com/project/nvaccess/nvda/history).
 
 ## Try Builds
-You can create one-off builds of any local branch for users to test. This is done by pushing to the NVDA try Git repository. To make this easier, you should first create a Git remote:
+You can create one-off builds of any local branch for users to test. This is done by pushing a branch to the main NVDA repository with a `try-` prefix; e.g. `try-myThing`. For example, you can make a try build called for the current branch as follows:
 
-        git remote add try git.nvaccess.org:/srv/git/nvdaTry.git
-You can then push your working branch to make a try build:
+`git push origin HEAD:try-myThing`
 
-        git push try myWork
-After the build completes in a few minutes, you will be sent an email with the status of the build and, if successful, download URLs. The email address used will be the email address of the last committer, so if you weren't the last committer, you should make an empty commit before pushing:
+The build will take a few minutes to complete. You can see the progress and download the build output on [AppVeyor](https://ci.appveyor.com/project/nvaccess/nvda/history).
 
-        git commit --allow-empty -m "Try"
-Note that branches pushed to the try repository are temporary and are removed as soon as the build is complete, so you still need to push them somewhere else if you want others to be able to access the commits.
+Try branches are not removed automatically, so they should be cleaned up periodically.
