@@ -1,3 +1,5 @@
+# Debugging Crashes
+
 To debug a crash in NVDA, or another application while NVDA was running, you will require a crash dump from the application that crashed.
 
 For information on how to produce and find crash dumps, please look at the [Log Files and Crash dumps](https://github.com/nvaccess/nvda/wiki/LogFilesAndCrashDumps) article. 
@@ -19,9 +21,9 @@ By default, WinDBG handles its windows such that you can't easily get to the men
 To successfully debug an application, WinDBG requires symbol files for the application. WinDBG needs to know where these can be fetched. This usually only needs to be done once, though it depends on the project:
 * Open Windbg
 * Choose File -> Symbol file Paths...
-* Type in the addresses for both the Microsoft Symbol server and NV Access symbol server. Example:
+* Type in a symbol path which includes the addresses for both the Microsoft Symbol server and NV Access symbol server. It is recommended that you also instruct WinDBG to cache symbols locally. For example:
  ```
- srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
+ cache*srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
  ```
 * Press Okay.
 * Choose File -> Save Workspace.
