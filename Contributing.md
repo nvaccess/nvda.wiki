@@ -1,6 +1,6 @@
 # Contributing to NVDA
 
-If you would like to contribute code or documentation to NVDA, please follow these guidelines.
+If you would like to contribute code or documentation to NVDA, please follow these guidelines. You can also make non-code contributions by helping process incoming Github issues. For information on this please see the [triage process](https://github.com/nvaccess/nvda/wiki/Triage-process) and [issue triage help](https://github.com/nvaccess/nvda/wiki/Issue-triage-help) on the wiki.
 
 ## Submitting Changes
 
