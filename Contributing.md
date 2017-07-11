@@ -35,6 +35,8 @@ Branches should *never* be based on the "next" branch.
 
 If you are adding a feature or changing something that will be noticeable to the user, you should update the User Guide accordingly.
 
+For anything touching code, Please run `scons tests` before you open your Pull Request, and make sure all the unit tests pass. If possible for your PR, please consider creating a set of unit tests to test your changes.
+
 When it is time to submit your code, you should open a pull request referring to the original issue.
 Code review will then be done on this pull request.
 
