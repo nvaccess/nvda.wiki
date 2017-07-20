@@ -44,10 +44,11 @@ Code review will then be done on this pull request.
 
 ### Encoding
 * Where Python files contain non-ASCII characters, they should be encoded in UTF-8.
- * There should be no Unicode BOM at the start of the file, as this unfortunately breaks one of the translation tools we use (xgettext). Instead, include this as the first line of the file (only if the file contains non-ASCII characters):
-  ```
-# -*- coding: UTF-8 -*-
-```
+    * There should be no Unicode BOM at the start of the file, as this unfortunately breaks one of the translation tools we use (xgettext). Instead, include this as the first line of the file (only if the file contains non-ASCII characters):
+        ```
+        # -*- coding: UTF-8 -*-
+        ```
+    * This coding comment must also be included if strings in the code (even strings that aren't translatable) contain escape sequences that produce non-ASCII characters; e.g. `"\xff"`. This is particularly relevant for braille display drivers. This is due to a gettext bug; see https://github.com/nvaccess/nvda/issues/2592#issuecomment-155299911.
 * Most files should contain CRLF line endings, as this is a Windows project and can't be used on Unix-like operating systems.
 
 ### Indentation
