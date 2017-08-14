@@ -13,7 +13,7 @@ We differentiate between the priority for bugs (labelled `bug`) and new features
 
 Bugs/regressions are given priorities based on an estimate of their severity, impact and implementation cost:
 
-- `P1` issues are typically crashes or sever errors that should be fixed immediately.
+- `P1` issues are typically crashes or severe errors that should be fixed immediately.
 - `P2` issues should be among the next issues fixed. Try to start on the oldest of these issues.
 - `P3` issues are less likely to get fixed, we hope to get to them "one day". However if something changes (severity/impact/cost) the priority can be reassessed.
 - `P4` issues probably won't be worked on by NV Access, however we will be happy to provide implementation guidance and accept a Pull Request.
