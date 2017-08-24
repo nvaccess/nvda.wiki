@@ -25,9 +25,10 @@ If this is a final release:
     1. Get the milestone id for the new release. The easiest way to do this is to go to https://github.com/nvaccess/nvda/milestones and look at the link URL for the relevant milestone. The number at the end is the id.
     2. On exbi, edit ~nvaccess/data/nvaServer.conf.
     3. In the `[nvdaGithub]` section, change the value of `autoCloseMilestone` to the milestone id obtained in step 1.
+    4. Reload uwsgi so the change takes effect: `sudo systemctl reload uwsgi`
 * Make a blog post on www.nvaccess.org in the Releases category.
 * Post on Facebook.
 * Post to the NV Access News email list.
 * If it hasn't been done already, prepare for the next version (after the one just published) in master:
-    1. In `source/versionInfo.py`, update the `version_year` and/or `version_major` variables for the next version.
+    1. In `source/versionInfo.py`, update the `version_year` and/or `version_major` variables for the next version. If the next version is the first version for that year (e.g. 2018.1), also update `copyrightYears`.
     2. Add a heading for the next version in `user_docs/en/changes.t2t`.
