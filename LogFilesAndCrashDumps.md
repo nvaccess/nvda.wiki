@@ -30,14 +30,34 @@ If an application you are using is crashing and NVDA is the suspected cause, you
 2. Press NVDA+control+z to open the NVDA Python console.
 3. Type the following command exactly as it appears (you will probably want to copy and paste it):
 
- ```
-focus.appModule.dumpOnCrash()
- ```
+    ```
+    focus.appModule.dumpOnCrash()
+    ```
 
 4. Press enter.
 5. The path to the file that will be generated will be presented. If you wish to copy it, you can press f6 to move to the console output.
 
 These dumps will always be placed in the [user temporary folder](#user-temporary-folder) (%temp%). They are named in the form nvda_crash_appName_processId.dmp, where appName is the name of the application's executable file.
+
+### Alternative Way to Get Minidumps for Other Applications
+Sometimes, the method described above (having NVDA generate a minidump when an application crashes) doesn't work; no minidump is generated. Instead, you can configure Windows to collect minidumps when any application crashes. To do this:
+
+For users experienced with the Registry: Create the following (empty) key: `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting\LocalDumps`
+
+More detailed instructions for users who aren't familiar with the registry (though this should generally not be attempted by users without some technical knowledge of Windows):
+
+1. Press Windows+r and type `regedit` to open the Registry Editor.
+2. Move to the following key: `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Windows Error Reporting`
+    - If you're running Windows 10, you can simply paste this into the address bar in the Registry Editor and press enter.
+    - Otherwise, use the tree to locate the key, where the backslashes indicate deeper levels of the tree.
+3. Open the context menu for the `Windows Error Reporting` key and select New -> Key.
+4. Type `LocalDumps` exactly as it appears and press enter.
+
+When an application crashes, it will display the standard Windows application crash dialog. Once that dialog is closed, the crash dump will be placed in `%localappdata%\CrashDumps`.
+
+You should disable this once you have collected the dump you're interested in, as otherwise, dumps will be collected for all future crashes and consume disk space. To disable this, just delete the `LocalDumps` key you created earlier.
+
+See the [Collecting User-Mode Dumps MSDN article](https://msdn.microsoft.com/en-us/library/windows/desktop/bb787181(v=vs.85).aspx) for more information about this functionality.
 
 ### Attaching Minidumps to Issues
 In order to attach a minidump to a GitHub issue, you will need to place it in a zip archive. You can do this by navigating to the minidump file in File Explorer, activating the context menu, selecting Send to and then selecting Compressed (zipped) folder.
