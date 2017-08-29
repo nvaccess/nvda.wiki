@@ -22,9 +22,9 @@ To successfully debug an application, WinDBG requires symbol files for the appli
 * Open Windbg
 * Choose File -> Symbol file Paths...
 * Type in a symbol path which includes the addresses for both the Microsoft Symbol server and NV Access symbol server. It is recommended that you also instruct WinDBG to cache symbols locally. For example:
- ```
- cache*srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
- ```
+    ```
+    cache*;srv*http://msdl.microsoft.com/download/symbols;srv*http://www.nvaccess.org/files/nvda/symbols
+    ```
 * Press Okay.
 * Choose File -> Save Workspace.
 * Close Windbg
