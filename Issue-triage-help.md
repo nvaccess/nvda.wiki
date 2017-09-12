@@ -64,10 +64,11 @@ This in particular can be quite time consuming for NV Access, but would be an ex
 
 ### New features
 
-Typically there would be some kind of description of the requested behaviour.
-Ideally we want to turn this into a use case. If possible we should try to identify any variations on the use case presented.
+Typically there would be some kind of description of the requested behaviour and why a user wants this behaviour.
+To start with we can start with a general use case, and turn this into a set of user stories.
+If possible we should try to identify any variations on the use case presented.
 
-In order to assess the impact of the new feature it's useful to make a note of who the feature benefits, and if we require different behaviour for speech, braille, or visual users?
+In order to assess the impact of the new feature it's useful to make a note of who the feature benefits, and if we require different behaviour for speech, braille, or visual users? This has two parts, how meaningful this feature is to a single individual, and how many individuals this will benefit.
 Finally it may be useful to know if this is solved by other screen readers.
 If so how does it work there?
 
@@ -84,10 +85,10 @@ However, the most important pieces of information for this kind of request are:
 
 Essentially this boils down to:
 
-- What is the use case,
+- What is the use case / user stories,
 - How does it differ from the intended use case of the feature?
 
-## Use cases
+## Use cases / user stories
 There are three things we are trying to define: Who, What, and Why.
 This can often fairly naturally be stated in the following form. As a BLANK (the who), I want to be able to BLANK (the what) so that I can BLANK (the why).
 
@@ -119,5 +120,6 @@ Perhaps once we have this background, a simpler what can be proposed.
 ## Summarise the issue
 It's common that this process of collecting information will result in many comments on the issue.
 As the github issue grows, with more comments, questions, and discussion, it's useful to summarise the issues periodically.
+This helps to condense various back and forth discussions into the final result.
 This will make it easier for someone to quickly pick up the issue and understand it by reading the summary comment.
 This also serves to re-iterate decisions that have been made throughout the discussion and ensure that everyone is on the same page.
