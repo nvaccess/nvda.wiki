@@ -37,3 +37,8 @@ Regarding how to implement things for the new framework:
     * The slave would pass this identifier to the master as part of the speech sequence.
     * The master would wrap this in a callback. When called, the callback would notify the slave that this identifier was reached.
     * The slave would then grab the original callback from the map and call it, thus syncing the cursor, pushing more speech, etc.
+
+## Determine whether NVDA is speaking
+As requested by: Add the ability to determine if NVDA is speaking in NVDA Controller.dll #5638
+
+It should be pretty trivial to add a function to do this now. It can check `speech._manager._curPriQueue`. If it's None, there is no speech in progress.
