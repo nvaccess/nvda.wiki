@@ -3,7 +3,13 @@
 ## Log Files
 When reporting problems, it is often useful to provide an NVDA log file. This file shows what NVDA was doing when the problem occurred. Sometimes, a particular problem is difficult to reproduce or not reproduceable at all on other systems, so the log file can act as a further description or recording of the problem as it happened.
 
-A log file should be attached to a GitHub issue at the same time or after it is created. It is important not to simply paste fragments or entire log files in to an issue comment, as this clutters the issue and may mangle certain information needed from the log. 
+A log file should be attached to a GitHub issue at the same time or after it is created. It is important not to simply paste fragments or entire log files in to an issue comment, as this clutters the issue and may mangle certain information needed from the log.
+
+### Log levels
+
+By default, NVDA's log level is set to `Info`. This means that only informational messages, warning messages and major error messages are logged. This level of logging may be useful for crashes of NVDA or when nothing better is available. However, in order to provide much more detail, you can set NVDA's log level to `Debug` (In General Settings under Preferences in the NVDA menu) before the error occurs. Setting the log level to `Debug` tells NVDA to also log information such as what keys were pressed, what was spoken and other messages to help developers diagnose problems. Although this detail will help a great deal in solving the issue, please be aware that because key presses and spoken messages are logged, the log may contain personal information.
+
+### Collecting the log file
 
 To retrieve a log file to be attached to an issue, after the problem occurs and before closing NVDA, do the following:
 
@@ -12,8 +18,6 @@ To retrieve a log file to be attached to an issue, after the problem occurs and 
 3. Finally, this file you have saved can be attached to an issue on GitHub. It must have the ".txt" extension so that GitHub will allow the attachment.
 
 If you have already closed NVDA or NVDA crashed, you can always find the log file for the last time NVDA was running. For most users, this file can be found in the [user temporary folder](#user-temporary-folder) (%temp%). If you have not started NVDA since it last exited (e.g. you have some sight or are using another screen reader), the file you want is nvda.log. If you have started NVDA since it last exited, the file you want is nvda-old.log. For those running from source, these files are in the source directory. You will need to rename this file so that it has a ".txt" extension at the end in order to attach it to a GitHub issue.
-
-By default, NVDA's log level is set to Info. This means that only informational messages, warning messages and major error messages are logged. This level of logging may be useful for crashes of NVDA or when nothing better is available. However, in order to provide much more detail, you can set NVDA's log level to debug (In General Settings under Preferences in the NVDA menu) before the error occurs. Setting the log level to debug tells NVDA to also log information such as what keys were pressed, what was spoken and other messages to help developers diagnose problems. Although this detail will help a great deal in solving the issue, please be aware that because key presses and spoken messages are logged, the log may contain personal information.
 
 ## Crash Dumps
 This applies to NVDA 2014.1 and later. Earlier versions do not generate crash dumps.
