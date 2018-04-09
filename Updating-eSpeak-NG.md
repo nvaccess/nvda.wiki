@@ -4,7 +4,7 @@ in `<nvda repo root>/include/espeak/src/windows/` can also be considered, howeve
 
 We dont use the auto make files or the visual studio files, we maintain our own method of building espeak. Modifications will need to be made in `<nvda repo root>/nvdaHelper/espeak`
 * `sconscript` for the build process.
-* `config.h` to set the NVDA version.
+* `config.h` to set the eSpeak-ng version that NVDA outputs to the log file.
 
 ### Doing the update
 
@@ -23,6 +23,7 @@ We dont use the auto make files or the visual studio files, we maintain our own 
    1. Update the package version in `<nvda repo root>/nvdaHelper/espeak/config.h` you can use `<nvda repo root>/include/espeak/src/windows/config.h` to double check this is what you expect.
    1. Do a build of NVDA
 1. Run NVDA (set eSpeak-ng as the synthesizer) and test.
+1. Ensure that the log file contains the new version number for eSpeak-NG
 
 ### Troubleshooting
 
