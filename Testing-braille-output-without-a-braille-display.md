@@ -9,3 +9,6 @@ When making changes that will impact Braille users, its I good idea to test that
 tail -n 1000 -f nvda.log | grep --color=NEVER --line-buffered -i "^Braille regions text" | sed 's_Braille regions text:_ _'
 ```
 
+**Note:**
+You can create keyboard shortcuts to scroll the display via the "Input gestures" dialog.
+
