@@ -10,9 +10,11 @@ This is the general release workflow. Information for specific community groups 
 * A topic branch should be submitted for inclusion using a pull request.
 * All pull requests must be reviewed by one of the lead developers.
 * "master" is the mainline branch for NVDA development. Once a pull request has been reviewed and approved by at least one lead developer and all build checks have passed, it will be squash merged into master.
-* 5 weeks before a release, a "beta" branch will be created from a commit on master dated at least 1 week before the current tip. In other words, beta will be created pointing at master 1 week back, which ensures that any pr that makes it to beta has already been on master for at least 1 week. New pull requests may be considered for squash merging straight to beta, if and only if they are addressing a bug introduced in the current release cycle or a critical Operating System change out of our control.
+
+### Beta testing
+* 6 weeks before a release, a "beta" branch will be created from master. New pull requests may be considered for squash merging straight to beta, if and only if they are addressing a bug introduced in the current release cycle or a critical Operating System change out of our control. Starting from 5 weeks before final release, tagged beta releases will be published periodically, allowing the wider community to try out the betas.
 * If it is identified that a merged pull request in the current release cycle is causing a bug, the pull request will be reverted from the highest branch it reached (e.g. if it was identified in beta then it is reverted directly from beta). The higher branch will be eventually merged back into the lower branch reverting the pull request there as well.
-* If a pull request is reverted from beta or rc, it is more than likely any new pull request replacing it will not get into the current release.
+* If a pull request is reverted from beta, it is more than likely any new pull request replacing it will not get into the current release.
 
 ### Translatable String Freeze
 * 3 weeks before the release is due, the beta branch will enter a translatable string freeze for 2 weeks. That is, no changes to text strings that affect translations are allowed. Minor spelling or grammatical fixes may be made to documentation files, but gettext strings in the code should not be changed at all.
@@ -51,5 +53,5 @@ This is the general release workflow. Information for specific community groups 
 * Translators should ensure their translation is up to date a day before the translatable string freeze ends in order for it to be included in the upcoming final release. The lead developers will announce the deadline when the freeze begins, but it will generally be close to UTC 00:00 on 14 February, 14 May, 14 August and 14 November. Work submitted after this time will not be included in the upcoming release.
 
 ## For Testers
-* The beta branch is beta quality. It includes code that will be in the next release and has been tested without reported issues for at least a week.
+* beta releases are beta quality. They include code that will be in the next release and has been tested without reported issues for at least a week.
 * The master branch is bleeding edge. It includes code that is being tested for possible inclusion in upcoming releases, but it may not yet be tested much (if at all) and there may be major bugs.
