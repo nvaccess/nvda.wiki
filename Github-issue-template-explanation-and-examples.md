@@ -1,6 +1,30 @@
+# Creating new issues on the NVDA project
+
 This page is meant to serve as an explanation for how to fill out [our Github issue template](https://github.com/nvaccess/nvda/blob/master/.github/issue_template.md).
 
-At the top of an issue, feel free to provide a brief overview of the issue. Then try to fill in each of the following sections, being [familiar with the markdown syntax](https://guides.github.com/features/mastering-markdown/) will surely aid you in understanding the template.
+The template uses github markdown, to provide formatting for headings, lists, quotes etc. If you are not familiar, please take some time to learn about [Github markdown](https://guides.github.com/features/mastering-markdown/)
+
+**Warning** in all but exceptional circumstances we require this template to be completed. Your issue will likely be closed if this template has not been followed.
+
+## Attachments / Images
+
+It's important to include any files that are required to reproduce an issue. This might be a required file for an office suite, or a link to a code playground such as CodePen or JSFiddle, or perhaps a standalone HTML file.
+
+### Logs
+In most cases an NVDA log file is incredibly helpful when trying to understand/fix an issue, please remember to attach one. More [instructions are available on the wiki](https://github.com/nvaccess/nvda/wiki/LogFilesAndCrashDumps). If you are getting a crash dump file (nvda_crash.dmp) please also include it.
+
+### Screenshots
+While we welcome **images/screenshots** to help explain a problem, be aware that many of the developers of NVDA are blind and will greatly appreciate this image being described in text. Most tools allow you to copy text out of them.
+
+## Tips
+* Consider swapping to the preview tab in order to read through your issue at any stage to confirm the issue reads as expected.
+* If you have trouble following this template, or with the initial investigation that is required, please politely ask for assistance from the fantastic community of people on the [NVDA users mailing list](https://github.com/nvaccess/nvda-community/wiki/Connect#international-users-mailing-list-english)
+
+## The template
+
+At the start of the template there is a HTML comment block which points to this wiki page, it can be left in place and will not appear once the issue is saved. Feel free to delete it.
+
+After the HTML comment, you may provide a brief overview of the issue. Then try to fill in each of the following sections:
 
 ### Steps to reproduce:
 
