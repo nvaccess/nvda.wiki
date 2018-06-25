@@ -65,7 +65,12 @@ The version of NVDA that you are using when demonstrating the issue. This can be
 > next-15370,21fd217a
 
 #### Windows version:
-The version of Windows that you are using, typically you can get this information by typing "About" into the Windows start menu and selecting an option like "About your PC"
+The version of Windows that you are using. You can copy this from the "System Information" application:
+1. Press `Windows+r` to open the run dialog
+1. Type `msinfo32` and press enter
+1. From the "System summary" treeview item, press tab to get to the right pane.
+1. Press down arrow twice to get to "Version"
+1. Press `Control+C` to copy the version information.
 
 *Example:*
 > Windows 10 Version 1607 Build 14393.1066
