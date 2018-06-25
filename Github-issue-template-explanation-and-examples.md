@@ -24,7 +24,7 @@ While we welcome **images/screenshots** to help explain a problem, be aware that
 
 At the start of the template there is a HTML comment block which points to this wiki page, it can be left in place and will not appear once the issue is saved. Feel free to delete it.
 
-After the HTML comment, you may provide a brief overview of the issue. Then try to fill in each of the following sections:
+After the HTML comment, you may provide a brief overview of the issue. Then fill in each of the following sections:
 
 ### Steps to reproduce:
 
