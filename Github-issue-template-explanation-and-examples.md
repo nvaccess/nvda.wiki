@@ -4,7 +4,7 @@ This page is meant to serve as an explanation for how to fill out [our Github is
 
 The template uses github markdown, to provide formatting for headings, lists, quotes etc. If you are not familiar, please take some time to learn about [Github markdown](https://guides.github.com/features/mastering-markdown/)
 
-**Warning** in all but exceptional circumstances we require this template to be completed. Your issue will likely be closed if this template has not been followed.
+**Warning**: In all but exceptional circumstances we require this template to be completed. Your issue will likely be closed if this template has not been followed.
 
 ## Attachments / Images
 
