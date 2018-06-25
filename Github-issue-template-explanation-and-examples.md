@@ -52,7 +52,7 @@ Typically you can get this information from the "About" dialog of the software.
 *Example:*
 > Chrome version: 67.0.3396.87
 
-#### Other information:
+#### Other information about your system:
 This is other information about your setup that you think might be relevant to us.
 
 *Example:*
