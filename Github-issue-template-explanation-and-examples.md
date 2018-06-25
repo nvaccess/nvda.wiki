@@ -1,4 +1,4 @@
-This page is meant to serve as an explanation for how to fill out the Github issue template.
+This page is meant to serve as an explanation for how to fill out [our Github issue template](https://github.com/nvaccess/nvda/blob/master/.github/issue_template.md).
 
 At the top of an issue, feel free to provide a brief overview of the issue. Then try to fill in each of the following sections, being [familiar with the markdown syntax](https://guides.github.com/features/mastering-markdown/) will surely aid you in understanding the template.
 
