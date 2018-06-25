@@ -91,10 +91,9 @@ Restarting your computer will help to ensure that software is in a fresh state.
 
 #### Have you tried any other versions of NVDA?
 
-Knowing the whether this issue occurs in previous releases helps to understand if this is a newly introduced issue, and gives us an indication as to whether it is a change in our software or others that has introduced the problem.
+Knowing whether this issue occurs in previous releases helps us to understand if this is a newly introduced issue, and gives us an indication as to whether it is a change in our software or others that has introduced the problem.
 
 *Example:*
-> Yes:
 > * NVDA 2018.1 - no error sound
 > * NVDA 2018.2 - has error sound
 
