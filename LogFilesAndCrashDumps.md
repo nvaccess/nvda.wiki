@@ -14,10 +14,10 @@ By default, NVDA's log level is set to `Info`. This means that only informationa
 To retrieve a log file to be attached to an issue, after the problem occurs and before closing NVDA, do the following:
 
 1. Open the log viewer found under Tools in the NVDA menu. 
-2. In the log viewer, choose Save As from the Log menu, and save the file to a place of your choice. Add a ".txt" extension at the end of the file name.
-3. Finally, this file you have saved can be attached to an issue on GitHub. It must have the ".txt" extension so that GitHub will allow the attachment.
+2. In the log viewer, choose Save As from the Log menu, and save the file to a place of your choice.
+3. Finally, this file you have saved can be attached to an issue on GitHub.
 
-If you have already closed NVDA or NVDA crashed, you can always find the log file for the last time NVDA was running. For most users, this file can be found in the [user temporary folder](#user-temporary-folder) (%temp%). If you have not started NVDA since it last exited (e.g. you have some sight or are using another screen reader), the file you want is nvda.log. If you have started NVDA since it last exited, the file you want is nvda-old.log. For those running from source, these files are in the source directory. You will need to rename this file so that it has a ".txt" extension at the end in order to attach it to a GitHub issue.
+If you have already closed NVDA or NVDA crashed, you can always find the log file for the last time NVDA was running. For most users, this file can be found in the [user temporary folder](#user-temporary-folder) `%temp%`. If you have not started NVDA since it last exited (e.g. you have some sight or are using another screen reader), the file you want is `nvda.log`. If you have started NVDA since it last exited, the file you want is `nvda-old.log`. For those running from source, these files are in the source directory.
 
 ## Crash Dumps
 This applies to NVDA 2014.1 and later. Earlier versions do not generate crash dumps.
@@ -25,13 +25,13 @@ This applies to NVDA 2014.1 and later. Earlier versions do not generate crash du
 If NVDA crashes, it will generate a file called a minidump which will help developers to determine the cause of the crash. In addition, minidumps can also be generated on request for other applications which crash if NVDA is suspected as the cause of the crash.
 
 ### Minidumps for NVDA Itself
-When NVDA crashes, it will usually restart itself. In some rare circumstances, this may not work. If NVDA crashes, a minidump will be generated in a file called nvda_crash.dmp. For most users, this file can be found in the [user temporary folder](#user-temporary-folder) (%temp%). For users running from source, nvda_crash.dmp will be placed in the source directory.
+When NVDA crashes, it will usually restart itself. In some rare circumstances, this may not work. If NVDA crashes, a minidump will be generated in a file called nvda_crash.dmp. For most users, this file can be found in the [user temporary folder](#user-temporary-folder) `%temp%`. For users running from source, `nvda_crash.dmp` will be placed in the source directory.
 
 ### Minidumps for Other Applications
 If an application you are using is crashing and NVDA is the suspected cause, you can request that a minidump be generated when that application crashes. You should generally only do this if requested by a developer or if you are an advanced user. This is not enabled by default and it needs to be enabled for each application after it is started. To enable it for a given application:
 
 1. Switch to the application.
-2. Press NVDA+control+z to open the NVDA Python console.
+2. Press `NVDA+control+z` to open the NVDA Python console.
 3. Type the following command exactly as it appears (you will probably want to copy and paste it):
 
     ```
@@ -39,9 +39,9 @@ If an application you are using is crashing and NVDA is the suspected cause, you
     ```
 
 4. Press enter.
-5. The path to the file that will be generated will be presented. If you wish to copy it, you can press f6 to move to the console output.
+5. The path to the file that will be generated will be presented. If you wish to copy it, you can press `F6` to move to the console output.
 
-These dumps will always be placed in the [user temporary folder](#user-temporary-folder) (%temp%). They are named in the form nvda_crash_appName_processId.dmp, where appName is the name of the application's executable file.
+These dumps will always be placed in the [user temporary folder](#user-temporary-folder) `%temp%`. They are named in the form nvda_crash_appName_processId.dmp, where appName is the name of the application's executable file.
 
 ### Alternative Way to Get Minidumps for Other Applications
 Sometimes, the method described above (having NVDA generate a minidump when an application crashes) doesn't work; no minidump is generated. Instead, you can configure Windows to collect minidumps when any application crashes. To do this:
@@ -67,4 +67,4 @@ See the [Collecting User-Mode Dumps MSDN article](https://msdn.microsoft.com/en-
 In order to attach a minidump to a GitHub issue, you will need to place it in a zip archive. You can do this by navigating to the minidump file in File Explorer, activating the context menu, selecting Send to and then selecting Compressed (zipped) folder.
 
 ## User Temporary Folder
-The user temporary folder can be accessed by typing %temp% in most places where a folder name can be typed. For example, you can type this in the address bar of File Explorer, the Run dialog accessed by pressing Windows key+r or a file open or browse dialog.
+The user temporary folder can be accessed by typing `%temp%` in most places where a folder name can be typed. For example, you can type this in the address bar of File Explorer, the Run dialog accessed by pressing `Windows key+r` or a file open or browse dialog.
