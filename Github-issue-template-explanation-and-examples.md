@@ -28,6 +28,12 @@ This section should tell us what you expect to happen when these steps are taken
 
 This section has several sub-sections. These are all about the system you are using when encountering the issue. If you are encountering the issue with multiple different configurations, please list them. This helps us to be able to reproduce the issue, or help us to investigate why this issue occurs for some users and not others.
 
+#### NVDA Installed/portable/running from source:
+This tells us how you are using NVDA.
+
+*Example:*
+> Installed
+
 #### NVDA version:
 The version of NVDA that you are using when demonstrating the issue. This can be copied from the about option, in the NVDA help menu.
 
@@ -40,23 +46,17 @@ The version of Windows that you are using, typically you can get this informatio
 *Example:*
 > Windows 10 Version 1607 Build 14393.1066
 
-#### NVDA Installed/portable/running from source:
-This tells us how you are using NVDA.
+#### Name and version of other software in use when reproducing the issue:
+Typically you can get this information from the "About" dialog of the software.
 
 *Example:*
-> Installed
+> Chrome version: 67.0.3396.87
 
 #### Other information:
 This is other information about your setup that you think might be relevant to us.
 
 *Example:*
 > Running Windows 10 in a VM
-
-#### Name and version of other software in use when reproducing the issue:
-Typically you can get this information from the "About" dialog of the software.
-
-*Example:*
-> Chrome version: 67.0.3396.87
 
 ### Other questions:
 This section has sub-sections, asking about the basic investigation steps you may have completed. Please feel free to add more information here to tell us about what you have tried.
