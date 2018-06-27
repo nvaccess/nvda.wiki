@@ -25,8 +25,8 @@ This is the general release workflow. Information for specific community groups 
 * "master" is the mainline branch for NVDA development. Once a pull request has been reviewed and approved by at least one lead developer and all build checks have passed, it will be squash merged into master.
 * If the merging of a pr to master causes any build checks on master to fail, the pr is reverted without question. This is however unlikely to be an issue as build checks on the PR itself must have already passed.
 * If a merged pr has been identified as causing a regression, new bug, or does not work as originally reported, the pr may be reverted at the discretion of the lead developers. Reasons in favor of not reverting the pr may be: 
- * The PR was submitted by an active collaborator and it is inevitable that they will follow through with a suitable pr to address the issues.
- * The bug is trivial enough to be fixed by a collaborator.
+    * The PR was submitted by an active collaborator and it is inevitable that they will follow through with a suitable pr to address the issues.
+    * The bug is trivial enough to be fixed by a collaborator.
 * Compiled snapshots of master will be made available to the public for very early testing. This is bleeding-edge code and should never be run in production environments.
 * Up until 7 weeks before a release, a last known good commit of master (I.e. one that passes build checks) will be periodically merged into a "beta" branch, making that code available for early translation. The beta branch at this stage should still be considered bleeding-edge, and is not recommended for people than other to check early translation work.
 
@@ -35,7 +35,7 @@ This is the general release workflow. Information for specific community groups 
 * If any changes are made to beta, such as the merging of critical prs or translation merges, beta will be periodically merged back to master. 
 * Starting from 5 weeks before final release, tagged beta releases will be published periodically, allowing the wider community to try out the betas. At this stage code originally introduced through master will have been tested for at least 2 weeks, thus the beta builds can be seen as beta quality.
 * If a merged pr that reached beta has been identified as causing a regression, new bug, or does not work as originally reported, the pr may be reverted at the discretion of the lead developers. Reasons in favor of not reverting the pr may be: 
- * The bug is trivial enough to be fixed by a collaborator.
+    * The bug is trivial enough to be fixed by a collaborator.
 * If a pull request is reverted from beta, it is more than likely any new pull request replacing it will not get into the current release.
 
 ### Translatable String Freeze
