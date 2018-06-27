@@ -2,18 +2,40 @@
 
 This document provides rough guidelines for the process of developing NVDA releases. All current and potential developers and translators should read and follow this document. These guidelines may be broken under special circumstances. Any concerns should be discussed with the lead developers: Mick Curran (@michaelDCurran) and Reef Turner (@feerrenrut).
 
+## Changes to existing process
+This draft outlines a new process for NVDA release cycles. 
+### Goals and reasoning
+The main goal of these changes is to remove the need for a "next" branch and pr incubation. Reasons for this are:
+* The next branch required manual merging of prs. This did not fit in well with Github's infrastructure in that these incubation merges were not tracked very well, reverts were messy and sometimes required next to be totally re-created, prs on next would frequently become conflicted with other prs, which meant manually fixing conflicts in both next and master.
+ * Up until recently incubation was the only way we could guarantee some kind of code quality. Now we have a growing number of unit tests, system testing is well under way, and Github's management of prs (including mandatory code reviews) ensure a minimum code quality we did not have before.
+### Changes for developers
+* Once a pr is approved by reviewers and all build checks pass, the pr will be merged straight to master. There is no longer incubation on next.
+* If a merged pr results in a regression, new bug or does not work as advertised, the lead developers will be a little more strickt on reverting the pr than in the past.
+### Changes for testers
+* The next branch and next snapshots will no longer exist. Anyone currently on a next snapshot will be automatically updated to master snapshots.
+ * Anyone currently on master snapshots will stay on master snapshots, however it is important to note that these snapshots should now be considered less stable than they were previously as code is no longer incubated first. Having said this though, as we have also now put in place automated checks testing the code, including installation, launching and quitting etc, we should be able to guarantee these snapshots will always run. We do advise though if you would prefer something a little more stable, to consider testing our new beta releases, that will start coming out about 5 weeks before the official release.
+
 ## Release Workflow
 This is the general release workflow. Information for specific community groups is provided in later sections.
 
-### Development
+### Development Phase
 * Work should be done in topic branches.
 * A topic branch should be submitted for inclusion using a pull request.
 * All pull requests must be reviewed by one of the lead developers.
 * "master" is the mainline branch for NVDA development. Once a pull request has been reviewed and approved by at least one lead developer and all build checks have passed, it will be squash merged into master.
+* If the merging of a pr to master causes any build checks on master to fail, the pr is reverted without question. This is however unlikely to be an issue as build checks on the PR itself must have already passed.
+* If a merged pr has been identified as causing a regression, new bug, or does not work as originally reported, the pr may be reverted at the discretion of the lead developers. Reasons in favor of not reverting the pr may be: 
+ * The PR was submitted by an active collaborator and it is inevitable that they will follow through with a suitable pr to address the issues.
+ * The bug is trivial enough to be fixed by a collaborator.
+* Compiled snapshots of master will be made available to the public for very early testing. This is bleeding-edge code and should never be run in production environments.
+* Up until 7 weeks before a release, a last known good commit of master (I.e. one that passes build checks) will be periodically merged into a "beta" branch, making that code available for early translation. The beta branch at this stage should still be considered bleeding-edge, and is not recommended for people than other to check early translation work.
 
-### Beta testing
-* 6 weeks before a release, a "beta" branch will be created from master. New pull requests may be considered for squash merging straight to beta, if and only if they are addressing a bug introduced in the current release cycle or a critical Operating System change out of our control. Starting from 5 weeks before final release, tagged beta releases will be published periodically, allowing the wider community to try out the betas.
-* If it is identified that a merged pull request in the current release cycle is causing a bug, the pull request will be reverted from the highest branch it reached (e.g. if it was identified in beta then it is reverted directly from beta). The higher branch will be eventually merged back into the lower branch reverting the pull request there as well.
+### Beta phase
+* From 7 weeks before the release, merges from master to beta will no longer occur. New pull requests may be now considered for squash merging straight to beta, if and only if they are addressing a bug introduced in the current release cycle or a critical Operating System change out of our control. 
+* If any changes are made to beta, such as the merging of critical prs or translation merges, beta will be periodically merged back to master. 
+* Starting from 5 weeks before final release, tagged beta releases will be published periodically, allowing the wider community to try out the betas. At this stage code originally introduced through master will have been tested for at least 2 weeks, thus the beta builds can be seen as beta quality.
+* If a merged pr that reached beta has been identified as causing a regression, new bug, or does not work as originally reported, the pr may be reverted at the discretion of the lead developers. Reasons in favor of not reverting the pr may be: 
+ * The bug is trivial enough to be fixed by a collaborator.
 * If a pull request is reverted from beta, it is more than likely any new pull request replacing it will not get into the current release.
 
 ### Translatable String Freeze
