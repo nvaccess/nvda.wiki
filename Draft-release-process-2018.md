@@ -2,8 +2,8 @@
 
 This document provides rough guidelines for the process of developing NVDA releases. All current and potential developers and translators should read and follow this document. These guidelines may be broken under special circumstances. Any concerns should be discussed with the lead developers: Mick Curran (@michaelDCurran) and Reef Turner (@feerrenrut).
 
-## Changes to existing process
-This draft outlines a new process for NVDA release cycles. 
+## Changes to the existing process
+The process outlined later in this document has only been implemented very recently. Therefore this first section talks specifically about the changes from the older process. 
 ### Goals and reasoning
 The main goal of these changes is to remove the need for a "next" branch and pr incubation. Reasons for this are:
 * The next branch required manual merging of prs. This did not fit in well with Github's infrastructure in that these incubation merges were not tracked very well, reverts were messy and sometimes required next to be totally re-created, prs on next would frequently become conflicted with other prs, which meant manually fixing conflicts in both next and master.
