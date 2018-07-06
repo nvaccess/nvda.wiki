@@ -59,6 +59,11 @@ Code review will then be done on this pull request.
 * Functions, variables, properties, etc. should use mixed case to separate words, starting with a lower case letter; e.g. `speakText`.
 * Classes should use mixed case to separate words, starting with an upper case letter; e.g. `BrailleHandler`.
 * Constants should be all upper case, separating words with underscores; e.g. `LANGS_WITH_CONJUNCT_CHARS`.
+* Event handlers are prefixed with "event_", and are often in the form "event_ACTION" or "event_OBJECT_ACTION". Where OBJECT refers to the class type that the ACTION refers to.
+* Extension points:
+  * `Action`: Prefixed with `pre_` or `post_` to specify that handlers are being notified before / after the action has taken place.
+  * `Decider`: Prefixed with `should_` to turn them into a question eg `should_doSomething`
+  * `Filter`: TBD. Ideally follows a similar style the others, and communicates if the filtering happens before or after some action. It would also be nice to have a naming scheme that differentiates it from the others.
 
 ### Translatable Strings
 * All strings that could be presented to the user should be marked as translatable using the `_()` function; e.g. `_("Text review")`.
