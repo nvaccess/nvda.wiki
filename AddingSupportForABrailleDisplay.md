@@ -30,18 +30,27 @@ As with most of the rest of NVDA, braille display drivers are written in Python 
 A braille display driver is a Python module containing a `BrailleDisplayDriver` class which inherits from the `braille.BrailleDisplayDriver` base class.
 See [the code documentation for the `braille.BrailleDisplayDriver` class](https://github.com/nvaccess/nvda/blob/master/source/braille.py#L1751) for further details.
 
+For drivers that should be integrated into the braille display auto detection framework, driver specific meta data has to be added to the [`bdDetect` module](https://github.com/nvaccess/nvda/blob/master/source/bdDetect.py]. Note that, in order for braille display auto detection to be supported, a driver has to be thread safe. Data is written to thread-safe braille display drivers in the background, thus improving performance.
+
 Here are some quick tips:
 
-* If you want to communicate with the display via raw serial or HID, see the [`hwIo` module](https://github.com/nvaccess/nvda/blob/master/source/hwIo.py).
- This is the preferred form of communication.
- The [`baum`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/baum.py) and [`brailliantB`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/brailliantB.py) drivers are good examples.
+* If you want to communicate with the display via raw serial, HID or Bulk, see the [`hwIo` module](https://github.com/nvaccess/nvda/blob/master/source/hwIo.py).
+ This is the preferred form of communication, since thread safety as well as support for automatic detection of displays can be guaranteed using this method.
+The following drivers are considered good examples.
+ * [`baum`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/baum.py)
+ * [`brailliantB`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/brailliantB.py)
+ * [`eurobraille`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/eurobraille.py)
+ * [`hims`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/hims.py)
+ * [`superBrl`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/superBrl.py)
+
+ Also, the [`handyTech`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/handyTech.py) driver might be a good example of a driver that should support multiple models or protocols.
 * If you need to use a dll to communicate with the display, you can use the Python `ctypes` module.
- However, we will generally not accept dlls larger than 300 kb for distribution with NVDA.
- Also, note that problems in dlls are harder to debug.
- The [`alvaBC6`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/alvaBC6.py) and [`freedomScientific`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/freedomScientific.py) drivers are good examples.
+ However, we will generally not accept dlls, unless it is strictly necessary to use them.
+ Also, dlls larger than 300 kb are generally not accepted for distribution with NVDA.
+ Furthermore, note that problems in dlls are harder to debug, and that implementing support for the braille display auto detection framework might be impossible due to the non thread safety of the dll.
+ The [`freedomScientific`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/freedomScientific.py) driver is a good example.
 * If you need to use a COM object to communicate with the display, you can use the `comtypes` module.
  The same notes as for dlls apply.
- See the [`handyTech`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/handyTech.py) driver for an example.
 
 See the [Contributing to NVDA](https://github.com/nvaccess/nvda/wiki/Contributing) document for information about code style, etc.
 Once you have completed your driver, you can submit a pull request.
