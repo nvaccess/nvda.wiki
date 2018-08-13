@@ -30,7 +30,7 @@ As with most of the rest of NVDA, braille display drivers are written in Python 
 A braille display driver is a Python module containing a `BrailleDisplayDriver` class which inherits from the `braille.BrailleDisplayDriver` base class.
 See [the code documentation for the `braille.BrailleDisplayDriver` class](https://github.com/nvaccess/nvda/blob/master/source/braille.py#L1751) for further details.
 
-For drivers that should be integrated into the braille display auto detection framework, driver specific meta data has to be added to the [`bdDetect` module](https://github.com/nvaccess/nvda/blob/master/source/bdDetect.py]. Note that, in order for braille display auto detection to be supported, a driver has to be thread safe. Data is written to thread-safe braille display drivers in the background, thus improving performance.
+For drivers that should be integrated into the braille display auto detection framework, driver specific meta data has to be added to the [`bdDetect` module](https://github.com/nvaccess/nvda/blob/master/source/bdDetect.py). Note that, in order for braille display auto detection to be supported, a driver has to be thread safe. Data is written to thread-safe braille display drivers in the background, thus improving performance.
 
 Here are some quick tips:
 
