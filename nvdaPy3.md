@@ -26,6 +26,21 @@ When NVDA began in 2006, it used python 2.4. Over the years, NvDA and its add-on
 
 The following is a roughh overview of Python 2 to 3 transition for NVDA screen reader. As this is in draft stage, this is subject to change.
 
+### Notable issues and solutions:
+
+* Renamed modules in Python 3 such as _winreg -> winreg, SocketServer -> socketserver, Queue -> queue and so forth.
+	* Try using Python 3 version before falling back to Python 2 names.
+* Reorganized modules in Python 3, including urllib and io.
+	* Try loading specific attributes from reorganized modules.
+* Absolute versus relative imports, especially when aliasing is involved (imports of the form 'from mod import *", observed mostly in app modules).
+	* Use relative imports of the form "from .mod import attr/*".
+* Replacement of some private attributes of logging module.
+	* These should be changed on a case-by-case basis.
+* Inability to print a meaningful log text to log file.
+	* Investigate streaming issue.
+* Use of "async" in Python 3, which affects nvwave.playWaveFile(async=True) as this raises syntax error.
+	* Rename the keyword to "asynchronous".
+
 ### Before the transition:
 
 1. An NVDA version with wxPython 4 must be released. This is needed, as wxPython 4 supports Python 3, which is a stepping stone for Python 3 transition.
