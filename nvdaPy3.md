@@ -32,10 +32,11 @@ The following is a roughh overview of Python 2 to 3 transition for NVDA screen r
 
 * Renamed modules in Python 3 such as _winreg -> winreg, SocketServer -> socketserver, Queue -> queue and so forth.
 	* Try using Python 3 version before falling back to Python 2 names.
+	* For certain modules (especially those written in C), make sure new modules won't break functionality.
 * Reorganized modules in Python 3, including urllib and io.
 	* Try loading specific attributes from reorganized modules.
 * Absolute versus relative imports, especially when aliasing is involved (imports of the form 'from mod import *", observed mostly in app modules).
-	* Use relative imports of the form "from .mod import attr/*".
+	* Use relative imports of the form "from .mod import attr".
 * Replacement of some private attributes of logging module.
 	* These should be changed on a case-by-case basis.
 * Inability to print a meaningful log text to log file.
@@ -46,6 +47,9 @@ The following is a roughh overview of Python 2 to 3 transition for NVDA screen r
 	* Standardize around floor division (//) for integer values, regular division (/) for floats.
 * Bytes versus strings caused by encoding.
 	* Try unifying under Unicode.
+	* This is pronounced when working with C functions (Espeak DLL, for example) where ANSI strings are expected by C functions but Python prefers Unicode.
+* Removed modules, including new.instancemethod.
+	* Either find a Python 3 equivalent, or use built-in Python features.
 
 ### Needed dependencies:
 
@@ -103,8 +107,9 @@ Estimated completion date: no later than twelve to fifteen months after pre-tran
 ## Transition progress
 
 1. Before transition (in progress):
-	1. July 17, 2018: NVDA alpha snapshot powered by wxPython 4.0.3 is released.
-	2. August 17, 2018: NVDA 2018.3 beta 3, the first beta release powered by wxPython 4.0.3, is released.
+	1. July 17, 2018: NVDA alpha snapshot powered by wxPython 4.0.3 was released.
+	2. August 17, 2018: NVDA 2018.3 beta 3, the first beta release powered by wxPython 4.0.3, was released.
+	3. August 21, 2018: alpha snapshots include Python 3 import edits. Source code changed to use Python 3 module names in most cases.
 2. Transition: Not yet begun.
 3. After transition: not yet begun.
 
@@ -112,15 +117,37 @@ Estimated completion date: no later than twelve to fifteen months after pre-tran
 
 ### For code contributors:
 
+* Document potential and actual issues when working with Python 3, including changed modules, attribute name chnages, internal changes and so on.
+* When importing a built-in Python module, use try/except when importing modules.
+	* Try importing Python 2 names as Python 3 name, switching to Python 3 version when Python 2 module is not found or renamed.
+	* See NVDA source code for implementation steps.
+* Pull requests should be based on master branch unless specified by lead developers.
+* Try using branch name of the form "py3*" where "*" denotes Python 3 feature e.g. py3socketserver for changes to socket server module.
+* If working with built-in Python modules, be sure to test your code via Python 2.7 and 3.7 interpreter before making changes to NVDA source code.
+	* Create a standalone script that'll use features from Python 2 and/or 3.
+	* After testing this script and if it works in Python 3, make changes to NVDA source code and add comments regarding differences between Python 2 and 3.
+	* Source code should target both Python 2 and 3 unless the pull request is submitted during active transition period.
+* Edit this page whenever major changes are committed to master branch or pull request is merged, including import changes and such.
+
 ### For add-on developers:
+
+* Try using Python modules that are known to be compatible with both Python 2 and 3.
 
 ### For testers:
 
+Nothing yet, as transitoin hasn hasn't begun.
+
 ### For translators:
+
+Nothing yet.
 
 ### For users:
 
 ### For organizations:
 
+* Stay informed on Python 3 transition workflow.
+
 ### For Python community:
 
+* During pre-transition period, please help NVDA project spot potential issues with Python 3 transition so they can be noted.
+* During transition, please help write and test Python 3 code and provide additional comments.
