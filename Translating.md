@@ -26,54 +26,63 @@ When 2017.3 is listed in the last updated column, it means that the localization
 |------------|----------|----------------|
 | af_ZA: Afrikaans | Not complete/out of date, maintainer needed. | Oct 2009 |
 | am: Amharic | Not complete/out of date, maintainer needed. | Jul 2012 |
-| an: Aragonese | Up to date. | 2017.3 |
-| ar: Arabic | Up to date. | 2017.3 |
-| bg: Bulgarian | Up to date. | 2017.3 |
-| CA: Catalan | Up to date. | 2017.3 |
-| cs: Czech | Up to date. | 2017.3 | 
-| da: Danish | Up to date. | 2017.3 | 
-| de: German | Up to date. | 2017.3 | 
-| el: Greek | The NVDA interface is up to date. There is work to be done on the user's guide. | 2017.3 |
-| es: Spanish | Up to date. | 2017.3 | 
+| an: Aragonese | Up to date. | 2018.3 |
+| ar: Arabic | Up to date. | 2018.3 |
+| bg: Bulgarian | Up to date. | 2018.3 |
+| CA: Catalan | Up to date. | 2018.2 |
+| CKB: Central Kurdish | In progress. | N/A |
+| cs: Czech | Up to date. | 2018.3 | 
+| da: Danish | Up to date. | 2018.3 | 
+| de: German | Up to date. | 2018.3 | 
+| de_CH: Swiss German | Up to date. | 2018.3 | 
+| el: Greek | The NVDA interface is up to date. There is work to be done on the user's guide. | 2018.3 |
+| es: Spanish | Up to date. | 2018.3 | 
 | es_CO: Spanish (Columbia) | NVDA interface needs updating. There is work to be done on the user's guide. | July 2016 |
 | fa: Farsi | Up to date. | 2017.3 |
-| fi: Finnish | Up to date. | 2017.3 | 
-| fr: French | Up to date. | 2017.3 | 
+| fi: Finnish | Up to date. | 2018.3 | 
+| fr: French | Up to date. | 2018.3 | 
 | ga: Gaeilge (Ireland) | Update in progress. | 2016.3 |
-| gl: Galician | Up to date. | 2017.3 | 
-| he: Hebrew | Up to date | 2017.3 |
+| gl: Galician | Up to date. | 2018.3 | 
+| he: Hebrew | Up to date. | 2018.2 |
 | hi: Hindi | Not complete, intermittent, help needed. | Jan 2015 |
-| hr: Croatian | Up to date. | 2017.3 |
-| hu: Hungarian | Up to date. | 2017.3 |
+| hr: Croatian | Up to date. | 2018.3 |
+| hu: Hungarian | Up to date. | 2018.3 |
 | is: Icelandic | Not complete, intermittent, help needed. | Apr 2013 |
-| it: Italian | Up to date. | 2017.3 | 
-| ja: Japanese | Up to date. | 2017.3 | 
+| it: Italian | Up to date. | 2018.3 | 
+| ja: Japanese | Up to date. | 2018.3 | 
 | ka: Georgian | Not complete/out of date, maintainer needed. | May 2015 |
+| kmr: Northern Kurdish | In progress. | N/A |
 | kn: Kannada | Out of date, help needed. | Date unknown |
-| ko: Korean | Up to date. | 2017.3 |
+| ko: Korean | Up to date. | 2018.3 |
+| ky: Kyrgyz | Up to date. | 2018.3 |
+| lt: Lithuanian | Out of date, help needed. | 2016 |
+| lv: Latvian | Out of date, help needed. | 2016 |
+| mk: Macedonian | Up to date. | 2017.4 |
+| mn: Mongolian | Up to date. | 2018.2 |
+| my: Burmese | Up to date. | 2018.3 |
 | nb_NO: Norwegian | Out of date. | 2012 |
 | ne: Nepali  | Translator deceased. | 2016 |
-| nl: Dutch | Up to date. | 2017.3 |
+| nl: Dutch | Up to date. | 2018.3 |
 | Pa: Punjabi | Not complete, help needed. | Nov 2014 |
-| pl: Polish | Up to date. | 2017.3 |
-| pt_BR: Portuguese (Brazil) | Up to date. | 2017.3 |
-| pt_PT: Portuguese (Portugal) | Up to date. | 2017.3 |
-| ro: Romanian | Up to date. | 2017.3 |
-| ru: Russian | Up to date. | 2017.3 |
-| sk: Slovak | Up to date. | 2017.3 |
-| sl: Slovenian | Up to date. | 2017.3 |
+| pl: Polish | Up to date. | 2018.3 |
+| pt_BR: Portuguese (Brazil) | Up to date. | 2018.3 |
+| pt_PT: Portuguese (Portugal) | Up to date. | 2018.3 |
+| ro: Romanian | Up to date. | 2018.3 |
+| ru: Russian | Up to date. | 2018.3 |
+| sk: Slovak | Up to date. | 2018.2 |
+| sl: Slovenian | Up to date. | 2018.3 |
 | sq: Albanian | Not complete/out of date, maintainer needed. | Jul 2011 |
-| sr: Serbian | Interface Up to date, not complete. | 2017.3 |
+| sr: Serbian | Interface Up to date, documentation not complete. | 2018.3 |
 | sv: Swedish | Not complete/out of date. | May 2015 |
-| ta: Tamil | Up to date. | 2017.3 |
+| ta: Tamil | Up to date. | 2018.3 |
 | th: Tai | Out of date. | Feb 2011 |
-| tr: Turkish | Worked on, not complete. | 2017.3 |
-| uk: Ukranian | Up to date. | 2017.3 |
+| tr: Turkish | Up to date. | 2018.3 |
+| uk: Ukranian | Up to date. | 2018.3 |
 | ur: Urdu | Incomplete, barely translated. | 2016 |
-| vi: Vietnamese | Not complete/out of date, maintainer needed. | Jul 2011 |
-| zh_CN: Simplified Chinese | Up to date using old catalog. | 2017.3 |
-| zh_HK: Traditional Chinese Hong Kong | Interface almost up to date. | 2017.3 |
-| zh_TW: Traditional Chinese Taiwan | Up to date. | 2017.3 |
+| vi: Vietnamese | Up to date. | 2018.3 |
+| zh_CN: Simplified Chinese | Up to date. | 2018.3 |
+| zh_HK: Traditional Chinese Hong Kong | Up to date. | 2018.3 |
+| zh_TW: Traditional Chinese Taiwan | Up to date. | 2018.3 |
 
 ## New Localization
 Start by subscribing to the translation list above, so that you can get help and advice.
