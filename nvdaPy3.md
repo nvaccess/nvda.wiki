@@ -77,7 +77,7 @@ The following is a roughh overview of Python 2 to 3 transition for NVDA screen r
 * Any other dependencies advertising support for Python 2.x in one package or a separate release for Python 3.x
 * A replacement for py2exe for binary distribution
 
-### Before the transition:
+### Before transition:
 
 1. An NVDA version with wxPython 4 must be released. This is needed, as wxPython 4 supports Python 3, which is a stepping stone for Python 3 transition.
 2. Source code level dependencies must be satisfied. This includes not only wxPython 4, but also ConfigObj, Comtypes, Pyserial, Pywin32 and others.
@@ -154,7 +154,7 @@ Nothing yet.
 
 ### For users:
 
-nothin yet.
+nothing yet.
 
 ### For organizations:
 
