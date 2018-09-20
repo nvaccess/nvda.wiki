@@ -26,7 +26,7 @@ When NVDA began in 2006, it used python 2.4. Over the years, NvDA and its add-on
 
 ## Getting started
 
-First, learn more about differences between Python 2 and 3 by going to.
+First, learn more about differences between Python 2 and 3 by reading the following page: https://wiki.python.org/moin/Python2orPython3.
 
 Next, install and become familiar with Python 3.7 through the interpreter or writing external scripts. This is so that you will know what to do when transition starts and port your code (pull requests, add-ons, etc.) to Python 3.
 
