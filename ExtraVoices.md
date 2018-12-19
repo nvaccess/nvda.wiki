@@ -59,6 +59,14 @@ This package provides two English and one Czech voices.
 
 To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
 
+### Mongolian Female TTS
+
+Mongolian Female TTS is a free Sapi5 speech synthesis for the
+Mongolian language by Innovation Development Centre for the Blind,
+Mongolia
+
+[Download Mongolian Female TTS](https://www.idc-mn.info/)
+
 ### Newfon (Free)
 Newfon is a synthesizer by Sergey Shishmintzev which supports the Russian and Ukrainian languages.
 
