@@ -5,6 +5,7 @@ The [NVDA project](https://github.com/nvaccess/nvda/) currently has more than 20
 ## Ideas
 ### Improve performance of reading/navigating Microsoft excel by batching COM calls in process
 Related issue: [#7348](https://github.com/nvaccess/nvda/issues/7348)
+
 NVDA provides broad support for reading and interacting with spreadsheets in Microsoft Excel. This support is implemented by using [Excel's COM object model](https://docs.microsoft.com/en-us/office/vba/api/overview/excel/object-model) in a cross-process fashion.
 Partly due to the amount of information NVDA must fetch, and partly due to recent slowdowns in the object model itself, NVDA's access for Microsoft Excel is becoming slower, and in some cases  totally impractical. Although NV Access is working closely with the Excel team at Microsoft to rectify the recent slowdowns, we should definitely consider actions we can take in NVDA to limit or batch object model calls in order to provide the best performance.
 Similarly to our [in-process support for Microsoft Word](https://github.com/nvaccess/nvda/blob/master/nvdaHelper/remote/winword.cpp), we should consider fetching all possible information needed for a given cell in one call, via NVDA's in-process code in c++. While these calls are being made, we should also consider instructing Excel to pause [screen updating](https://docs.microsoft.com/en-us/office/vba/api/excel.application.screenupdating). 
@@ -12,6 +13,7 @@ Although all the work to run NVDA's in-process code in Excel already exists, we 
 
 ### Improve stability of NVDA's audio output
 [Related issues](https://github.com/nvaccess/nvda/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3Aaudio)
+
 NVDA outputs audio (including sounds and speech from most speech synthesizers) via the [Windows  Multimedia](https://docs.microsoft.com/en-gb/windows/desktop/Multimedia/waveform-functions) (winMM) API.
 Some users (especially those using USB audio hardware) report a short chunk of audio being cut off either at the beginning or the end of speech. This may be caused by the fact that NVDA opens and closes the audio device for every speech utterance. It is possible that some audio drivers take slightly longer to open the device and drop some initial blocks. Similarly, when closing the device, some audio hardware may throw away the final blocks, rather than ensuring they have been played before closing. 
 We could consider keeping the audio device open for several seconds after speech finishes so that all audio is played, and so that the audio device does not have to be opened again if more speech is coming soon. We could also add a few milliseconds of silence to the start of the audio when first opening the device, to ensure that the device is truly ready when NVDA starts to speak.
@@ -23,6 +25,7 @@ See the [nvWave](https://github.com/nvaccess/nvda/blob/master/source/nvwave.py) 
  
 ### Performance and stability in windows command consoles
 [Related issues](https://github.com/nvaccess/nvda/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+label%3A%22Windows+Command+Console%22)
+
 NVDA allows the user to read the content of Windows command consoles (cmd, Bash etc) with NVDA review cursor commands. It Also reports new text as it is written to the console.
 This support is implemented using the [console APIs from kernel32](https://docs.microsoft.com/en-us/windows/console/console-functions).
 However, this support has the following problems which need to be addressed:
@@ -47,6 +50,7 @@ The majority of the work to make an x64 variant of NVDA is to change the build p
 
 ### Lazy population of Elements list
 Related issue: #7197
+
 To aide in locating information in large documents, NVDA provides an Elements List (a treevew of available elements in the document) which can be filtered by type or name. For instance, on a web page, the Elements List can be used to quickly search through a list of links.
 However, depending on the size of the document, the Elements list can take a long time to become fully populated with content. While this is happening, the user is blocked from doing anything else in NVDA.
 We should consider rewriting the Elements List so that it only loads as many elements as actually fit in the treeview visibly on screen, and then either fetch more in the background or on demand when the user causes the treeview to scroll with the mouse or by moving past the first or last visible element.
@@ -64,6 +68,7 @@ At very least this data could be stored locally with the ability for the user to
 
 ### Improve the UX of the NVDA updater
 Related issues: [#2257](https://github.com/nvaccess/nvda/issues/2257), [#7451](https://github.com/nvaccess/nvda/issues/7451), [#9174](https://github.com/nvaccess/nvda/issues/9174) 
+
 Currently if there is an update available for NVDA, a dialog comes to the foreground notifying the user. this can interrupt the user and or the user may miss it or even accidentally activate it. 
 We should consider providing a UX for updates similar to other software, that makes use of modern notification APIs such as toasts and the Windows 10 notification API.
 Perhaps included in this work could be also improving the update process so that:
@@ -72,7 +77,8 @@ Perhaps included in this work could be also improving the update process so that
  
 ### Customize order and inclusion of object and formatting information to speech and braille
  Related issues: #7232
- When NVDA reports a particular control in speech or braille, it includes information such as the control's name, role (button, checkbox, slider etc), states (checked, pressed, collapsed etc), its value if it has one (100% for example), description, keyboard shortcut, position in group, and several other possible properties. 
+
+When NVDA reports a particular control in speech or braille, it includes information such as the control's name, role (button, checkbox, slider etc), states (checked, pressed, collapsed etc), its value if it has one (100% for example), description, keyboard shortcut, position in group, and several other possible properties. 
 The order in which NVDA reports these properties is hard-coded, and is roughly the same for both speech and braille.
 We should consider allowing the user to customize the order in which this information is presented, and allow it to be configured separately for speech and braille.
  Perhaps some kind of template language could be used to represent the order, along with a suitable UI that could allow the average user to be able to insert, remove and reorder properties.
