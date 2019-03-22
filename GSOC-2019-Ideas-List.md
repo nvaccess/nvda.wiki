@@ -1,7 +1,11 @@
 ## Introduction
 As a part of the Google Summer of Code application process, NV Access is required to provide a project ideas list, which will help students as they plan and write their project proposals.
 The [NVDA project](https://github.com/nvaccess/nvda/) currently has more than 2000 [open issues](https://github.com/nvaccess/nvda/issues/) on Github and will consider project proposals on any of them assuming the size and complexity is suitable for GSOC. However, the following list are just some of the higher priority issues students may wish to consider.
- 
+
+Please direct any questions about these ideas to the NV Access GSOC mentors:
+* Michael Curran <mick@nvaccess.org> (@michaeldcurran)
+* Reef Turner <reef@nvaccess.org> (@feerrenrut)
+
 ## Ideas
 ### Improve performance of reading/navigating Microsoft excel by batching COM calls in process
 Related issue: [#7348](https://github.com/nvaccess/nvda/issues/7348)
