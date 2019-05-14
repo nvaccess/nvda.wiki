@@ -2,6 +2,16 @@
 
 The following instructions are for the release manager and detail how to make an official release.
 
+## Betas
+* At a point where master is healthy (all checks passing and no known regressions): Merge master into beta.
+* At least one week after the last merge of master into beta, tag beta1. E.g. release-2019.1beta1. Tagging the beta will make the beta show up on the snapshots page, and the auto update system to start offering it to those checking for betas.
+* Periodically look at recent issues filed, specifically looking for those with p1, crash or appcrash labels.
+* Periodically look for prs based on beta and ensure they are reviewed and then approved/merged or rejected. 
+* After the final beta, call a translation freeze for 2 weeks. No more commits should be made to the beta branch at this time.
+* As prs based on the beta branch are merged, periodically tag further betas. 
+
+## Release candidates
+* Ensure it is safe to release an rc by looking at recent issues filed, specifically looking for those with p1, crash or appcrash labels.
 * If this is rc1, update translations:
     1. Log into exbi and su to nvdal10n.
     2. `cd ~/mr/mainNVDACode`
@@ -9,7 +19,8 @@ The following instructions are for the release manager and detail how to make an
     4. `cd ../srt`
     5. `mr up`
     6. `mr svn2nvda`
-* If this is rc1, reset the rc branch to master. Otherwise, merge rc into master if necessary.
+* If this is rc1, reset the rc branch to beta. Otherwise, merge rc into beta if necessary.
+* For all other RCs, look for any prs based on rc, and review and approve/merge or reject them.
 * Create an annotated tag for the release with a "release-" prefix; e.g. release-2016.1rc1.
 * This will start an AppVeyor build, so wait for the build to complete. As part of this, the release will be staged.
 * Publish the staged release. On exbi, su to the nvaccess user and run `nvdaRelease`
