@@ -130,11 +130,13 @@ Start date: September 17, 2018
 2. Source code level dependencies must be satisfied. This includes not only wxPython 4, but also ConfigObj, Comtypes, Pyserial, Pywin32 and others.
 	* Requirement met on June 10, 2019
 3. Transition issues must be researched and documented (see above for known issues and proposed workarounds). Use "python 3" label.
-	* As of June 15, 2019, at least 30 issues were identified, along with several pull requests, most of which are resolved.
+	* As of June 26, 2019, at least 40 issues were identified, along with several pull requests, most of which are resolved.
 4. If needed, create pull requests dealing with pre-transition workflow such as making NVDA source code Python 2 and 3 aware (imports, for instance).
-	* As of June 15, 2019, at least 15 transition related pull request were submitted and merged into a staging branch.
+	* As of June 26, 2019, at least 25 transition related pull request were submitted and merged into a staging branch.
 5. Binary dependencies must be satisfied. These include wxPython, Py2exe and others.
 	* Requirement met on June 10, 2019.
+6. Tests must run to completion.
+	* Requirement met on June 26, 2019
 
 Ideal completion: between NVDA 2019.2 and 2019.3 releases (tentatively by July 31, 2019)
 
@@ -165,6 +167,7 @@ Start date: June 8, 2019
 	* A Python 3 version of Py2exe that supports Python 3.7 was found.
 5. Appveyor build must finish to completion.
 	* As of june 15, 2019, source code, launcher, and certain tests are working.
+	* As of june 26, 2019, Appveyor build runs to completion.
 
 Ideal completion: TBD
 
@@ -202,22 +205,25 @@ Estimated completion date: no later than twelve to fifteen months after pre-tran
 	7. March 26, 2019: NVDA 2019.1 released.
 	8. April 26, 2019: placeholder snapshot (Threshold) built to house Python 3 transition and other backwards incompatible changes.
 	9. June 7, 2019: async keyword fix merged into Threshold.
+	10. June 24, 2019: major hurdles with Appveyor build process (unit and system tests, signing executables, etc.) resolved.
 2. Transition stage 1 (in progress):
 	1. June 7, 2019: a staging branch for Python 3 transition activated with various source code edits.
 	2. June 8, 2019: staging branch building begins.
 	3. June 12, 2019: source code compilation became possible.
 	4. June 13, 2019: parts of binary compilation and testing framework succeeded.
+	5. June 24, 2019: running NVDA from source and performing system tests became possible.
+	6. June 26, 2019: first binary snapshot compiled (not ready for the general public).
 3. Transition stage 2: not yet begun.
 4. After transition: not yet begun.
 5. Python 3 native features:
 	* Asyncio: not important at this stage.
 	* Collections.ChainMap: eases implementation of config.ConfigManager.
 	* pyz: no impact unless use cases emerge.
-	* Formatted string literals (the "f" strings): makes translatable messages more readable.
+	* Formatted string literals (the "f" strings): eases string debugging (requires Python 3.8).
 	* Gettext.pgettext (Python 3.8): long sought answer to message contexts (see GitHub issue 1524 for details).
 	* Assignment expression (the ":=" operator in Python 3.8): may allow improved readability of some if and while statements.
 	* sys.breakpointhook: allow Visual Studio debugger and friends to help debug NVDA (if installed).
-	* Enum: may improve certain listings.
+	* Enum: may improve certain listings including roles list in control types.
 
 ## Notes for various audiences
 
@@ -243,7 +249,7 @@ Estimated completion date: no later than twelve to fifteen months after pre-tran
 
 ### For testers:
 
-Nothing yet, as transition hasn't begun.
+Nothing yet, as broad testing hasn't begun.
 
 ### For translators:
 
