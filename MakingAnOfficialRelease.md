@@ -9,6 +9,7 @@ The following instructions are for the release manager and detail how to make an
 * Ensure these changes have had some alpha level testing.
   - The most recent (significant) change on beta should have had at least one week of alpha testing.
 * Tag beta1. E.g. release-2019.1beta1.
+  - ?? command line or via Github new release url (with pre-release)?
   - beta will now show up on the snapshots page
   - the auto update system will start offering it to those checking for betas
 * Periodically look at recent issues filed, specifically looking for those with `p1`, `crash` or `appcrash` labels.
