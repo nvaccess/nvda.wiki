@@ -128,15 +128,15 @@ Start date: September 17, 2018
 1. An NVDA version with wxPython 4 must be released. This is a must, as wxPython 4 supports Python 3, which is a stepping stone for Python 3 transition.
 	* Requirement met on September 17, 2018 with release of NVDA 2018.3.
 2. Source code level dependencies must be satisfied. This includes not only wxPython 4, but also ConfigObj, Comtypes, Pyserial, Pywin32 and others.
-	* Requirement met on June 10, 2019
+	* Requirement met on June 10, 2019.
 3. Transition issues must be researched and documented (see above for known issues and proposed workarounds). Use "python 3" label.
-	* As of June 26, 2019, at least 40 issues were identified, along with several pull requests, most of which are resolved.
+	* As of July 13, 2019, at least 40 issues were identified, along with several pull requests, most of which are resolved.
 4. If needed, create pull requests dealing with pre-transition workflow such as making NVDA source code Python 2 and 3 aware (imports, for instance).
-	* As of June 26, 2019, at least 25 transition related pull request were submitted and merged into a staging branch.
+	* As of july 13, 2019, at least 30 transition related pull request were submitted and merged into a staging branch.
 5. Binary dependencies must be satisfied. These include wxPython, Py2exe and others.
 	* Requirement met on June 10, 2019.
 6. Tests must run to completion.
-	* Requirement met on June 26, 2019
+	* Requirement met on June 26, 2019.
 
 Ideal completion: between NVDA 2019.2 and 2019.3 releases (tentatively by July 31, 2019)
 
@@ -177,6 +177,7 @@ Start date: TBD
 
 1. Members of the public should be invited to test a series of try builds meant to test transition work, test add-ons, documentation purposes, community outreach and other steps.
 2. Add-ons community and other stakeholders must be given guidance regarding Python 3 transition.
+3. Add-on developers are asked to start porting their add-ons to Python 3.
 
 Estimated completion for both stages: four to six months after pre-transition steps are completed.
 
@@ -186,7 +187,7 @@ Start date: TBD
 
 1. A beta of NVDA powered by python 3 must be released.
 2. Members of the public should provide beta-level feedback.
-3. Add-on developers are asked to start porting their add-ons to Python 3.
+3. Add-on developers are asked to provide notices regarding python 3 to users.
 4. A stable version of NVDA powered by Python 3 is released.
 5. Post-transition evaluation should take place, including documenting issues found during field testing, more community outreach and other activities.
 6. If needed, attempts to use Python 3 native features should be attempted (see below for a list of possible features and their impact on NVDA).
