@@ -10,7 +10,7 @@ Include information about use cases, design, user experience, etc.
 This allows us to discuss these aspects and any other concerns that might arise, thus potentially avoiding a great deal of wasted time.
 You should generally wait for acceptance of your proposal before you start coding. Please understand that we very likely will not accept changes that are not discussed first.
 
-If this is a minor/trivial change which definitely wouldn't require design, user experience or implementation discussion (e.g. a fix for a typo/obvious coding error or a simple synthesizer/braille display driver), you can just create a pull request rather than using an issue first. However, this should be fairly rare. If in doubt, use an issue first.
+If this is a minor/trivial change which definitely wouldn't require design, user experience or implementation discussion (e.g. a fix for a typo/obvious coding error or a simple synthesizer/braille display driver), you can just create a pull request rather than using an issue first. However, this should be fairly rare. If in doubt, use an issue first. Use this issue to discuss the alternatives you have considered in regards to implementation, design, and user experience. Then give people time to offer feedback.
 
 If this is your first contribution, you will first need to "fork" the NVDA repository on GitHub.
 
@@ -35,12 +35,14 @@ Branches should *never* be based on the "next" branch.
 
 If you are adding a feature or changing something that will be noticeable to the user, you should update the User Guide accordingly.
 
-For anything touching code, Please run `scons tests` before you open your Pull Request, and make sure all the unit tests pass. If possible for your PR, please consider creating a set of unit tests to test your changes.
+For anything touching code, please run `scons tests` before you open your Pull Request, and make sure all the unit tests pass. If possible for your PR, please consider creating a set of unit tests to test your changes. Please also run our linter, see [`tests/lint/readme.md`](https://github.com/nvaccess/nvda/tree/master/tests/lint) for more information.
 
 When it is time to submit your code, you should open a pull request referring to the original issue.
 Code review will then be done on this pull request.
 
 ## Code Style
+
+Code style is enforced with the flake8 linter, see [`tests/lint/readme.md`](https://github.com/nvaccess/nvda/tree/master/tests/lint) for more information.
 
 ### Encoding
 * Where Python files contain non-ASCII characters, they should be encoded in UTF-8.
@@ -54,9 +56,16 @@ Code review will then be done on this pull request.
 ### Indentation
 * Indentation must be done with tabs (one per level), not spaces.
 * When splitting a single statement over multiple lines, just indent one or more additional levels. Don't use vertical alignment; e.g. lining up with the bracket on the previous line.
+  - Be aware that this requires a new-line after an opening parenthesis/bracket/brace if you intend to split the statement over multiple lines.
+  - For the parameter list of function definitions, double indent, this differentiates the parameters and the body of the function.
 
 ### Identifier Names
+* Use descriptive names
+  - name constants to avoid "magic numbers" and hint at intent or origin of the value. Consider, what does this represent?
 * Functions, variables, properties, etc. should use mixed case to separate words, starting with a lower case letter; e.g. `speakText`.
+* Boolean functions or variables
+  - should try to use the positive form of the language (to avoid double negatives like `shouldNotDoSomething = False`)
+  - start with a "question word" to hint at their boolean nature. EG `shouldX`, `isX`, `hasX`
 * Classes should use mixed case to separate words, starting with an upper case letter; e.g. `BrailleHandler`.
 * Constants should be all upper case, separating words with underscores; e.g. `LANGS_WITH_CONJUNCT_CHARS`.
 * Event handlers are prefixed with "event_", and are often in the form "event_ACTION" or "event_OBJECT_ACTION". Where OBJECT refers to the class type that the ACTION refers to.
