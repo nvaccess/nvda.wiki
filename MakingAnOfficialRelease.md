@@ -9,6 +9,7 @@ The following instructions are for the release manager and detail how to make an
 * Merge this commit into beta
 * Create a new pre-release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
   - Tag Version example: `release-2019.2beta3`
+  - Target: `beta`
   - Release Title example: `Release 2019.2beta3`
   - No description necessary for first beta, subsequent betas can describe important additions / removals.
   - Ensure option "This is a pre-release" is checked.
@@ -52,11 +53,12 @@ Normally not required, however, if it is discovered that translations need to be
   - look for any PRs based on `rc`, and review and approve/merge or reject them.
 * Create a new pre-release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
   - Tag Version example: `release-2019.2rc1`
+  - Target: `rc`
   - Release Title example: `Release 2019.2rc1`
   - No description necessary for first RC, subsequent RCs can describe important additions / removals.
   - Ensure option "This is a pre-release" is checked.
   - The tag must have a `release-` prefix.
-  - This creates a new annotated tag. E.g. release-2019.2beta3
+  - This creates a new annotated tag. E.g. release-2019.2rc1
 * Wait for the appVeyor build to complete.
   - Tagging the release triggers this automatically.
   - As part of this, the release will be staged.
@@ -76,11 +78,12 @@ Normally not required, however, if it is discovered that translations need to be
 ## Final release
 * Create a new release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
   - Tag Version example: `release-2019.2`
+  - Target: `rc`
   - Release Title example: `Release 2019.2`
   - No description necessary for final release
   - Ensure option "This is a pre-release" is **not** checked.
   - The tag must have a `release-` prefix.
-  - This creates a new annotated tag. E.g. release-2019.2beta3
+  - This creates a new annotated tag. E.g. release-2019.2
 * Wait for the appVeyor build to complete.
   - Tagging the release triggers this automatically.
   - As part of this, the release will be staged.
