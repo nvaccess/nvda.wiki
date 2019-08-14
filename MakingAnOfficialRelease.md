@@ -111,3 +111,5 @@ Normally not required, however, if it is discovered that translations need to be
     1. In `source/buildVersion.py`, update the `version_year` and/or `version_major` variables for the next version.
        - If the next version is the first version for that year (e.g. 2018.1), also update `copyrightYears`.
     2. Add a heading for the next version in `user_docs/en/changes.t2t`.
+* Scan the launcher executable
+  - Use [VirusTotal](http://www.virustotal.com/). Just submit the direct download URL.
