@@ -89,7 +89,7 @@ Normally not required, however, if it is discovered that translations need to be
   - As part of this, the release will be staged.
 * Publish the staged release.
   - On exbi: `su` to the `nvaccess` user and run `nvdaRelease`
-* Mark the release milestone as done on GitHub.
+* Close the release [milestone](https://github.com/nvaccess/nvda/milestones).
 * Ensure the subsequent milestone is set on issues and pull requests now closed by GitHub automatically.
   1. Get the milestone id for the new release.
      - Go to https://github.com/nvaccess/nvda/milestones
@@ -108,6 +108,6 @@ Normally not required, however, if it is discovered that translations need to be
   - Post on Facebook.
   - Post to the NV Access News email list.
 * Ensure `master` version number and changes file are correct
-    1. In `source/versionInfo.py`, update the `version_year` and/or `version_major` variables for the next version.
+    1. In `source/buildVersion.py`, update the `version_year` and/or `version_major` variables for the next version.
        - If the next version is the first version for that year (e.g. 2018.1), also update `copyrightYears`.
     2. Add a heading for the next version in `user_docs/en/changes.t2t`.
