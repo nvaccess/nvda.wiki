@@ -11,7 +11,7 @@ The following instructions are for the release manager and detail how to make an
   - Tag Version example: `release-2019.2beta3`
   - Release Title example: `Release 2019.2beta3`
   - No description necessary for first beta, subsequent betas can describe important additions / removals.
-  - Check "This is a pre-release" 
+  - Ensure option "This is a pre-release" is checked.
   - The tag must have a `release-` prefix.
   - This creates a new annotated tag. E.g. release-2019.2beta3
   - beta will now show up on the snapshots page
@@ -53,8 +53,8 @@ Normally not required, however, if it is discovered that translations need to be
 * Create a new pre-release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
   - Tag Version example: `release-2019.2rc1`
   - Release Title example: `Release 2019.2rc1`
-  - No description necessary for first beta, subsequent betas can describe important additions / removals.
-  - Check "This is a pre-release" 
+  - No description necessary for first RC, subsequent RCs can describe important additions / removals.
+  - Ensure option "This is a pre-release" is checked.
   - The tag must have a `release-` prefix.
   - This creates a new annotated tag. E.g. release-2019.2beta3
 * Wait for the appVeyor build to complete.
@@ -74,6 +74,18 @@ Normally not required, however, if it is discovered that translations need to be
   - Use [VirusTotal](http://www.virustotal.com/). Just submit the direct download URL.
 
 ## Final release
+* Create a new release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
+  - Tag Version example: `release-2019.2`
+  - Release Title example: `Release 2019.2`
+  - No description necessary for final release
+  - Ensure option "This is a pre-release" is **not** checked.
+  - The tag must have a `release-` prefix.
+  - This creates a new annotated tag. E.g. release-2019.2beta3
+* Wait for the appVeyor build to complete.
+  - Tagging the release triggers this automatically.
+  - As part of this, the release will be staged.
+* Publish the staged release.
+  - On exbi: `su` to the `nvaccess` user and run `nvdaRelease`
 * Mark the release milestone as done on GitHub.
 * Ensure the subsequent milestone is set on issues and pull requests now closed by GitHub automatically.
   1. Get the milestone id for the new release.
