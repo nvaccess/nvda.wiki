@@ -11,6 +11,7 @@ The following instructions are for the release manager and detail how to make an
   - Tag Version example: `release-2019.2beta3`
   - Release Title example: `Release 2019.2beta3`
   - No description necessary for first beta, subsequent betas can describe important additions / removals.
+  - Check "This is a pre-release" 
   - The tag must have a `release-` prefix.
   - This creates a new annotated tag. E.g. release-2019.2beta3
   - beta will now show up on the snapshots page
@@ -53,6 +54,7 @@ Normally not required, however, if it is discovered that translations need to be
   - Tag Version example: `release-2019.2rc1`
   - Release Title example: `Release 2019.2rc1`
   - No description necessary for first beta, subsequent betas can describe important additions / removals.
+  - Check "This is a pre-release" 
   - The tag must have a `release-` prefix.
   - This creates a new annotated tag. E.g. release-2019.2beta3
 * Wait for the appVeyor build to complete.
