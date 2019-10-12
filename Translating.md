@@ -20,7 +20,7 @@ Translators should ensure their translation is up to date by (UTC 00:00 on 14 Fe
 
 Status for existing NVDA localizations are provided below. If you would like to improve or would like to work on a new language, please write to the NVDA translations email list.
 Information updated as of October 2019 (2019.2.1).
-When 2019.2.1 is listed in the last updated column, it means that the localization is fully up to date and is ready for the current release. For the purposes of the information below, "up to date" refers to interface translation of at least 95%.
+When 2019.2.1 is listed in the last updated column, it means that the localization is fully up to date and is ready for the current release. For the purposes of the information below, "up to date" refers to interface translation of at least 98%.
 
 | Language | Status | Last updated |
 |------------|----------|----------------|
@@ -31,19 +31,19 @@ When 2019.2.1 is listed in the last updated column, it means that the localizati
 | bg: Bulgarian | Up to date. | 2019.2.1 |
 | CA: Catalan | Work in progress. | 2018.4 |
 | CKB: Central Kurdish | Maintainer needed, hasn't begun. | n.a. |
-| cs: Czech | Documentation incomplete (Sept 2017), interface Up to date. | 2019.2.1 | 
+| cs: Czech |  Up to date, Documentation incomplete (Sept 2017). | 2019.2.1 | 
 | da: Danish | Up to date. | 2019.2.1 | 
 | de: German | Up to date. | 2019.2.1 | 
 | de_CH: Swiss German | work in progress. | 2018.3 | 
-| el: Greek | Documentation out of date Nov 2017, NVDA interface up to date | 2019.2.1 |
+| el: Greek | Up to date, Documentation incomplete (Sep 2017). | 2019.2.1 |
 | es: Spanish | Up to date. | 2019.2.1 | 
-| es_CO: Spanish (Columbia) | Not complete/out of date, maintainer needed. | Jul 2016|
+| es_CO: Spanish (Columbia) | Out of date, maintainer needed. | Jul 2016|
 | fa: Farsi | Work in progress | 2019.1 |
 | fi: Finnish | Up to date. | 2019.2.1 | 
 | fr: French | Up to date. | 2019.2.1 | 
 | ga: Gaeilge (Ireland) | Interface: work in progress. | Dez 2018 |
 | gl: Galician | Up to date. | 2019.2.1 | 
-| he: Hebrew | Documentation out of date (Feb 2017). NVDA interface Up to date. | 2019.2.1 |
+| he: Hebrew | Up to date, documentation incomplete (Feb 2017). | 2019.2.1 |
 | hi: Hindi | Up to date, documentation missing. | 2019.2.1 |
 | hr: Croatian | Up to date. | 2019.2.1 |
 | hu: Hungarian | Up to date, Documentation incomplete (Feb 2018). | 2019.2.1 |
