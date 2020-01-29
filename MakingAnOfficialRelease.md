@@ -7,16 +7,7 @@ The following instructions are for the release manager and detail how to make an
   - Generally master should be healthy (all checks passing and no known regressions).
   - The most recent (significant) change should have had at least one week of alpha testing.
 * Merge this commit into beta
-* Create a new pre-release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
-  - Tag Version example: `release-2019.2beta3`
-  - Target: `beta`
-  - Release Title example: `Release 2019.2beta3`
-  - No description necessary for first beta, subsequent betas can describe important additions / removals.
-  - Ensure option "This is a pre-release" is checked.
-  - The tag must have a `release-` prefix.
-  - This creates a new annotated tag. E.g. release-2019.2beta3
-  - beta will now show up on the snapshots page
-  - Auto update system will start offering it to those checking for betas
+* Create a [new pre-release / annotated tag](#create-the-release--annotated-tag)
 * Do a review of the `user_docs/en/changes.t2t` file.
   - Ask for a second review.
 
@@ -51,14 +42,7 @@ Normally not required, however, if it is discovered that translations need to be
   - For RC1+, merge `beta` to `rc`
 * Check for PRs against `rc`
   - look for any PRs based on `rc`, and review and approve/merge or reject them.
-* Create a new pre-release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
-  - Tag Version example: `release-2019.2rc1`
-  - Target: `rc`
-  - Release Title example: `Release 2019.2rc1`
-  - No description necessary for first RC, subsequent RCs can describe important additions / removals.
-  - Ensure option "This is a pre-release" is checked.
-  - The tag must have a `release-` prefix.
-  - This creates a new annotated tag. E.g. release-2019.2rc1
+* Create a [new pre-release / annotated tag](#create-the-release--annotated-tag)
 * Wait for the appVeyor build to complete.
   - Tagging the release triggers this automatically.
   - As part of this, the release will be staged.
@@ -76,14 +60,7 @@ Normally not required, however, if it is discovered that translations need to be
   - Use [VirusTotal](http://www.virustotal.com/). Just submit the direct download URL.
 
 ## Final release
-* Create a new release with the [Github new release page](https://github.com/nvaccess/nvda/releases/new)
-  - Tag Version example: `release-2019.2`
-  - Target: `rc`
-  - Release Title example: `Release 2019.2`
-  - No description necessary for final release
-  - Ensure option "This is a pre-release" is **not** checked.
-  - The tag must have a `release-` prefix.
-  - This creates a new annotated tag. E.g. release-2019.2
+* Create a [new release / annotated tag](#create-the-release--annotated-tag)
 * Wait for the appVeyor build to complete.
   - Tagging the release triggers this automatically.
   - As part of this, the release will be staged.
@@ -113,3 +90,36 @@ Normally not required, however, if it is discovered that translations need to be
     2. Add a heading for the next version in `user_docs/en/changes.t2t`.
 * Scan the launcher executable
   - Use [VirusTotal](http://www.virustotal.com/). Just submit the direct download URL.
+
+
+## Create the release / annotated tag
+* Checkout the version to release.
+  - `git fetch`
+  - `git checkout origin/<branch>`
+  - Where <branch> is:
+    - For a beta: `beta`
+    - For an RC: `rc`
+    - For a release: `rc`
+* Create a new annotated tag in git, and push to github.
+  - `git tag -a <tag name> -m "<message>"`
+  - `git push origin <tag name>`
+  - The tag must have a `release-` prefix. EG:
+    - Beta: `release-2019.2beta3`
+    - RC: `release-2019.2rc1`
+    - Release: `release-2019.2`
+  - The first line of the message should contain the name of the release. EG:
+    - Beta: `Release 2019.2beta3`
+    - RC: `Release 2019.2rc1`
+    - Release: `Release 2019.2`
+  - The message may contain extra information (after a blank line) relevant to this specific release.
+  - The release will now show up on the snapshots page (under `beta` or `RC`)
+  - Auto update system will start offering it to those checking for betas
+* Convert annotated tag into a GitHub release with the [Github new release page](https://github.com/nvaccess/nvda/tags)
+  - Click on the tag menu button, shown as "..." and choose "Create Release"
+  - Release Title example: `Release 2019.2beta3`, 
+  - No description necessary for first beta / RC / Release, subsequent beta / RC / Release can describe important additions / removals.
+  - For `beta` and `RC`, ensure option "This is a pre-release" is checked.
+
+### Reasoning
+
+GitHub "releases" are formatted differently, can include metadata such as 'pre-release' and can have binaries attached. In the future, we would like to move to a more automated system that creates this release from the appveyor script and attaches the binaries. Unfortunately GitHub releases don't create an "annotated tag" in git, as such the tag for the release does not have a date or message.
