@@ -96,7 +96,7 @@ Normally not required, however, if it is discovered that translations need to be
 * Checkout the version to release.
   - `git fetch`
   - `git checkout origin/<branch>`
-  - Where <branch> is:
+  - Where `<branch>` is:
     - For a beta: `beta`
     - For an RC: `rc`
     - For a release: `rc`
