@@ -36,7 +36,7 @@ Normally not required, however, if it is discovered that translations need to be
     1. `mr up`
     1. `cd ../srt`
     1. `mr up`
-    1. `mr svn2nvda`
+    1. `mr svn2nvda` **Note:** This may take a few minutes.
     1. `exit` To return to your own user.
     - **Note:** This updates `beta` with the new translations.
 * Locally, update the `rc` branch and push to Github
