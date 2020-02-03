@@ -31,14 +31,15 @@ Normally not required, however, if it is discovered that translations need to be
   - Looking at recent issues filed, specifically looking for those with `P1`, `crash` or `appcrash` labels.
 * If this is `RC1`, update translations:
     1. Log into `exbi`
-    1. `su` to `nvdal10n`
+    1. Switch user to nvdal10n: `sudo su nvdal10n`
     1. `cd ~/mr/mainNVDACode`
     1. `mr up`
     1. `cd ../srt`
     1. `mr up`
     1. `mr svn2nvda`
+    1. `exit` To return to your own user.
     - **Note:** This updates `beta` with the new translations.
-* Update the `rc` branch
+* Locally, update the `rc` branch and push to Github
   - For RC1, reset the `rc` branch to `beta`
   - For RC1+, merge `beta` to `rc`
 * Check for PRs against `rc`
@@ -48,7 +49,9 @@ Normally not required, however, if it is discovered that translations need to be
   - Tagging the release triggers this automatically.
   - As part of this, the release will be staged.
 * Publish the staged release.
-  - On exbi: `su` to the `nvaccess` user and run `nvdaRelease`
+  - Connect to `exbi`
+  - Switch user to nvaccess: `sudo su nvaccess`
+  - Run `nvdaRelease`
 * Publicise the release.
   - Add a blog post on  www.nvaccess.org
     - Put post in the `Development` category. It should never be placed in the `News` category.
