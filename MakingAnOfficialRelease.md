@@ -42,7 +42,8 @@ Normally not required, however, if it is discovered that translations need to be
 * Locally, update the `rc` branch and push to Github
   - For RC1, reset the `rc` branch to `beta`
   - For RC1+, merge `beta` to `rc`
-* Check for PRs against `rc`
+* Check for PRs against `rc`, this is more likely after the first RC release.
+  - Use [search on PR page `is:pr is:open base:rc`](https://github.com/nvaccess/nvda/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aopen+base%3Arc)
   - look for any PRs based on `rc`, and review and approve/merge or reject them.
 * Create a [new pre-release / annotated tag](#create-the-release--annotated-tag)
 * Wait for the appVeyor build to complete.
