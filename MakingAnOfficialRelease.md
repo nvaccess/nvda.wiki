@@ -30,13 +30,14 @@ Normally not required, however, if it is discovered that translations need to be
 * Ensure it is safe to release an RC.
   - Looking at recent issues filed, specifically looking for those with `P1`, `crash` or `appcrash` labels.
 * If this is `RC1`, update translations:
-    1. Log into exbi and su to nvdal10n.
-    2. `cd ~/mr/mainNVDACode`
-    3. `mr up`
-    4. `cd ../srt`
-    5. `mr up`
-    6. `mr svn2nvda`
-  - Note, this updates `beta` with the new translations.
+    1. Log into `exbi`
+    1. `su` to `nvdal10n`
+    1. `cd ~/mr/mainNVDACode`
+    1. `mr up`
+    1. `cd ../srt`
+    1. `mr up`
+    1. `mr svn2nvda`
+    - **Note:** This updates `beta` with the new translations.
 * Update the `rc` branch
   - For RC1, reset the `rc` branch to `beta`
   - For RC1+, merge `beta` to `rc`
