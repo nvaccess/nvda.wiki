@@ -131,8 +131,8 @@ GitHub "releases" are formatted differently, can include metadata such as 'pre-r
     - Excluding the first pre-release, include a list of changes since the last pre-release.
   - **For Final release:** Put post in the `Releases` category.
   - It should never be placed in the `News` category.
-- Email nvda-devel list
-- Email nvda-translations list
+- Post to [nvda-devel list](https://groups.io/g/nvda-devel/post)
+- Post to [nvda-translations list](https://groups.io/g/nvda-translations/post)
 - Post to Twitter
 - Post on Facebook.
 - Post to the NV Access News email list.
