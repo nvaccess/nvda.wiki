@@ -11,7 +11,7 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
 * Do a review of the `user_docs/en/changes.t2t` file.
   - Ask for a second review.
 * Create a [new pre-release / annotated tag](#create-the-release--annotated-tag)
-* Wait for the `appVeyor` build to complete.
+* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete.
 * [Scan the launcher executable](#scan-the-build)
 * [Publish the staged release](#publish-the-staged-release)
 * [Publicize the release.](#publicize-the-release)
@@ -54,14 +54,14 @@ Normally not required, however, occasionally to fix a critical issue requires ch
   - For RC1, reset the `rc` branch to `beta`
   - For RC1+, merge `beta` to `rc`
 * Create a [new pre-release / annotated tag](#create-the-release--annotated-tag)
-* Wait for the `appVeyor` build to complete.
+* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete.
 * [Scan the launcher executable](#scan-the-build)
 * [Publish the staged release](#publish-the-staged-release)
 * [Publicize the release.](#publicize-the-release)
 
 ## Final release
 * Create a [new release / annotated tag](#create-the-release--annotated-tag)
-* Wait for the `appVeyor` build to complete.
+* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete.
 * [Scan the launcher executable](#scan-the-build)
 * [Publish the staged release](#publish-the-staged-release)
 * [Publicize the release.](#publicize-the-release)
