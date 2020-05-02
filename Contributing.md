@@ -101,3 +101,17 @@ Code style is enforced with the flake8 linter, see [`tests/lint/readme.md`](http
 # Translators: The name of a category of NVDA commands.
 SCRCAT_TEXTREVIEW = _("Text review")
 ```
+* Lengthy translatable strings can be split across multiple lines, taking advantage of Python's implicit line joining inside parentheses. Translators comment can span multiple lines as well. For example:
+```
+self.copySettingsButton = wx.Button(
+	self,
+	label=_(
+		# Translators: The label for a button in general settings to copy
+		# current user settings to system settings (to allow current
+		# settings to be used in secure screens such as User Account
+		# Control (UAC) dialog).
+		"Use currently saved settings during sign-in and on secure screens"
+		" (requires administrator privileges)"
+	)
+)
+```
