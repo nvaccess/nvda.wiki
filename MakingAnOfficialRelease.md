@@ -6,7 +6,7 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
 ## Beta release (pre-release)
 * Decide which commit to start the beta from.
   - Generally master should be healthy (all checks passing and no known regressions).
-  - The most recent (significant) change should have had at least one week of alpha testing.
+  - In the past, the commit chosen should ensure that the most recent (significant) change should have had at least one week of alpha testing. This restriction has been relaxed somewhat to speed up the beta process. Lead developers should use their discretion to choose an appropriate branching point. If necessary, changes can be reverted or new changes added to the beta to address issues.
 * Merge this commit into beta
 * Do a review of the `user_docs/en/changes.t2t` file.
   - Ask for a second review.
