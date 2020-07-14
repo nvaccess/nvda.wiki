@@ -39,6 +39,9 @@ Normally not required, however, occasionally to fix a critical issue requires ch
 ## Release candidates (pre-release)
 * Ensure it is safe to release an RC.
   - Looking at recent issues filed, specifically looking for those with `p1`, `bug/crash` or `bug/app-crash` labels.
+* Check for PRs against `beta`.
+  - Use [search on PR page `is:pr is:open base:beta`](https://github.com/nvaccess/nvda/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aopen+base%3Abeta)
+  - Look for any PRs based on `beta`, and review and approve/merge or reject them.
 * Check for PRs against `rc`, this is more likely after the first RC release.
   - Use [search on PR page `is:pr is:open base:rc`](https://github.com/nvaccess/nvda/pulls?utf8=%E2%9C%93&q=is%3Apr+is%3Aopen+base%3Arc)
   - Look for any PRs based on `rc`, and review and approve/merge or reject them.
