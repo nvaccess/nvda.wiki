@@ -5,6 +5,7 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
 
 ## Beta release (pre-release)
 * Decide which commit to start the beta from.
+  - This will be the branch off point for the new release. Prior to this (but after the previous "final" release) master can be merged into beta at any point. After the branch of point master will move on and PR's required in this release should target the beta branch.
   - Generally master should be healthy (all checks passing and no known regressions).
   - In the past, the commit chosen should ensure that the most recent (significant) change should have had at least one week of alpha testing. This restriction has been relaxed somewhat to speed up the beta process. Lead developers should use their discretion to choose an appropriate branching point. If necessary, changes can be reverted or new changes added to the beta to address issues.
 * Create a branch from this commit, create a PR from this branch targeting beta
@@ -19,6 +20,8 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
 * [Scan the launcher executable](#scan-the-build)
 * [Publish the staged release](#publish-the-staged-release)
 * [Publicize the release.](#publicize-the-release)
+* [Update auto milestone ID](#update-auto-milestone-id)
+* [Update NVDA version in `master`](#update-nvda-version-in-master)
 
 ### During the Beta period
 * Periodically look at recent issues filed, specifically looking for those with `p1`, `bug/crash` or `bug/app-crash` labels.
@@ -75,8 +78,6 @@ Normally not required, however, occasionally to fix a critical issue requires ch
 * [Publish the staged release](#publish-the-staged-release)
 * [Publicize the release.](#publicize-the-release)
 * Close the release [milestone](https://github.com/nvaccess/nvda/milestones).
-* [Update auto milestone ID](#update-auto-milestone-id)
-* [Update NVDA version in `master`](#update-nvda-version-in-master)
 
 ## Create the release / annotated tag
 * Checkout the version to release.
