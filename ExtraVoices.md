@@ -35,6 +35,9 @@ browsing text and menus at high reading speed. A
 donation to NVDA is granted for each sold unit of infovox4. For more information, evaluation versions and a list of distributors, please
 visit the official [Infovox4 page](http://www.acapela-group.com/infovox/).
 
+## Next Up Ivona
+Ivona™ voices may be purchased with TextAloud 4 or alone for use with SAPI5 speech software.  They are available in over 20 languages with multiple voices for each language.  Visit the official [Next Up Ivona TTS page](https://nextup.com/ivona/) to listen to a demo of each voice, and purchase.
+
 ## Microsoft Speech API version 5
 NVDA supports Microsoft SAPI5 voices. There are many commercial SAPI5 voices available to purchase and download online, however most computers will already have at least one SAPI5 voice already installed ready to use with NVDA. To use SAPI5, go to Synthesizer... under Preferences in the NVDA menu, and select Microsoft Speech API version 5. Now from NVDA's voice settings dialog (also under preferences) you can choose from the available voices.
 
