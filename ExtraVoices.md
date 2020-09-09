@@ -1,29 +1,39 @@
 # Extra Voices for NVDA
-NVDA already comes packaged with its own speech synthesizer called [eSpeak](http://espeak.sourceforge.net/). It is very responsive, has the ability to speak in over 30 languages, is understandable at fast rates, and is very tiny. As it is built right in, it will be available on any system you choose to run NVDA.
+NVDA uses the Windows OneCore Voices by default.  These are natural sounding voices which are included with Windows 10.  Additional Windows OneCore Voices can be installed with the "Add voices" button on the "Speech settings" page in Windows settings.  A list of voices is available from: [Microsoft's supported languages and Voices](https://support.microsoft.com/en-au/help/22805/windows-10-supported-narrator-languages-voices) page.
 
-However, as some users feel it sounds a little robotic and would prefer something a little more friendly sounding, a list of speech synthesizers has been created, to help you find a voice that suits your needs. Each synthesizer in the list has been marked as either free or commercial.
+NVDA also comes packaged with a speech synthesizer called [eSpeak-NG](https://github.com/espeak-ng/espeak-ng). It is very responsive and has the ability to speak in over 120 languages and dialects.  eSpeak-NG is understandable at fast rates, and is very tiny. As it is built right in, it will be available on any system you choose to run NVDA.
 
-## Code Factory Eloquence and Vocalizer Expressive Add-on for NVDA
+To select the synthesizer to use, press **NVDA+control+s** to open NVDA's synthesizer dialog.  Use the **arrow keys** to select an option from the list, and press **enter** to activate it.  More information on this dialog is available on the [Select Synthesizer Dialog in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SelectSynthesizer).
+
+Next, to adjust the options of the current synthesizer, press **NVDA+control+v** to open NVDA's speech settings.  On this page, the speech rate, pitch and other options can be set.  One option is to select the "Voice" used.  Some synthesizers provide male and female options, or different regional dialects or accents.  More information is available on [Speech Settings in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SpeechSettings).
+
+The Synth Settings ring can also be used to change voice options.  Press **NVDA+control+arrows** (Laptop: **NVDA+shift+control+arrows**) to adjust options using the synth settings ring.  More information is available on the [Synth Settings Ring in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SynthSettingsRing).
+
+NVDA also supports Microsoft Speech API version 5 (SAPI5) voices.  These voices are also included with Windows from Windows XP through to Windows 10.  There are also many other SAPI 5 voices available for purchase or download.  To use a SAPI 5 voice, select "Microsoft Speech API Version 5" in the Synthesizer dialog, and the specific SAPI 5 voice to use from the speech settings.
+
+There are many other synthesizers available, both free and commercial.  This list of speech synthesizers has been created to help you find a voice that suits your needs. Each synthesizer in the list has been marked as either free or commercial and works with the [Current Release of NVDA](https://www.nvaccess.org/download/).  The list below is in no particular order.  At the bottom of the page is a section of "Legacy" synthesizers.  These are no longer supported and only work with older versions of NVDA.
+
+## Code Factory Eloquence and Vocalizer Expressive Add-on for NVDA _(Commercial)_
 This add-on brings the popular Eloquence and Vocalizer Text-To-Speech synthesizers to NVDA, bundled as a single product. It can be used whether you have installed NVDA or are running it portably. With Eloquence, 10 languages are supported, and 45 languages are supported with Vocalizer. 10% of all sales are donated to NV Access to support the NVDA project.
 
 For more information or to try or buy the product, please visit the official [Eloquence and Vocalizer Expressive Add-on for NVDA product page](http://codefactoryglobal.com/app-store/voices-for-nvda/).
 
-## Acapela TTS Voices for NVDA
+## Acapela TTS Voices for NVDA _(Commercial)_
 Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NVDA, in several languages. Acapela TTS voices for NVDA is a highly responsive speech synthesizer that provides a seamless navigation experience together with NVDA. Two type of voices are available, the High-Quality voices with a very natural and pleasant sound, and the Colibri voices with a slightly more robotic sound but highly performing and intelligible, particularly at higher speech rates. Acapela TTS voices for NVDA can be purchased online, for each sale a donation of 10 Euros is donated to NV Access to support the NVDA project.
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
-## Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
+## Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham _(Commercial)_
 This add-on brings the popular Eloquence and Vocalizer voices including
 Lekha and Sangita to NVDA, bundled as a single product. 10% of all sales
 will go towards supporting the development of the NVDA project.
 For more information or to buy the product, please visit [www.saksham.org](http://www.saksham.org).
 
-## Nuance Vocalizer
+## Nuance Vocalizer _(Commercial)_
 The Vocalizer range of voices from Nuance, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. Whether you use NVDA installed on one computer, or carry it around with you for access at anytime on a USB flash drive, these performant and high-quality voices will be there when you need them. Purchasing Vocalizer from Tiflotecnia or its resellers today gives you access to over 50 different voices covering more than 30 major languages.
 
 For more information about Vocalizer with NVDA, trial downloads and a list of distributors, please visit the official  [Vocalizer NVDA website](http://www.vocalizer-nvda.com/). 
 
-## Infovox4 from Acapela Group
+## Infovox4 from Acapela Group _(Commercial)_
 Infovox4 is a product based on the text-to-speech voices from Acapela-Group,
 available in more than 20 languages. It is shipped as a USB drive containing a copy of NVDA, pre-configured to use the included Acapela voices. It provides
 instantaneous access to any PC by just plugging in the USB, without need of
@@ -35,60 +45,26 @@ browsing text and menus at high reading speed. A
 donation to NVDA is granted for each sold unit of infovox4. For more information, evaluation versions and a list of distributors, please
 visit the official [Infovox4 page](http://www.acapela-group.com/infovox/).
 
-## Next Up Ivona
+## Next Up Ivona _(Commercial)_
 Ivona™ voices may be purchased with TextAloud 4 or alone for use with SAPI5 speech software.  They are available in over 20 languages with multiple voices for each language.  Visit the official [Next Up Ivona TTS page](https://nextup.com/ivona/) to listen to a demo of each voice, and purchase.
 
-## Microsoft Speech API version 5
-NVDA supports Microsoft SAPI5 voices. There are many commercial SAPI5 voices available to purchase and download online, however most computers will already have at least one SAPI5 voice already installed ready to use with NVDA. To use SAPI5, go to Synthesizer... under Preferences in the NVDA menu, and select Microsoft Speech API version 5. Now from NVDA's voice settings dialog (also under preferences) you can choose from the available voices.
-
-### Pre-installed voices
-For English versions of Windows XP, Microsoft Sam is already included, and on Windows 7, you have access to the rather popular Microsoft Anna. Non-English versions of Windows may have other voices available.
 
 ## Portable voices
 The following speech synthesizers can all be installed in to your NVDA user configuration directory, meaning that they can be carried around with NVDA on a USB key or other storage device where ever you go. The voices will of course also work with an installed copy of NVDA. 
 
-### Svox Pico (free)
-Svox Pico is a rather small but human sounding  synthesizer that supports English U.S., English U.K., Spanish, French, Italian, and German languages.
-
-* [Download SVox Pico for NVDA 2012.2 and higher](http://files.nvaccess.org/nvda-addons/svox-pico-2.0.nvda-addon)
-
-To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
-
-### Festival (Free)
-Another synthesizer that attempts to offer more natural sounding voices though slightly larger and less responsive than SVox Pico.
-This package provides two English and one Czech voices.
-
-[Download Festival for NVDA 2012.2 or higher](http://files.nvaccess.org/nvda-addons/festivalTts-2.0.nvda-addon)
-
-To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
-
-### Mongolian Female TTS
-
-Mongolian Female TTS is a free Sapi5 speech synthesis for the
-Mongolian language by Innovation Development Centre for the Blind,
-Mongolia
-
-[Download Mongolian Female TTS](https://www.idc-mn.info/)
-
-### Newfon (Free)
-Newfon is a synthesizer by Sergey Shishmintzev which supports the Russian and Ukrainian languages.
-
-[Download NewFon for NVDA](http://files.nvaccess.org/nvda-addons/newfon.nvda-addon)
-
-To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
-
-### RHVoice (Free)
+### RHVoice _(Free)_
 RHVoice is a speech synthesizer supporting English, Esperanto, Georgian, Russian languages.
 
 [project page](https://github.com/Olga-Yakovleva/RHVoice/wiki)
 
-### NV Speech Player
+### NV Speech Player _(Free)_
 NV Speech Player is a free and open-source speech synthesizer currently being developed by NV Access, that strives to provide a voice similar to Eloquence or Dectalk.
 This Klatt-based formant synthesizer is currently in the prototype stage, but, NV Access welcomes testing by the community, so that it can be further enhanced. NV Speech Player only speaks in English, but there are plans to extend it to other languages, once work on English is fully complete.
 You can read more about NV Speech Player, and download a copy, at:
-[the NV Speech Player project page](http://bitbucket.com/nvaccess/speechplayer).
+[the NV Speech Player add-on page](https://addons.nvda-project.org/addons/nvSpeechPlayer.en.html).
 
-## Microsoft Speech Platform (Free)
+
+## Microsoft Speech Platform _(Free)_
 The Microsoft Speech Platform provides voices for many languages which are normally used in the development of server-based speech applications. These voices can also be used with NVDA.
 
 To use these voices, you will need to install two components:
@@ -101,3 +77,39 @@ To use these voices, you will need to install two components:
   This page includes many files for both speech recognition and text-to- speech. Choose the files containing the TTS data for the desired languages/voices. For example, the file MSSpeech_TTS_en-US_ZiraPro.msi is a U.S. English voice.
   You don't need to install the MSSpeech_SR MSI files, as those are not
  voices, rather they are for speech recognition.
+
+
+## Legacy voices
+The following voices are no longer supported and do not work with the current version of NVDA.  They are left for 
+
+### Svox Pico _(Free)_
+Svox Pico is a rather small but human sounding  synthesizer that supports English U.S., English U.K., Spanish, French, Italian, and German languages.
+
+* [Download SVox Pico for NVDA 2012.2 and higher](http://files.nvaccess.org/nvda-addons/svox-pico-2.0.nvda-addon)
+
+To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
+
+### Festival _(Free)_
+Another synthesizer that attempts to offer more natural sounding voices though slightly larger and less responsive than SVox Pico.
+This package provides two English and one Czech voices.
+
+[Download Festival for NVDA 2012.2 or higher](http://files.nvaccess.org/nvda-addons/festivalTts-2.0.nvda-addon)
+
+To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
+
+### Mongolian Female TTS _(Free)_
+
+Mongolian Female TTS is a free Sapi5 speech synthesis for the
+Mongolian language by Innovation Development Centre for the Blind,
+Mongolia
+
+[Download Mongolian Female TTS](https://www.idc-mn.info/)
+
+### Newfon _(Free)_
+Newfon is a synthesizer by Sergey Shishmintzev which supports the Russian and Ukrainian languages.
+
+[Download NewFon for NVDA](http://files.nvaccess.org/nvda-addons/newfon.nvda-addon)
+
+To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
+
+
