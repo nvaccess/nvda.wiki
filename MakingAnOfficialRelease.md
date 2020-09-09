@@ -155,9 +155,9 @@ GitHub "releases" are formatted differently, can include metadata such as 'pre-r
 ## Update auto milestone ID
 This ensures correct milestone is set on issues and pull requests now closed by GitHub automatically.
 1. Get the milestone id for the new release.
-  - Go to https://github.com/nvaccess/nvda/milestones
-  - Look at the link URL for the relevant milestone.
-  - The number at the end is the `id`.
+   - Go to https://github.com/nvaccess/nvda/milestones
+   - Look at the link URL for the relevant milestone.
+   - The number at the end is the `id`.
 1. Log into exbi
 1. Swap to nvaccess user: `sudo su nvaccess`
 1. Edit `~nvaccess/data/nvaServer.conf`
