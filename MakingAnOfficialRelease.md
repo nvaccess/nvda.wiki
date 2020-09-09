@@ -18,8 +18,8 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
     - Generally master should be healthy (all checks passing and no known regressions).
     - In the past, the commit chosen should ensure that the most recent (significant) change should have had at least one week of alpha testing. This restriction has been relaxed somewhat to speed up the beta process. Lead developers should use their discretion to choose an appropriate branching point. If necessary, changes can be reverted or new changes added to the beta to address issues.
 * Create a PR adding highlights for the release **(squash merge)**.
-  - Based of `branchForX`
-  - Targetting either `branchForX` or beta dependent on whether the branching PR has been merged yet. 
+  - Based on `branchForX`
+  - Targeting either `branchForX` or beta dependent on whether the branching PR has been merged yet. 
 * Create a PR to move master on to the next release dev cycle **(squash merge)**.
   * Add a new section to the change log.
   * [Update NVDA version in `master`](#update-nvda-version-in-master)
