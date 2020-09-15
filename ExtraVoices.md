@@ -96,7 +96,7 @@ RHVoice is a portable voices which can be installed in to your NVDA user configu
 The following voices are no longer supported and do not work with the current version of NVDA.  The last known NVDA version each worked with is listed (where known).
 
 ### Festival *(Free)* _(Last known compatible version: NVDA 2019.3.1)_
-Another synthesizer that attempts to offer more natural sounding voices though slightly larger and less responsive than SVox Pico.
+A synthesizer which attempts to offer more natural sounding voices though slightly larger and less responsive than SVox Pico (listed below).
 This package provides two English and one Czech voices.
 
 [Download Festival for NVDA 2012.2 or higher](http://files.nvaccess.org/nvda-addons/festivalTts-2.0.nvda-addon)
