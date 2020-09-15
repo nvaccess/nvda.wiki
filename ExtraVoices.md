@@ -70,6 +70,13 @@ To use these voices, you will need to install two components:
   You don't need to install the MSSpeech_SR MSI files, as those are not
  voices, rather they are for speech recognition.
 
+### Mongolian Female TTS
+
+Mongolian Female TTS is a free Sapi5 speech synthesis for the
+Mongolian language by Innovation Development Centre for the Blind,
+Mongolia
+
+[Download Mongolian Female TTS](https://www.idc-mn.info/)
 
 ### NV Speech Player
 NV Speech Player is a free and open-source speech synthesizer currently being developed by NV Access, that strives to provide a voice similar to Eloquence or Dectalk.
@@ -95,14 +102,6 @@ This package provides two English and one Czech voices.
 [Download Festival for NVDA 2012.2 or higher](http://files.nvaccess.org/nvda-addons/festivalTts-2.0.nvda-addon)
 
 To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
-
-### Mongolian Female TTS *(Free)* _(Last known compatible version: NVDA 2019.3.1)_
-
-Mongolian Female TTS is a free Sapi5 speech synthesis for the
-Mongolian language by Innovation Development Centre for the Blind,
-Mongolia
-
-[Download Mongolian Female TTS](https://www.idc-mn.info/)
 
 ### Newfon *(Free)* _(Last known compatible version: NVDA 2019.3.1)_
 Newfon is a synthesizer by Sergey Shishmintzev which supports the Russian and Ukrainian languages.
