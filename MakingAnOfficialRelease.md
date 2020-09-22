@@ -28,8 +28,9 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
 ## Beta release (pre-release)
 * Create a [new annotated tag](#create-the-release--annotated-tag)
   - A beta doesn't need a pre-release entry on GitHub. Save that for RC and releases
-* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete.
+* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete, consider writing a draft of the release post.
 * [Scan the launcher executable](#scan-the-build)
+* Create a [new pre-release on GitHub](#convert-annotated-tag-into-a-gitHub-release)
 * [Publish the staged release](#publish-the-staged-release)
 * [Publicize the release.](#publicize-the-release)
 
@@ -74,18 +75,18 @@ Normally not required, however, occasionally to fix a critical issue requires ch
   - For RC1, reset the `rc` branch to `beta`
   - For RC1+, merge `beta` to `rc`
 * Create a [annotated tag](#create-the-release--annotated-tag)
-* Create a [new pre-release on GitHub](#convert-annotated-tag-into-a-gitHub-release)
-* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete.
+* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete, consider writing a draft of the release post.
 * [Scan the launcher executable](#scan-the-build)
+* Create a [new pre-release on GitHub](#convert-annotated-tag-into-a-gitHub-release)
 * [Publish the staged release](#publish-the-staged-release)
 * [Publicize the release.](#publicize-the-release)
 
 ## Final release
 * Create a [annotated tag](#create-the-release--annotated-tag)
-* Create a [new release on GitHub](#convert-annotated-tag-into-a-gitHub-release)
-* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete.
+* Wait for the [`appVeyor` build](https://ci.appveyor.com/project/nvaccess/nvda/history) to complete, consider writing a draft of the release post.
 * [Scan the launcher executable](#scan-the-build)
 * [Publish the staged release](#publish-the-staged-release)
+* Create a [new release on GitHub](#convert-annotated-tag-into-a-gitHub-release)
 * [Publicize the release.](#publicize-the-release)
 * Close the release [milestone](https://github.com/nvaccess/nvda/milestones).
 
