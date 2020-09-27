@@ -22,6 +22,10 @@ Commercial synthesizers are not free.  These generally come with a trial period 
 Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NVDA, in several languages. Acapela TTS voices for NVDA is a highly responsive speech synthesizer that provides a seamless navigation experience together with NVDA. Two type of voices are available, the High-Quality voices with a very natural and pleasant sound, and the Colibri voices with a slightly more robotic sound but highly performing and intelligible, particularly at higher speech rates. Acapela TTS voices for NVDA can be purchased online, for each sale a donation of 10 Euros is donated to NV Access to support the NVDA project.
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
+### CereProc Voices
+CereProc offers a range of voices in many accents. We can create amazing new voices quickly due to our innovative voice creation system. Many of our voices are built exclusively for specific customers and applications. The samples on the CereProc site demonstrate CereProc's non-exclusive range of voices.
+For demos and to purchase, please visit the [CereProc Voices page](https://www.cereproc.com/en/products/voices).
+
 ### Eloquence and Vocalizer Expressive Add-on for NVDA by Code Factory
 This add-on brings the popular Eloquence and Vocalizer Text-To-Speech synthesizers to NVDA, bundled as a single product. It can be used whether you have installed NVDA or are running it portably. With Eloquence, 10 languages are supported, and 45 languages are supported with Vocalizer. 10% of all sales are donated to NV Access to support the NVDA project.
 
