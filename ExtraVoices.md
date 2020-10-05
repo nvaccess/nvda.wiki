@@ -22,6 +22,11 @@ Commercial synthesizers are not free.  These generally come with a trial period 
 Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NVDA, in several languages. Acapela TTS voices for NVDA is a highly responsive speech synthesizer that provides a seamless navigation experience together with NVDA. Two type of voices are available, the High-Quality voices with a very natural and pleasant sound, and the Colibri voices with a slightly more robotic sound but highly performing and intelligible, particularly at higher speech rates. Acapela TTS voices for NVDA can be purchased online, for each sale a donation of 10 Euros is donated to NV Access to support the NVDA project.
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
+### Amazon Polly
+Part of the Amazon AWS platform, Amazon Polly is a cloud-based service that turns text into lifelike speech, allowing you to create applications that talk, and build entirely new categories of speech-enabled products. Polly's Text-to-Speech (TTS) service uses advanced deep learning technologies to synthesize natural sounding human speech, with dozens of lifelike voices across a broad set of languages.
+
+Find out more from the [Amazon Polly page](https://aws.amazon.com/polly/)
+
 ### CereProc Voices
 CereProc offers a range of voices in many accents. We can create amazing new voices quickly due to our innovative voice creation system. Many of our voices are built exclusively for specific customers and applications. The samples on the CereProc site demonstrate CereProc's non-exclusive range of voices.
 For demos and to purchase, please visit the [CereProc Voices page](https://www.cereproc.com/en/products/voices).
@@ -36,6 +41,10 @@ This add-on brings the popular Eloquence and Vocalizer voices including
 Lekha and Sangita to NVDA, bundled as a single product. 10% of all sales
 will go towards supporting the development of the NVDA project.
 For more information or to buy the product, please visit [www.saksham.org](http://www.saksham.org).
+
+### IBM Watson
+IBM Watson uses IBM's latest cloud-based neural speech synthesizing techniques to create natural-sounding audio in a variety of languages and voices.
+More information from [IBM Watson](https://www.ibm.com/cloud/watson-text-to-speech)
 
 ### Infovox4 from Acapela Group _(Commercial)_
 Infovox4 is a product based on the text-to-speech voices from Acapela-Group,
@@ -52,6 +61,12 @@ visit the official [Infovox4 page](http://www.acapela-group.com/infovox/).
 ### Next Up Ivona
 Ivona™ voices may be purchased with TextAloud 4 or alone for use with SAPI5 speech software.  They are available in over 20 languages with multiple voices for each language.  Visit the official [Next Up Ivona TTS page](https://nextup.com/ivona/) to listen to a demo of each voice, and purchase.
 
+### ReadSpeaker
+ReadSpeaker promises lifelike text to speech in Arabic, Danish, Dutch, English, Finnish, Flemish, French, German, Hong Kong Cantonese, Indonesian, Italian, Japanese, Korean, Latvian, Mandarin Chinese, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish and Thai.  Find out more from [ReadSpeaker] (https://www.readspeaker.com/)
+
+### Sestek TTS
+Sestek Text-to-Speech (TTS) is a powerful speech synthesis technology that can vocalize written text into audible speech, rendered in a clear, humanlike voice.  Sestek works in Turkish, English, Spanish, French, Azerbaijani, Arabic, German, Russian, Urdu, Ukrainian, Kurdish and Indian-Hindi.  Find out more from the [Sestek TTS page](https://www.sestek.com/text-to-speech/)
+
 ### Vocalizer by Nuance
 The Vocalizer range of voices from Nuance, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. Whether you use NVDA installed on one computer, or carry it around with you for access at anytime on a USB flash drive, these performant and high-quality voices will be there when you need them. Purchasing Vocalizer from Tiflotecnia or its resellers today gives you access to over 50 different voices covering more than 30 major languages.
 
@@ -59,6 +74,11 @@ For more information about Vocalizer with NVDA, trial downloads and a list of di
 
 
 ## Free synthesizers
+
+### MARY Text to Speech system
+MaryTTS is an open-source, multilingual Text-to-Speech Synthesis platform written in Java.  MaryTTS supports German, British and American English, French, Italian, Luxembourgish, Russian, Swedish, Telugu, and Turkish; more languages are in preparation.
+
+More information from the [MARY TTS page](http://mary.dfki.de/index.html)
 
 ### Microsoft Speech Platform
 The Microsoft Speech Platform provides voices for many languages which are normally used in the development of server-based speech applications. These voices can also be used with NVDA.
