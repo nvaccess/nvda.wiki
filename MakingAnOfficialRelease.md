@@ -24,6 +24,7 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
   * Add a new section to the change log.
   * [Update NVDA version in `master`](#update-nvda-version-in-master)
   * When merging [update auto milestone ID](#update-auto-milestone-id)
+* Create a PR to update espeak, and create and issue on the [espeak-ng repo asking for a new release](https://github.com/espeak-ng/espeak-ng/issues/new). [See discussion](https://github.com/espeak-ng/espeak-ng/issues/792).
 
 ## Beta release (pre-release)
 * Create a [new annotated tag](#create-the-release--annotated-tag)
