@@ -26,7 +26,7 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
   * When merging [update auto milestone ID](#update-auto-milestone-id)
 * Create a PR to update espeak, and create and issue on the [espeak-ng repo asking for a new release](https://github.com/espeak-ng/espeak-ng/issues/new). [See discussion](https://github.com/espeak-ng/espeak-ng/issues/792).
 * If this is a 20XY.1 release, create a PR to update the Addon API `BACK_COMPAT_TO` version to match this version number for this release cycle.
-  - This PR does not need be merged until branching for beta.
+  - This PR does not need be merged until branching for the beta of the 20XY.1 release.
   - The existence of the PR is intended to act as an early warning for add-on developers of the coming change.
 
 ## Beta release (pre-release)
