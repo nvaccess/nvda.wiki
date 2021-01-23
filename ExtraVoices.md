@@ -98,7 +98,7 @@ RHVoice is a portable voices which can be installed in to your NVDA user configu
 ## Legacy voices
 The following voices are no longer supported and do not work with the current version of NVDA.  The last known NVDA version each worked with is listed (where known).
 
-### Festival *(Free)* _(Last known compatible version: NVDA 2019.3.1)_
+### Festival *(Free)* _(Last known compatible version: NVDA 2019.2.1)_
 A synthesizer which attempts to offer more natural sounding voices though slightly larger and less responsive than SVox Pico (listed below).
 This package provides two English and one Czech voices.
 
@@ -106,14 +106,14 @@ This package provides two English and one Czech voices.
 
 To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
 
-### Newfon *(Free)* _(Last known compatible version: NVDA 2019.3.1)_
+### Newfon *(Free)* _(Last known compatible version: NVDA 2019.2.1)_
 Newfon is a synthesizer by Sergey Shishmintzev which supports the Russian and Ukrainian languages.
 
 [Download NewFon for NVDA](http://files.nvaccess.org/nvda-addons/newfon.nvda-addon)
 
 To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
 
-### Svox Pico *(Free)* _(Last known compatible version: NVDA 2019.3.1)_
+### Svox Pico *(Free)* _(Last known compatible version: NVDA 2019.2.1)_
 Svox Pico is a rather small but human sounding  synthesizer that supports English U.S., English U.K., Spanish, French, Italian, and German languages.
 
 * [Download SVox Pico for NVDA 2012.2 and higher](http://files.nvaccess.org/nvda-addons/svox-pico-2.0.nvda-addon)
