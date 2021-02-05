@@ -73,3 +73,37 @@ You may suggest descriptions for multiple sections. The usual sections are:
 Multiple issue numbers can be included, separated by comma. If there is no issue number, you can use the PR number.
 
 For examples see the [changes.t2t file](https://github.com/nvaccess/nvda/blob/master/user_docs/en/changes.t2t)
+
+## Code Review
+
+Code must be reviewed (via a Pull Request on GitHub) before it can be accepted into the project.
+The Pull Request template (``.github/PULL_REQUEST_TEMPLATE.md``) asks authors (and reviewers) to consider several aspects of the change.
+
+### Pull Request description is up to date.
+Often the approach taken can change during the review process.
+However, in the future, developers may need to come to the PR in search of an explanation for the approach.
+Double check that the PR description is accurate.
+
+### Unit tests
+Can the changed code be covered by automated unit tests?
+Any comments on this can be put under the "testing strategy" heading.
+
+### System tests
+Can the changed code be covered by automated system tests
+System tests are end to end tests? of NVDA.
+Any comments on this can be put under the "testing strategy" heading.
+
+### Manual tests
+Is the described manual testing appropriate for the change?
+This should describe in detail the cases checked by the author.
+In some cases, a change will need to be tested by alpha testers and should be described under the "testing strategy" heading of the Pull Request template.
+
+### User Documentation
+Has the user documentation been updated?
+
+### Change log entry
+Has an appropriate change log entry been supplied.
+As a reviewer please review it.
+
+### Context sensitive help for GUI changes.
+If the change adds a new GUI option, ensure that the context sensitive help assignment has been added.
