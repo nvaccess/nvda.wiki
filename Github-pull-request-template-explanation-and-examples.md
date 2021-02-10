@@ -74,10 +74,18 @@ Multiple issue numbers can be included, separated by comma. If there is no issue
 
 For examples see the [changes.t2t file](https://github.com/nvaccess/nvda/blob/master/user_docs/en/changes.t2t)
 
-## Code Review
+## Code Review Checklist
 
 Code must be reviewed (via a Pull Request on GitHub) before it can be accepted into the project.
 The Pull Request template (``.github/PULL_REQUEST_TEMPLATE.md``) asks authors (and reviewers) to consider several aspects of the change.
+
+The aim of this checklist is to ensure each item has been considered by both the author and the reviewer.
+Hopefully it helps to prevent items being forgotten.
+After reviewing the checklist the reviewer and author need to use their best judgement on whether they think further changes need to be made.
+Reviewers are invited to start a conversation about items in the list, to provide guidance on how to improve the PR.
+Not all items will be applicable for all situations, in this case checking the item lets reviewers know its been considered.
+If the reviewer reaches the same conclusion as the author, no further work is necessary.
+Most items in the checklist have a section in the PR template where you can add your thoughts, doing so may preempt questions from the reviewer ensuring you are on the same page, and speed up the review process.
 
 ### Pull Request description is up to date.
 Often the approach taken can change during the review process.
