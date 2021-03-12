@@ -11,7 +11,9 @@ The Synth Settings ring is a set of keystrokes to change voice options from anyw
 
 NVDA also supports Microsoft Speech API version 5 (SAPI5) voices.  These voices are also included with Windows from Windows XP through to Windows 10.  There are also many other SAPI 5 voices available for purchase or download.  To use a SAPI 5 voice, select "Microsoft Speech API Version 5" in the Synthesizer dialog.  Set the specific SAPI 5 voice on other options from the speech settings.
 
-There are many other synthesizers available, both free and commercial.  This list of speech synthesizers has been created to help you find a voice that suits your needs. Each synthesizer in the list works with the [Current Release of NVDA](https://www.nvaccess.org/download/).  The list below is separated into commercial and free offerings.  At the bottom of the page is a section of "Legacy" synthesizers.  These are no longer supported and only work with older versions of NVDA.  The entries within each section are in alphabetical order
+There are many other synthesizers available, both free and commercial.  This list of speech synthesizers has been created to help you find a voice that suits your needs. Each synthesizer in the list works with the [Current Release of NVDA](https://www.nvaccess.org/download/).  The list below is separated into commercial and free offerings.  At the bottom of the page is a section of "Legacy" synthesizers.  These are no longer supported and only work with older versions of NVDA.  The entries within each section are in alphabetical order.
+
+<EM>Please note, this list is maintained as a resource to users.  NV Access does not explicitly endorse any specific product listed here.  Please [Contact NV Access](mailto://info@nvaccess.org) with any updates, errors or concerns.</EM>
 
 ## Commercial synthesizers
 
