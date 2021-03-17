@@ -50,9 +50,6 @@ browsing text and menus at high reading speed. A
 donation to NVDA is granted for each sold unit of infovox4. For more information, evaluation versions and a list of distributors, please
 visit the official [Infovox4 page](http://www.acapela-group.com/infovox/).
 
-### Jackson TTS
-The Jackson text to speech voice is a SAPI 5 voice created by Jackson Blackford.  The voice costs $5 and there is a sample available to try first.  It boasts very good expression and works well with punctuation.  Try the sample and purchase from [Jackson Text-to-speech](https://jacksontts.fandom.com/wiki/Cool_text_to_speech_voices_Wiki).
-
 ### Next Up Ivona
 Ivona™ voices may be purchased with TextAloud 4 or alone for use with SAPI5 speech software.  They are available in over 20 languages with multiple voices for each language.  Visit the official [Next Up Ivona TTS page](https://nextup.com/ivona/) to listen to a demo of each voice, and purchase.
 
