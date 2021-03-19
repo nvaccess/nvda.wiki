@@ -21,6 +21,7 @@ We dont use the auto make files or the visual studio files, we maintain our own 
 1. Update our record of the version number and build.
    1. Change back to the NVDA repo root
    1. Update the package version in `<nvda repo root>/nvdaHelper/espeak/config.h` you can use `<nvda repo root>/include/espeak/src/windows/config.h` to double check this is what you expect.
+   1. Update commit / version for espeak in the main NVDA readme.
    1. Do a build of NVDA
 1. Run NVDA (set eSpeak-ng as the synthesizer) and test.
 1. Ensure that the log file contains the new version number for eSpeak-NG
