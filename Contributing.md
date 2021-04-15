@@ -73,7 +73,7 @@ If you are new to the project, or looking for some way to help take a look at:
 #### 3. Run unit tests and lint check
    - Run `runtests` (`runtests.bat`) before you open your Pull Request, and make sure all the unit tests pass.
    - If possible for your PR, please consider creating a set of unit tests to test your changes.
-   - The lint check ensures your changes comply with our code style expectations. Use 'runLint nvaccess/master` (`runLint.bat`)
+   - The lint check ensures your changes comply with our code style expectations. Use `runLint nvaccess/master` (`runLint.bat`)
 
 #### 4. Create a Pull Request (PR)
    When you think a contribution is ready, or you would like feedback, open a draft pull request.
