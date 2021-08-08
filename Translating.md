@@ -76,7 +76,7 @@ When 2019.2.1 is listed in the last updated column, it means that the localizati
 | so: somali | Out of Date, maintainer needed. | Feb 2019 |
 | sr: Serbian | Up to date. | 2021.1 |
 | sv: Swedish | out of date, maintainer needed. | May 2015 |
-+| ta: Tamil | Up to date. | 2021.1 |
+| ta: Tamil | Up to date. | 2021.1 |
 | th: Tai | Out of date, maintainer needed, barely translated. | Feb 2011 |
 | tr: Turkish | Up to date. | 2021.1 |
 | uk: Ukranian | Up to date. | 2021.1 |
