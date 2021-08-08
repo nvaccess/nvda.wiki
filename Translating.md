@@ -19,8 +19,8 @@ Translators should ensure their translation is up to date by (UTC 00:00 on 14 Fe
 ## Translation Status
 
 Status for existing NVDA localizations are provided below. If you would like to improve or would like to work on a new language, please write to the NVDA translations email list.
-Information updated as of October 2019 (2019.2.1).
-When 2019.2.1 is listed in the last updated column, it means that the localization is fully up to date and is ready for the current release. For the purposes of the information below, "up to date" refers to interface translation of at least 98%.
+Information updated as of August 2021 (2021.1).
+When 2021.1 is listed in the last updated column, it means that the localization is fully up to date and is ready for the current release. For the purposes of the information below, "up to date" refers to interface translation of at least 98%.
 
 | Language | Status | Last updated |
 |------------|----------|----------------|
