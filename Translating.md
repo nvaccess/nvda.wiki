@@ -55,7 +55,7 @@ When 2019.2.1 is listed in the last updated column, it means that the localizati
 | kk: Kazakh | out of date, maintainer needed, barely translated. | n/a |
 | kmr: Northern Kurdish | Out of date, maintainer needed. | Dec 2018 |
 | kn: Kannada | Out of date, maintainer needed. | Sept 2015 |
-| ko: Korean | Up to date, | 2020.1 |
+| ko: Korean | Up to date, | 2021.1 |
 | ky: Kyrgyz | Work in progress. | 2018.3 |
 | lt: Lithuanian | Out of date, maintainer needed. | 2016 |
 | lv: Latvian | Out of date, maintainer needed. | 2016 |
