@@ -34,7 +34,7 @@ For drivers that should be integrated into the braille display auto detection fr
 
 Here are some quick tips:
 
-* If you want to communicate with the display via raw serial, HID or Bulk, see the [`hwIo` module](https://github.com/nvaccess/nvda/blob/master/source/hwIo.py).
+* If you want to communicate with the display via raw serial, HID or Bulk, see the [`hwIo` module](https://github.com/nvaccess/nvda/tree/master/source/hwIo).
  This is the preferred form of communication, since thread safety as well as support for automatic detection of displays can be guaranteed using this method.
 The following drivers are considered good examples.
  * [`baum`](https://github.com/nvaccess/nvda/blob/master/source/brailleDisplayDrivers/baum.py)
