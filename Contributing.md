@@ -4,9 +4,6 @@ There are several ways in which you can contribute to the NVDA project:
 - Issue triage and investigation
 - Code or documentation contributions
 
-## Note: Currently only accepting bug-fix / maintenance PR's only while addressing backlog.
-For more information please see: https://github.com/nvaccess/nvda/issues/11006
-
 ## Testing
 
 Testing alpha / beta / and release candidates help to ensure the quality of the NVDA.
