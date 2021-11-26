@@ -20,6 +20,7 @@ See [the release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) 
 * Create a PR adding highlights for the release **(squash merge)**.
   - Based on `branchForX`
   - Targeting either `branchForX` or beta dependent on whether the branching PR has been merged yet. 
+* Post to [nvda-devel list](https://groups.io/g/nvda-devel/post), asking for a review of the user guide and changes doc.
 * Create a PR to move master on to the next release dev cycle **(squash merge)**.
   * [Add a new section to the change log](#new-section-in-changes-file).
   * [Update NVDA version in `master`](#update-nvda-version-in-master)
