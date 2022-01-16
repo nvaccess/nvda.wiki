@@ -8,7 +8,7 @@ It is recommended that you use PoEdit, since it will ensure that the file is sav
 
 PoEdit's homepage is: http://www.poedit.net/
 
-You can always download the latest Windows PoEdit version at: http://sourceforge.net/projects/poedit/files/
+You can always download the latest Windows PoEdit version at: https://poedit.net/download
 
 Install it by following the on-screen instructions, the default options should be sufficient.
 
