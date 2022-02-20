@@ -14,11 +14,11 @@ Important messages that relate to translators will also be sent here, i.e. befor
 
 ## Important Dates
 
-Translators should ensure their translation is up to date by (UTC 00:00 on 14 February, 14 May, 14 August and 14 November) in order for it to be included in the upcoming final release, with this being delayed up to three days for some releases. Work submitted after this time will not be included in the upcoming release.  A reminder will be sent three to five days prior to end of this period. For further information please see the ReleaseProcess page.
+Translators should ensure their translation is up to date during the beta period before each new release, in order for it to be included in the upcoming final release.  A reminder will be posted on the translation mailing list giving two weeks notice of the translation string freeze.  Work submitted after the translation string freeze date will not be included in the upcoming release.  For further information please see the [ReleaseProcess page](https://github.com/nvaccess/nvda/wiki/ReleaseProcess).
 
 ## Translation Status
 
-Status for existing NVDA localizations are provided below. If you would like to improve or would like to work on a new language, please write to the NVDA translations email list.
+Status for existing NVDA localizations are provided below. If you would like to improve or would like to work on a new language, please write to the [NVDA translations mailing list](https://groups.io/g/nvda-translations).
 Information updated as of August 2021 (2021.1).
 When 2021.1 is listed in the last updated column, it means that the localization is fully up to date and is ready for the current release. For the purposes of the information below, "up to date" refers to interface translation of at least 98%.
 
