@@ -20,7 +20,7 @@ The default TortoiseSVN settings and properties are fine, so no need to change a
 ## First time checkout (To download the repository)
 
 To checkout the screenreader translations repository, create a directory e.g. named Translations, right click on it and select "SVN Checkout..." from the context menu. Copy and paste the following url into the repository url edit box:  
-`http://subversion.assembla.com/svn/screenReaderTranslations`
+`https://subversion.assembla.com/svn/screenReaderTranslations`
 
 You can see that it is successful when the last line that it printed says something like `Completed; Path: At revision: 1234`
 
