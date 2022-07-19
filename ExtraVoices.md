@@ -50,8 +50,12 @@ browsing text and menus at high reading speed. A
 donation to NVDA is granted for each sold unit of infovox4. For more information, evaluation versions and a list of distributors, please
 visit the official [Infovox4 page](http://www.acapela-group.com/infovox/).
 
+<!-- Removed Next Up Ivona, following discussion with NextUp support on 27/06/2022 confirming that: "Due to an update on our reseller agreement, Ivona voices are now only for use in TextAloud.    If you already purchased Ivona Sapi5 voices in the past, you may continue using them as they were licensed when you bought them, but if NextUp sells you any additional Ivona voices they will be licensed only for use in TextAloud."
+
 ### Next Up Ivona
 Ivona™ voices may be purchased with TextAloud 4 or alone for use with SAPI5 speech software.  They are available in over 20 languages with multiple voices for each language.  Visit the official [Next Up Ivona TTS page](https://nextup.com/ivona/) to listen to a demo of each voice, and purchase.
+
+-->
 
 ### Vocalizer by Nuance
 The Vocalizer range of voices from Nuance, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. Whether you use NVDA installed on one computer, or carry it around with you for access at anytime on a USB flash drive, these performant and high-quality voices will be there when you need them. Purchasing Vocalizer from Tiflotecnia or its resellers today gives you access to over 50 different voices covering more than 30 major languages.
