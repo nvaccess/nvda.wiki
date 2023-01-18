@@ -94,11 +94,12 @@ You can read more about NV Speech Player, and download a copy, at:
 [the NV Speech Player add-on page](https://addons.nvda-project.org/addons/nvSpeechPlayer.en.html).
 
 ### RHVoice
-RHVoice is a speech synthesizer supporting English, Esperanto, Georgian, Russian languages.
+RHVoice is a free speech synthesizer.  As of January 2023, it supports the following languages: Albanian, Brazilian Portuguese, English, Esperanto, Georgian, Kyrgyz, Macedonian, Polish, Russian, Tatar and Ukrainian.
 
 RHVoice is a portable voices which can be installed in to your NVDA user configuration directory, meaning that it can be carried around with NVDA on a USB key or other storage device where ever you go. RHVoice will of course also work with an installed copy of NVDA. 
 
-[project page](https://github.com/Olga-Yakovleva/RHVoice/wiki)
+[Main website](https://rhvoice.org/)
+[GitHub project page](https://github.com/Olga-Yakovleva/RHVoice/wiki)
 
 
 ## Legacy voices
