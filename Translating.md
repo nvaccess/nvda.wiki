@@ -22,6 +22,9 @@ Status for existing NVDA localizations are provided below. If you would like to 
 Information updated as of August 2021 (2021.1).
 When 2021.1 is listed in the last updated column, it means that the localization is fully up to date and is ready for the current release. For the purposes of the information below, "up to date" refers to interface translation of at least 98%.
 
+Note (2023): We are currently working on a more streamlined process to update this page.  In the meantime, if you would like information on a particular language, you can also contact [NV Access](mailto:info@nvaccess.org).  The process for contributing to language translations is unchanged.
+
+
 | Language | Status | Last updated |
 |------------|----------|----------------|
 | af_ZA: Afrikaans | out of date, maintainer needed, barely translated. | Oct 2009 |
