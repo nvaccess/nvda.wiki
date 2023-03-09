@@ -39,6 +39,10 @@ Lekha and Sangita to NVDA, bundled as a single product. 10% of all sales
 will go towards supporting the development of the NVDA project.
 For more information or to buy the product, please visit [www.saksham.org](http://www.saksham.org).
 
+### Harpo Software voices
+
+Harpo Software have sold voices under a range of brands, Speech2Go, Ivona and Cerence TTS.  You can listen to a sample of voices from their website, however in order to download and use voices with NVDA, a license needs to be purchased from [https://harposoftware.com/en/](https://harposoftware.com/en/)
+
 ### Infovox4 from Acapela Group _(Commercial)_
 Infovox4 is a product based on the text-to-speech voices from Acapela-Group,
 available in more than 20 languages. It is shipped as a USB drive containing a copy of NVDA, pre-configured to use the included Acapela voices. It provides instantaneous access to any PC by just plugging in the USB, without need of
