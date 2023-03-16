@@ -1,26 +1,28 @@
 # Translating using the automatic workflow process
-This page describes the process of translating NvDA and related files using the automatic workflow process. For more information about the overall translation process, please read the translate intro page.
+This page describes the process of translating NvDA and related files using the automatic workflow process. For more information about the overall translation process, please read the [translate intro page](https://github.com/nvaccess/nvda/wiki/Translating).
 
 The automatic workflow process consists of receiving translation files, working on your translations, then submitting your translations to the translations server. This is done via a version control system called Subversion (SVN). From time to time, you'll receive new translations (along with new translation notices via email or Twitter( optional; follow "@SRT_" for tweets), and your translations are included in NVDA periodically so you can test your translations.
 
-Note that you need to keep the translations up to date and test your translation work to make sure it works as intended. Also, read the release process document to remind yourself about release dates.
+Note that you need to keep the translations up to date and test your translation work to make sure it works as intended. Also, read the [release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) document to remind yourself about release dates.
 
 The workflow details are described below.
 
 ## Creating an account
 
-To begin the workflow process, start by subscribing to the NVDA translations mailing list and request an invitation to join the workflow. Once you receive your [assembla http://www.assembla.com] invitation, you can proceed by creating a username/password so that you can use the svn server. Once you are logged in, you need to accept the invitation to the screenReaderTranslations team. After that, you don't need to come back to the website.
+To begin the workflow process, start by subscribing to the [NVDA translations](https://groups.io/g/nvda-translations) mailing list and request an invitation to join the workflow. Once you receive your [Assembla](http://www.assembla.com/) invitation, you can proceed by creating a username/password so that you can use the svn server. Once you are logged in, you need to accept the invitation to the screenReaderTranslations team. After that, you don't need to come back to the website.
 
 ## Download and install Subversion
 
-Currently we recommend Tortoise svn. Download it from http://tortoisesvn.net and install it.
+Currently we recommend Tortoise svn. Download it from [https://tortoisesvn.net](https://tortoisesvn.net/) and install it.
 
 The default TortoiseSVN settings and properties are fine, so no need to change anything.
 
 ## First time checkout (To download the repository)
 
 To checkout the screenreader translations repository, create a directory e.g. named Translations, right click on it and select "SVN Checkout..." from the context menu. Copy and paste the following url into the repository url edit box:  
-`https://subversion.assembla.com/svn/screenReaderTranslations`
+```
+https://subversion.assembla.com/svn/screenReaderTranslations
+```
 
 You can see that it is successful when the last line that it printed says something like `Completed; Path: At revision: 1234`
 
