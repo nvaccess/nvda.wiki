@@ -8,7 +8,7 @@ Copy the English `locale.t2tconf` file as a startup point.
 
 You can get the file `locale.t2tconf` from the beta branch in NVDA's Git repository. The file is located at `user_docs\en\locale.t2tconf`.
 
-If you do not use Git, you may also get the file from another language in the SVN screenreadertranslations (SRT) repo, e.g. `fr\locale.t2tconf`.
+If you do not use Git, you may also get the file from another language in the SVN screenreadertranslations (SRT) repo, e.g. `fr\locale.t2tconf`, or use [this direct link](https://raw.githubusercontent.com/nvaccess/nvda/beta/user_docs/en/locale.t2tconf).
 
 Copy this file to your language folder in the SRT repo: `<langCode>\locale.t2tconf`
 
@@ -24,4 +24,4 @@ When you're done, commit your files on SVN.
 
 ### Going further
 
-The ``.t2tconf` allow much more customization. Some languages have already taken advantage of it, e.g. Arabic. However it is out of the scope of this wiki. If you perform additional customization, please add comments to your file (using `%`)
+The `.t2tconf` allows much more customization. Some languages have already taken advantage of it, e.g. Arabic. However it is out of the scope of this wiki. If you perform additional customization, please add comments to your file (using `%`)
