@@ -112,6 +112,7 @@ These files are listed in order of importance.
 - symbols.dic: names of symbols and punctuation in your language, see [[TranslatingSymbols]] for more information.
 - gestures.ini: remapping of gestures for your language, see [[TranslatingGestures]] for more information.
 - userGuide.t2t: the User Guide, see [[TranslatingUserGuide]] for more information.
+- locale.t2tconf: the locale txt2tags configuration file, see [[Translating-the-locale-txt2tags-configuration-file-(locale.t2tconf)]] for more information; this file is needed when translating userGuide.t2t or changes.t2t.
 - changes.t2t (optional): a list of changes between releases, see [[TranslatingChanges]] for more information.
 - Add-ons (optional): a set of optional features that users can install, see [[TranslatingAddons]] for more information.
 
