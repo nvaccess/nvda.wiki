@@ -69,16 +69,37 @@ For more information about Vocalizer with NVDA, trial downloads and a list of di
 
 ## Free synthesizers
 
+### Hear 2 Read
+
+Hear2Read is a group of volunteers who have developed TTS for 11 Indic languages plus English with Indian Accent, as listed below:
+
+<UL>
+<LI>Assamese (Female)</LI>
+<LI>Gujarati (Female)</LI>
+<LI>Hindi (Male)</LI>
+<LI>Kannada (Male)</LI>
+<LI>Malayalam (Male)</LI>
+<LI>Marathi (Male)</LI>
+<LI>Odia (Male)</LI>
+<LI>Punjabi (Female)</LI>
+<LI>Sanskrit (Male)</LI>
+<LI>Tamil (Male)</LI>
+<LI>Telugu (Female)</LI>
+<LI>English w/ Indian Accent (Male)</LI>
+</UL>
+
+All of the Hear2Read Indic voices have been developed (over last 9+ years) using the open source Festvox/Festival/Flite middleware.  An Add-on for NVDA is available from: (https://hear2read.org/](https://hear2read.org/)
+
 ### Microsoft Speech Platform
 The Microsoft Speech Platform provides voices for many languages which are normally used in the development of server-based speech applications. These voices can also be used with NVDA.
 
 To use these voices, you will need to install two components:
  * Microsoft Speech Platform - Runtime (Version 11), x86:
-  http://www.microsoft.com/download/en/details.aspx?id=27225
+  [http://www.microsoft.com/download/en/details.aspx?id=27225](http://www.microsoft.com/download/en/details.aspx?id=27225)
   Note that you must install the x86 version even if your system is 64-bit, otherwise you will get a "Synthesizer Error - Could not load the
  mssp synthesizer" message when trying to select Microsoft Speech platform in the Synthesizer settings.
  * Microsoft Speech Platform - Runtime Languages (Version 11):
-  http://www.microsoft.com/download/en/details.aspx?id=27224
+  [http://www.microsoft.com/download/en/details.aspx?id=27224](http://www.microsoft.com/download/en/details.aspx?id=27224)
   This page includes many files for both speech recognition and text-to- speech. Choose the files containing the TTS data for the desired languages/voices. For example, the file MSSpeech_TTS_en-US_ZiraPro.msi is a U.S. English voice.
   You don't need to install the MSSpeech_SR MSI files, as those are not
  voices, rather they are for speech recognition.
