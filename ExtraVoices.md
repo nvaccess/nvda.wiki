@@ -88,7 +88,18 @@ Hear2Read is a group of volunteers who have developed TTS for 11 Indic languages
 <LI>English w/ Indian Accent (Male)</LI>
 </UL>
 
-All of the Hear2Read Indic voices have been developed (over last 9+ years) using the open source Festvox/Festival/Flite middleware.  An Add-on for NVDA is available from: (https://hear2read.org/](https://hear2read.org/)
+Hear2Read NVDA Add-on installer is available for download from [hear2read](https://hear2read.org/NVDA_Addon.php).  
+
+The installer file is named H2R_Speak_Addon_installer. After the Installer has been downloaded, run it and follow its instructions. The Installer will add two files to your desktop:
+
+H2R_Speak.nvda-addon (the NVDA addon code)
+H2R_Speak Voice Manager (which will allow you to add Indic voices to the addon). 
+You can add as many Indic voices as you wish - one at a time.
+
+For full instructions on how to use Hear2Read Add-on, please click on "How to use this add on with NVDA" on the download page.
+
+All Hear2Read Indic voices have been developed using the open source Festvox, Festival and Flite software.
+
 
 ### Microsoft Speech Platform
 The Microsoft Speech Platform provides voices for many languages which are normally used in the development of server-based speech applications. These voices can also be used with NVDA.
