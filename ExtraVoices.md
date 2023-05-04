@@ -1,6 +1,6 @@
 # Extra Voices for NVDA
 <P>
-Jump directly to <A HREF="commercial">commercial</A> or <A HREF="free">free</A> options.
+Jump directly to <A HREF="#commercial">commercial</A> or <A HREF="#free">free</A> options.
 <P>
 NVDA uses the Windows OneCore Voices by default.  These are natural sounding voices which are included with Windows 10.  Install other Windows OneCore Voices from within Windows settings.  On the "Speech settings" page, activate the "Add Voices" button, and select a language to install.  A list of voices is available from: [Microsoft's supported languages and Voices](https://support.microsoft.com/en-au/help/22805/windows-10-supported-narrator-languages-voices) page.
 
