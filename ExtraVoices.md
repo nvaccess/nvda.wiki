@@ -1,4 +1,7 @@
 # Extra Voices for NVDA
+<P>
+Jump directly to "A HREF="commercial">commercial</A> or <A HREF="free">free</A> options.
+<P>
 NVDA uses the Windows OneCore Voices by default.  These are natural sounding voices which are included with Windows 10.  Install other Windows OneCore Voices from within Windows settings.  On the "Speech settings" page, activate the "Add Voices" button, and select a language to install.  A list of voices is available from: [Microsoft's supported languages and Voices](https://support.microsoft.com/en-au/help/22805/windows-10-supported-narrator-languages-voices) page.
 
 NVDA also comes packaged with a speech synthesizer called [eSpeak-NG](https://github.com/espeak-ng/espeak-ng). It is very responsive and has the ability to speak in over 120 languages and dialects.  eSpeak-NG is understandable at fast rates, and is very tiny. As it comes bundled with NVDA, it will be available on any system you choose to run NVDA.
@@ -15,6 +18,7 @@ There are many other synthesizers available, both free and commercial.  This lis
 
 <EM>Please note, this list is maintained as a resource to users.  NV Access does not explicitly endorse any specific product listed here.  Please [Contact NV Access](mailto://info@nvaccess.org) with any updates, errors or concerns.</EM>
 
+<DIV ID="commercial">
 ## Commercial synthesizers
 
 Commercial synthesizers are not free.  These generally come with a trial period for evaluation.  These are not sold or supported by NV Access. 
@@ -66,7 +70,7 @@ The Vocalizer range of voices from Nuance, which have proven to be popular on iP
 
 For more information about Vocalizer with NVDA, trial downloads and a list of distributors, please visit the official  [Vocalizer NVDA website](http://www.vocalizer-nvda.com/). 
 
-
+<DIV ID="free">
 ## Free synthesizers
 
 ### Hear 2 Read
