@@ -18,7 +18,8 @@ There are many other synthesizers available, both free and commercial.  This lis
 
 <EM>Please note, this list is maintained as a resource to users.  NV Access does not explicitly endorse any specific product listed here.  Please [Contact NV Access](mailto://info@nvaccess.org) with any updates, errors or concerns.</EM>
 
-<DIV ID="commercial">
+<DIV ID="commercial"></DIV>
+
 ## Commercial synthesizers
 
 Commercial synthesizers are not free.  These generally come with a trial period for evaluation.  These are not sold or supported by NV Access. 
@@ -70,7 +71,8 @@ The Vocalizer range of voices from Nuance, which have proven to be popular on iP
 
 For more information about Vocalizer with NVDA, trial downloads and a list of distributors, please visit the official  [Vocalizer NVDA website](http://www.vocalizer-nvda.com/). 
 
-<DIV ID="free">
+<DIV ID="free"></DIV>
+
 ## Free synthesizers
 
 ### Hear 2 Read
