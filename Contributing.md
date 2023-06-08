@@ -21,8 +21,7 @@ You can also make non-code contributions by helping process incoming GitHub issu
 ## Code/Docs contributions
 
 If you are new to the project, or looking for some way to help take a look at:
-- [label:goodfirstissue](https://github.com/nvaccess/nvda/issues?q=label%3Agoodfirstissue+)
-- [label:goodForNewDev ](https://github.com/nvaccess/nvda/issues?q=label%3AgoodForNewDev)
+- [label:goodfirstissue](https://github.com/nvaccess/nvda/issues?q=label%3A%22good+first+issue%22)
 - [label:closed/needs-new-author ](https://github.com/nvaccess/nvda/issues?q=label%3Aclosed%2Fneeds-new-author)
 - [label:Abandoned ](https://github.com/nvaccess/nvda/issues?q=label%3AAbandoned)
 
