@@ -86,7 +86,7 @@ Hear2Read is a group of volunteers who have developed TTS for 11 Indic languages
 <LI>Kannada (Male)</LI>
 <LI>Malayalam (Male)</LI>
 <LI>Marathi (Male)</LI>
-<LI>Nepali</LI>
+<LI>Nepali (Female)</LI>
 <LI>Odia (Male)</LI>
 <LI>Punjabi (Female)</LI>
 <LI>Sanskrit (Male)</LI>
