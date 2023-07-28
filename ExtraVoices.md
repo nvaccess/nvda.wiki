@@ -132,7 +132,7 @@ Mongolia
 
 ### NV Speech Player
 NV Speech Player is a free and open-source speech synthesizer.  It was originally developed by NV Access, and strived to provide a voice similar to Eloquence or Dectalk.
-This Klatt-based formant synthesizer is is now included as an alternate Klatt implementation in eSpeak-NG.
+This Klatt-based formant synthesizer is is now included as an alternate Klatt implementation in eSpeak-NG (the "Edward" voice).
 
 NV Access is no longer maintaining this project. If you make use of this project or find it interesting, and you have the time and expertise to maintain it, please feel free to fork it and let us know you are interested in taking it on.
 
