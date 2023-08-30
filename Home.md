@@ -12,6 +12,13 @@ Many of the pages in this wiki have already been migrated.
 A list of living pages in this wiki exist below:
 
 # For NVDA users
+* [FAQ](https://github.com/nvaccess/nvda/wiki/FAQ)
+* [Application Support](https://github.com/nvaccess/nvda/wiki/Application-Support)
+* [Connect](https://github.com/nvaccess/nvda/wiki/Connect)
+* [Guides](https://github.com/nvaccess/nvda/wiki/Guides)
+  - [Switching from Window Eyes to NVDA](https://github.com/nvaccess/nvda/wiki/Switching-from-Window-Eyes-to-NVDA)
+  - [Switching From JAWS To NVDA](https://github.com/nvaccess/nvda/wiki/SwitchingFromJawsToNVDA)
+  - [Using the Ribbon with NVDAListTagged](https://github.com/nvaccess/nvda/wiki/Using-the-Ribbon-with-NVDAListTagged(UserArticles))
 * [Extra Voices](https://github.com/nvaccess/nvda/wiki/ExtraVoices)
 * [Log Files And Crash Dumps](https://github.com/nvaccess/nvda/wiki/LogFilesAndCrashDumps)
 * [Log Levels (move to userguide / delete?)](https://github.com/nvaccess/nvda/wiki/LogLevels (move to userguide / delete?))
@@ -39,6 +46,7 @@ This section will be moved to the NVDA repository as a priority
 * [Making Automated Builds](https://github.com/nvaccess/nvda/wiki/MakingAutomatedBuilds)
 
 ## Design
+* [Internals](https://github.com/nvaccess/nvda/wiki/internals)
 * [Notes Adding support for aria attributes to browsers](https://github.com/nvaccess/nvda/wiki/Notes.-Adding-support-for-aria-attributes-to-browsers)
 * [Using COM with NVDA and Microsoft Word](https://github.com/nvaccess/nvda/wiki/Using-COM-with-NVDA-and-Microsoft-Word)
 
