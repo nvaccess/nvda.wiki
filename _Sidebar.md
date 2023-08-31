@@ -1,4 +1,4 @@
-[Home](https://github.com/nvaccess/nvda/wiki)
+# [Home](https://github.com/nvaccess/nvda/wiki)
 
 # For NVDA users
 * [FAQ](https://github.com/nvaccess/nvda/wiki/FAQ)
