@@ -1,3 +1,5 @@
+[Home](https://github.com/nvaccess/nvda/wiki)
+
 # For NVDA users
 * [FAQ](https://github.com/nvaccess/nvda/wiki/FAQ)
 * [Application Support](https://github.com/nvaccess/nvda/wiki/Application-Support)
