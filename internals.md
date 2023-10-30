@@ -62,12 +62,12 @@ The source code package comprises following folders and files:
 - output: The resulting packages from various build tasks are stored here.
 - site_scons: Other packages built by SCons are stored here.
 - source: This is where Python portion of NVDA lives. We'll talk about contents of this directory throughout this article.
-- uninstaller: Routines used by NVDA's uninstaller is stored here.
+- uninstaller: Routines used by NVDA's uninstaller are stored here.
 - user_docs: Documentation files for NVDA are stored in this folder.
 
 ### NVDA components overview
 
-NVDA relies on various components to perform its job, such as supporting various accessibility API's, understanidng keyboard commands, sending output to a braille display and more. Here is a complete list of components used by NVDA:
+NVDA relies on various components to perform its job, such as supporting various accessibility API's, understanding keyboard commands, sending output to a braille display and more. Here is a complete list of components used by NVDA:
 
 - Installer: This module is the first module encountered when using NVDA for the very first time.
 - Launcher (nvda.pyw, nvda.exe if using binary builds): Used to start NVDA. This module is responsible for checking command-line arguments and performs initial startup tasks.
