@@ -42,12 +42,12 @@ The fields are as follows:
  In most cases, this is just the character or characters of the symbol.
  However, it can also be the identifier of a complex symbol.
  Certain characters cannot be typed into the file, so the following special sequences can be used:
- - \0: null
- - \t: tab
- - \n: line feed
- - \r: carriage return
- - \f: form feed
- - \\#: # character (needed because # at the start of a line denotes a comment)
+  - \0: null
+  - \t: tab
+  - \n: line feed
+  - \r: carriage return
+  - \f: form feed
+  - \\#: # character (needed because # at the start of a line denotes a comment)
 - replacement: The text which should be spoken for the symbol.
 - level: The symbol level at which the symbol should be spoken.
  The symbol level is configured by the user and specifies the amount of symbols that should be spoken.
