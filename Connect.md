@@ -16,6 +16,9 @@ NV Access is not active in the gitter channel and should be contacted through ot
 
 If you prefer using IRC, you can also [connect to Gitter using an IRC client](https://irc.gitter.im/).
 
+## The Discord server
+This is the server of the NVDA Community. You can join by clicking the following link: https://discord.gg/YCpWVqEnvQ
+
 ## Resources for specific languages
 Since the creation of NVDA, the community has created a number of independent websites, blogs and mailing lists to discuss all issues related to NVDA in their native languages. The following list shows those web resources in alphabetical order.
 
