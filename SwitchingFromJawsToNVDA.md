@@ -73,7 +73,7 @@ However, you may find that, for whatever reason, neither Windows OneCore, nor eS
 
 ### Eloquence
 
-Code Factory has released a version of [eloquence as an NVDA add-on which can be purchased from this link.](http://codefactoryglobal.com/app-store/voices-for-nvda/).  A license to use Nuance's Vocalizer synthesizer is also included in the price.
+Code Factory has released a version of [eloquence as an NVDA add-on which can be purchased from this link.](https://codefactoryglobal.com/eloquence-and-vocalizer-embedded-add-on-for-nvda/).  A license to use Nuance's Vocalizer synthesizer is also included in the price.
 
 See the section entitled "Scripts" for information about NVDA add-ons.
 
