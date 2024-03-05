@@ -7,7 +7,7 @@ NVDA add-ons are packages that people can install to add or modify NVDA's functi
 For more information on NvDA add-ons, including steps for add-on installation and a list of available add-ons, go to NVDA Community website (link please later). Once you find the add-on you wish to translate, download and use the add-on to familiarize yourself with messages provided by the add-on.
 
 ## First steps
-Before translating the add-on, please read TranslatingThe Interface page, as add-on translation is similar to translating the nvda.po file. The key differences include choosing which add-on to translate using add-on settings (next section) and update frequency (about two weeks between updates).
+Before translating the add-on, please read [[TranslatingTheInterface]] page, as add-on translation is similar to translating the nvda.po file. The key differences include choosing which add-on to translate using add-on settings (next section) and update frequency (about two weeks between updates).
 
 ## The Add-on Settings
 Each language folder in the translations repository contains a file named "settings". This is a text file containing a list of add-ons and the translation settings value for the add-on (1 means yes, 0 means no). For example, a typical entry for an add-on looks like:
@@ -24,7 +24,7 @@ yourlang/Add-ons/addonname/nvda.po
 Where yourland is your language and addonname is the name of the add-on.
 
 ## Translation process
-The process of translating the add-on is same as translating the interface (nvda.po). See TranslatingThe Interface for a detailed description of this process.
+The process of translating the add-on is same as translating the interface (nvda.po). See [[TranslatingTheInterface]] for a detailed description of this process.
 
 ## Testing your add-on translations
 
