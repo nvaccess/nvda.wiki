@@ -1,11 +1,13 @@
 # Translating using the automatic workflow process
 This page describes the process of translating NvDA and related files using the automatic workflow process. For more information about the overall translation process, please read the [translate intro page](https://github.com/nvaccess/nvda/wiki/Translating).
 
-The automatic workflow process consists of receiving translation files, working on your translations, then submitting your translations to the translations server. This is done via a version control system called Subversion (SVN). From time to time, you'll receive new translations (along with new translation notices via email or Twitter( optional; follow "@SRT_" for tweets), and your translations are included in NVDA periodically so you can test your translations.
+The automatic workflow process consists of receiving translation files, working on your translations, then submitting your translations to the translations server. This is done via the old, but still actual  version control system called Subversion (SVN) that is used only for the files related to the user's guide, changelog and add-on translations. Crowdin is used for the file related to the interface messages. NV Access is going to completely pass to Crowdin with all the translation files in the near future.
+
+From time to time, you'll receive new translations (along with new translation notices via email or Twitter( optional; follow "@SRT_" for tweets), and your translations are included in NVDA periodically so you can test your translations.
 
 Note that you need to keep the translations up to date and test your translation work to make sure it works as intended. Also, read the [release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) document to remind yourself about release dates.
 
-The workflow details are described below.
+The workflow details are described below for the old SVN System.
 
 ## Creating an account
 
@@ -44,7 +46,7 @@ Each language directory contains:
 - userGuide.t2t, localized manual (you should edit).
 - userGuide.html, automatically generated html from your t2t, so that you can check your syntax.
 - userGuide-structureDifferences.txt, automatically generated diffrence between the english user guide statistics, and the localized user guide stats (very useful).
-- nvda.po, the nvda interface file, new messages from pot are automatically merged, and you will be sent an email (or a tweet) when there are new messages to be translated.
+- nvda.po, the nvda interface file, new messages from pot are automatically merged, and you will be sent an email (or a tweet) when there are new messages to be translated (file availeble on Crowdin).
 - characterDescriptions.dic, your localized character descriptions file (you should edit).
 - symbols.dic, your localized symbols file (you should edit).
 - Settings, various meta information to help the automated translation system, also used to indicate when you want to translate a specific addon.
@@ -119,6 +121,18 @@ by default it is unchecked in this dialog, so you have to check it for it to be 
 ### unintended modification to file
 
 If you deleted a file by mistake or something like that you can revert the changes by right clicking on the Translations folder, and select TortoiseSVN -> revert out of the menu.
+
+## Details for Crowdin
+You have to create a Crowdin account in order to start translating NVDA into your native language. Every translation suggestion must be aproved by a proofreader assigned for every language NVDA is translated into. If you are a language maintainer and your language has not a proofreader assigned, you can request the proofreader role on the [NVDA translations](https://groups.io/g/nvda-translations) mailing list. Note that you must specify your Crowdin username.
+
+To translate, you have to work online from your web browser. After you translate a string, press the save button in order to save your work. If your are a proofreader, you have the possibility to press the aprove or delete button for every translation suggestion coming from you or other contributors. The translation suggestions are found in the activities section of the project.
+
+You can also download the nvda.po file from Crowdin, translate it on your local machine and upload it on the server. Note that you must check the corresponding checkbox for the automatic aproval and your translations will be automatically aproved.
+
+The link for the project is:  
+```
+https://crowdin.com/project/nvda
+```
 
 
 ## missing info
