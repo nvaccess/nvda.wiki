@@ -25,7 +25,6 @@ A list of living pages in this wiki exist below:
 
 # Translating
 * [Translating](https://github.com/nvaccess/nvda/wiki/Translating)
-* [Translating the locale txt2tags configuration file (locale.t2tconf)](https://github.com/nvaccess/nvda/wiki/Translating-the-locale-txt2tags-configuration-file-(locale.t2tconf))
 * [Translating Addons](https://github.com/nvaccess/nvda/wiki/TranslatingAddons)
 * [Translating Changes](https://github.com/nvaccess/nvda/wiki/TranslatingChanges)
 * [Translating Character Descriptions](https://github.com/nvaccess/nvda/wiki/TranslatingCharacterDescriptions)
