@@ -22,7 +22,6 @@
 * [Translating The Interface](https://github.com/nvaccess/nvda/wiki/TranslatingTheInterface)
 * [Translating User Guide](https://github.com/nvaccess/nvda/wiki/TranslatingUserGuide)
 * [Translating Using Automatic Process](https://github.com/nvaccess/nvda/wiki/TranslatingUsingAutomaticProcess)
-* [Translating Using Manual Process](https://github.com/nvaccess/nvda/wiki/TranslatingUsingManualProcess)
 
 # Development
 ## Process
