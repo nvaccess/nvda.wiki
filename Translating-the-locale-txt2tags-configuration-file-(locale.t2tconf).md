@@ -1,3 +1,6 @@
+# Note this process is no longer necessary, the rest of this document is kept as an archive
+
+
 The documentation files of NVDA (`userGuide.html`, `keyCommands.html` and `changes.html`) are generated from txt2tags source files (`*.t2t`). For each language, a configuration file `locale.t2tconf` allows to perform additional customization of the generated html files.
 More specifically, a file allowing to define the language of the html page (used by screen reader's voice when reading it) and its text direction has been introduced for the English locale and should be adapted for the other ones.
 
