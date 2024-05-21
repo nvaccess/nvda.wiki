@@ -24,7 +24,6 @@ A list of living pages in this wiki exist below:
 * [Log Levels (move to userguide / delete?)](https://github.com/nvaccess/nvda/wiki/LogLevels (move to userguide / delete?))
 
 # Translating
-* [Translating](https://github.com/nvaccess/nvda/wiki/Translating)
 * [Translating Addons](https://github.com/nvaccess/nvda/wiki/TranslatingAddons)
 * [Translating Changes](https://github.com/nvaccess/nvda/wiki/TranslatingChanges)
 * [Translating Character Descriptions](https://github.com/nvaccess/nvda/wiki/TranslatingCharacterDescriptions)
