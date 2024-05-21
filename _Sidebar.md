@@ -45,7 +45,6 @@ This section will be moved to the NVDA repository as a priority
 * [Adding Support For A Braille Display](https://github.com/nvaccess/nvda/wiki/AddingSupportForABrailleDisplay)
 * [Braille framework](https://github.com/nvaccess/nvda/wiki/Braille-framework)
 * [Debugging Braille Display Drivers](https://github.com/nvaccess/nvda/wiki/DebuggingBrailleDisplayDrivers)
-* [Testing braille output without a braille display](https://github.com/nvaccess/nvda/wiki/Testing-braille-output-without-a-braille-display)
 
 ## Projects
 * [Improving the console experience with UI Automation](https://github.com/nvaccess/nvda/wiki/Improving-the-console-experience-with-UI-Automation)
