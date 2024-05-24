@@ -113,7 +113,7 @@ NVDA does not provide a dialog to access the notification area, as this is acces
 
 If the first item in the notification area is "Notification chevron button", Windows is not set to show all icons.  Press ENTER or spacebar to open this and then arrow through the items.  To set Windows to always show all notification area icons, open "notification area" windows settings, or "select which icons appear on the taskbar” and ensure "Always show all icons in the notification area" is checked.
 
-If you prefer to have a dialog you can access with NVDA+F11, there is a "SysTrayList" add-on available in the [Add-ons website](https://addons.nvda-project.org/index.en.html).
+If you prefer to have a dialog you can access with NVDA+F11, there is a "SysTrayList" add-on available in the Add-on store.
 
 ### Accessing the ribbon
 
@@ -232,3 +232,4 @@ while this profile is active, you need to complete the process by configuring th
 This guide is a community driven project and is ever expanding. If you have some experience of both JAWS and NVDA and think something's missing, feel free to add a section or revise out of date info. Spelling and grammar corrections are of course welcome. Please note that a GitHub account is required.
 
 After Editing, please  preview your changes and  fill in the edit summary box before submitting.
+e
