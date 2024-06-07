@@ -26,9 +26,6 @@ A list of living pages in this wiki exist below:
 # Translating
 * [Translating Addons](https://github.com/nvaccess/nvda/wiki/TranslatingAddons)
 * [Translating Changes](https://github.com/nvaccess/nvda/wiki/TranslatingChanges)
-* [Translating Character Descriptions](https://github.com/nvaccess/nvda/wiki/TranslatingCharacterDescriptions)
-* [Translating Gestures](https://github.com/nvaccess/nvda/wiki/TranslatingGestures)
-* [Translating Symbols](https://github.com/nvaccess/nvda/wiki/TranslatingSymbols)
 * [Translating The Interface](https://github.com/nvaccess/nvda/wiki/TranslatingTheInterface)
 * [Translating User Guide](https://github.com/nvaccess/nvda/wiki/TranslatingUserGuide)
 * [Translating Using Automatic Process](https://github.com/nvaccess/nvda/wiki/TranslatingUsingAutomaticProcess)
