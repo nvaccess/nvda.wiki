@@ -35,7 +35,6 @@ A list of living pages in this wiki exist below:
 This section will be moved to the NVDA repository as a priority
 * [Copyright headers](https://github.com/nvaccess/nvda/wiki/Copyright-headers)
 * [Dependency Updates (outdated/draft)](https://github.com/nvaccess/nvda/wiki/DependencyUpdates)
-* [Lint With Flake8](https://github.com/nvaccess/nvda/wiki/LintWithFlake8)
 * [Making Automated Builds](https://github.com/nvaccess/nvda/wiki/MakingAutomatedBuilds)
 
 ## Design
