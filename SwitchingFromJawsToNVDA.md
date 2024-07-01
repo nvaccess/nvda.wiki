@@ -42,7 +42,7 @@ Most NVDA functions can be enabled or changed via the NVDA settings.  Settings, 
 * Read selected text: NVDA+shift+up arrow (desktop layout) / NVDA+shift+s (laptop layout)
 * Report text formatting: NVDA+f
 * Adjust speech options: NVDA+control+arrows (desktop layout) / NVDA+shift+control+arrows (laptop layout) - refer to the [Synth Settings Ring in the User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SynthSettingsRing) for more information
-* Open Elements list (similar to Jaws' links list): NVDA+f7 (Note that many single letter navigation keys such as H for heading, N for non-linked text or F for form field, are the same as used in Jaws).
+* Open Elements list (similar to Jaws' links list): NVDA+f7 (Note that many single letter navigation keys such as H for heading, N for non-linked text or F for form field, are the same as used in Jaws).  Refer to Quick Navigation below for more.
 
 To get help for NVDA, press NVDA+n to open the menu, then H for help.  From this submenu you can access the User Guide, a quick reference of commands, history of new features and more.  These first three options open in the default web browser.  There is also more comprehensive [Training Material available in the NV Access Shop](https://www.nvaccess.org/shop/).
 
@@ -54,6 +54,10 @@ With JAWS loaded, the insert key is solely for its use. This means that, in orde
 
 NVDA, on the other hand, allows you to carry out the insert key's original function by pressing it twice quickly.
 Keep this in mind the next time you're editing text while using NVDA and find yourself erasing what you've already written by typing over it.  This also works for caps lock when it is assigned as the NVDA modifier key (press it twice to toggle caps lock).
+
+## Quick Navigation
+
+NVDA includes many "[Single Letter Navigation](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SingleLetterNavigation)" keys.  These include H for the next heading, T for the next Table, D for the next Landmark (what Jaws calls a "Region").  Hold SHIFT with the letter to jump back to the previous element of that type.  Note that NVDA stops when it gets to the last element of a given type on the page, and reports, for instance, "No next heading".  To make these single letter commands "Wrap" similar to Jaws, use the "Screen Wrapping for NVDA" add-on, available in the NVDA add-on store.  See the section titled "Scripts" for information about NVDA add-ons.
 
 ## Keyboard Manager / Navigation Quick Key Manager / Input Gestures
 
@@ -73,9 +77,9 @@ However, you may find that, for whatever reason, neither Windows OneCore, nor eS
 
 ### Eloquence
 
-Code Factory has released a version of [eloquence as an NVDA add-on which can be purchased from this link.](https://codefactoryglobal.com/eloquence-and-vocalizer-embedded-add-on-for-nvda/).  A license to use Nuance's Vocalizer synthesizer is also included in the price.
+Code Factory used to sell an Eloquence and Vocalizer bundle for NVDA, however they have stopped selling this.  [Tiflotechnia](http://www.tiflotecnia.com/) have updated their Vocalizer add-ons and offer this at a discount to former Code Factory customers.  Please visit [Tiflotechnia](http://www.tiflotecnia.com/) for more information
 
-See the section entitled "Scripts" for information about NVDA add-ons.
+See the section titled "Scripts" for information about NVDA add-ons.
 
 ### Even more voices
 
@@ -193,9 +197,9 @@ Access the speech dictionaries with NVDA+n (to open the NVDA menu), then P for p
 
 ## Scripts
 
-Like JAWS, scripts can be added to NVDA to provide support for other applications or to add new features that can be accessed from anywhere.  These script packages are called NVDA Add-ons.  You can find add-ons on the [NVDA Community Add-ons page](http://addons.nvda-project.org/).
+Like JAWS, scripts can be added to NVDA to provide support for other applications or to add new features that can be accessed from anywhere.  These script packages are called NVDA Add-ons.  You can find add-ons in NVDA's Add-on Store. Press NVDA+n to open the NVDA menu, then t for tools, then a to open the "Add-on Store".
 
-These include a few that emulate JAWS features not currently present in NVDA such as a system tray list, virtualise window function and ability to append text to clipboard. Scripts for popular applications such as GoldWave are also available. The user guide has details on installing add-ons, and you can read help documentation that comes with each add-on to learn more about how to use the add-on.
+These add-ons include a few that emulate JAWS features not currently present in NVDA such as a system tray list, virtualise window function and ability to append text to clipboard. Scripts for popular applications such as GoldWave are also available. The user guide has details on installing add-ons, and you can read help documentation that comes with each add-on to learn more about how to use the add-on.
 
 There is an [NVDA Developer Guide](https://www.nvaccess.org/files/nvda/documentation/developerGuide.html) with information on how to create add-ons.
 
