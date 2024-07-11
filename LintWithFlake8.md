@@ -1,1 +1,1 @@
-This page has moved to the NVDA repo: https://github.com/nvaccess/nvda/blob/master/projectDocs/dev/lint.md
+This page has moved to the NVDA repo: https://github.com/nvaccess/nvda/blob/master/projectDocs/testing/automated.md
