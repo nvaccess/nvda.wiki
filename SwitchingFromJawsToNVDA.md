@@ -141,50 +141,14 @@ In JAWS 15 or later, you can use numpad keys to navigate apps using a tree-like 
 
 The virtual cursor in NVDA is known as browse mode. It functions in much the same way as JAWS, giving you access to navigation quick keys, or in NVDA speak, single letter navigation.  Browse mode is used for reading text.  Focus mode is used when entering text, filling in forms on the web or typing a document in Word, for instance.  On the web, NVDA automatically switches between browse and focus mode as needed.  You can force NVDA to switch between focus and browse mode by pressing NVDA+spacebar.  In Browse mode in Word, single letter navigation keys (like "quick keys" in Jaws) can be used to navigate between elements.  Press H to jump to the next heading, A to jump to the next annotation (comment or tracked change), etc.  The elements list (like Jaws' links list) also works in Word in Browse mode.
 
-Following are some common issues you may encounter when browsing the web with NVDA for the first time, and how to address them.
-
-### Why Is Everything On One Line?
-
-In case you are unaware, JAWS has two modes for displaying webpages or other documents using the virtual cursor: simple layout and screen layout.  Simple layout is the default, which displays content in a linear fashion - putting each link or control on its own line.  Screen layout formats the content similar to how it's displayed on screen.
-
-The default in NVDA is screen layout, but you can easily switch to its version of simple layout by pressing NVDA+V while in browse mode. This will turn Screen layout off. Be sure to save your configuration after making this change with NVDA+CTRL+c.
-
-### It Keeps Saying Clickable Clickable Clickable.
-
-While reading webpages, you might notice sometimes that NVDA says "clickable", even multiple times on the same link or control.
-
-As of version 2018.4 and later, NVDA will now only say clickable once, so if you experience this issue, please upgrade your copy. Because there is no cost associated with upgrading, NV Access recommends always using the latest stable release of NVDA.
-
-You can also turn off the announcement of clickable elements entirely by going to document formatting in settings (NVDA+control+d) and unchecking "clickable" in the elements group.
-
-### Searching (or "Find" doesn't work on the web).
-
-While JAWS is loaded, pressing ctrl+f in Internet Explorer or Firefox brings up the JAWS Find dialogue rather than activating the browser's built-in find command.  This is to allow you to search for text using the virtual cursor.  The regular find command will search for the next occurrence of the entered text but will not move the virtual cursor to that location.  This is due to how screen readers interact with web pages.
-
-NVDA has its own find command to search in browse mode, but it has not been tied to CTRL+F, so pressing that shortcut key calls up the browser's find command, hence find not working as expected.
-
-To bring up NVDA's find dialogue, press NVDA+control+F.  Type in what you wish to find then press enter.
-
-NVDA's find next command is NVDA+f3.  NVDA's find previous command is NVDA+shift+f3.
-
-### No commands to view forms and headings?
-
-In JAWS, you can press JAWS+F5 to list forms, JAWS+F6 to list headings and JAWS+F7 to list links. In NVDA, the latter two have been combined into an elements list dialog, and you can access it by pressing NVDA+F7.  You can then press ALT+H to select Headings (the default), ALT+F for form field, ALT+B for buttons and ALT+D for landmarks.
-
 ## Forms Mode
 
 The equivalent of forms mode in NVDA is focus mode, and it behaves very similar to JAWS, Even switching modes automatically when navigating through a webpage. It will play a sound alerting you to which mode you are in.  If desired, NVDA can speak the mode change rather than use a sound.
 
 Details about Focus Mode can be found in the user guide.
 
-## NVDA talks too much.
-
-Sometimes you may find that NVDA can seem overly verbose, particularly in some list views. This is because as far as NVDA is concerned, list views are tables.   NVDA is configured by default to announce each column or row header.
-
-To turn that option off, uncheck "Report table row/column headers" in the "Document Formatting" screen of NVDA's settings dialogue.  Press NVDA+control+d to open this setting screen.
-
 ## the Speech dictionary
-
+	
 NVDA has always included a function to edit "Speech Dictionaries", which are similar to JAWS' dictionary manager files.  There is a group of radio buttons in the Add/edit dictionary entry labelled type, which determines how the text in the pattern, (NVDA speak for actual word), box will be treated.
 
 * anywhere, which is the default behavior.
@@ -231,9 +195,51 @@ Here are the steps.
 
 while this profile is active, you need to complete the process by configuring the synthesizer while the say all profile is active.
 
+## Common Problems and their Solutions
+
+You may encounter some issues when using NVDA for the first few times because of the differences in how JAWS and NVDA operate. This section discusses how to address them.
+
+### Browse Mode Issues
+
+#### Why Is Everything On One Line?
+
+In case you are unaware, JAWS has two modes for displaying webpages or other documents using the virtual cursor: simple layout and screen layout.  Simple layout is the default, which displays content in a linear fashion - putting each link or control on its own line.  Screen layout formats the content similar to how it's displayed on screen.
+
+NVDA also has these modes but rather than each mode being given it's own name, you have the option to turn  screen layout on or off. By default, screen layout is switched on.
+With screen layout off, NVDA will display the document similar to JAWS' simple layout. To toggle this on the fly when in browse mode, use NVDA+V. Be sure to save your configuration after making this change with NVDA+CTRL+c.
+
+#### It Keeps Saying Clickable Clickable Clickable.
+
+While reading webpages, you might notice sometimes that NVDA says "clickable", even multiple times on the same link or control.
+
+As of version 2018.4 and later, NVDA will now only say clickable once, so if you experience this issue, please upgrade your copy. Because there is no cost associated with upgrading, NV Access recommends always using the latest stable release of NVDA.
+
+You can also turn off the announcement of clickable elements entirely by going to document formatting in settings (NVDA+control+d) and unchecking "clickable" in the elements group.
+
+#### Searching (or "Find" doesn't work on the web).
+
+While JAWS is loaded, pressing ctrl+f on a webpage or other document using browse mode brings up the JAWS Find dialogue rather than activating the  built-in find command of the program you are using.  This is to allow you to search for text using the virtual cursor.  The regular find command will search for the next occurrence of the entered text but will not move the virtual cursor to that location.  This is due to how screen readers interact with web pages.
+
+NVDA has its own find dialogue similar to JAWS' to search in browse mode. However, it has not been tied to CTRL+F, leaving that shortcut key for the browser or other program's  find command. This is why find may not work as expected.
+
+To bring up NVDA's find dialogue, press NVDA+control+F.  Type in what you wish to find then press enter.
+
+NVDA's find next command is NVDA+f3.  NVDA's find previous command is NVDA+shift+f3.
+
+#### No commands to view forms and headings?
+
+In JAWS, you can press JAWS+F5 to list forms, JAWS+F6 to list headings and JAWS+F7 to list links. In NVDA, the latter two have been combined into an elements list dialog, and you can access it by pressing NVDA+F7.  You can then press ALT+H to select Headings (the default), ALT+F for form field, ALT+B for buttons and ALT+D for landmarks.
+
+### General Problems
+
+#### NVDA talks too much.
+
+Sometimes you may find that NVDA can seem overly verbose, particularly in some list views. This is because as far as NVDA is concerned, list views are tables.   NVDA is configured by default to announce each column or row header.
+
+To turn that option off, uncheck "Report table row/column headers" in the "Document Formatting" screen of NVDA's settings dialogue.  Press NVDA+control+d to open this setting screen.
+
 ## Missing Info
 
 This guide is a community driven project and is ever expanding. If you have some experience of both JAWS and NVDA and think something's missing, feel free to add a section or revise out of date info. Spelling and grammar corrections are of course welcome. Please note that a GitHub account is required.
 
 After Editing, please  preview your changes and  fill in the edit summary box before submitting.
-e
