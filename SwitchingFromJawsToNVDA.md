@@ -85,9 +85,17 @@ See the section titled "Scripts" for information about NVDA add-ons.
 
 If you still cannot find the perfect voice for you, the [Extra Voices page](http://community.nvda-project.org/wiki/ExtraVoices) lists several other speech synthesizers (both free and paid you can use instead.
 
-## Using a specific sound card / audio device
+## Choosing a sound card, setting volume and sound balance.
 
-Jaws has a "Sound cards" option in its utilities, which allows setting which audio device speech comes through.  NVDA has a similar option in the Synthesizer dialog.  Press NVDA+control+s to open the dialog directly, TAB to the second option which is "Audio Output Device".  This is a drop-down list with the audio devices available.  Select the desired device with the arrow keys.  The third option in this dialog box is "Ducking".  This controls whether NVDA lowers ("Ducks") the volume of sounds from other programs (e.g., music or YouTube videos).  Ducking can be "Always" (while NVDA is running), only while NVDA is outputting speech and sounds, or never.
+Similar to JAWS, NVDA allows you to set various audio setting such as the sound card being used (which NVDA calls the Audio Output Device), as well as sound balance (known as sound split) and the volume of NVDA's speech and sounds.
+
+You select the audio output device you want to use in the settings dialog in the audio category. Pressing NVDA+CTRL+u puts you directly in this category with the focus on the audio output device combo box.
+
+A few presses of the tab key will move you to the Sound split mode combo box where you can select the one you'd like to use. You can also cycle through a selection of the various modes by pressing NVDA+ALT+s. See the user guide for details on how to change the modes this keystroke toggles through.
+
+NVDA's volume can be adjusted using the synth settings ring. By default, the volume of NVDA's sounds will match the speech volume. see the User Guide for details.
+By default, there are no NVDA commands to change your system's audio output. Either use the windows volume mixer or  the volume keys on your keyboard if present.  
+alternatively, at time of writing there is an add-on in the add-on store called Audio Manager that can add this functionality to NVDA. See the scripts section for info about the store.
 
 ## Terminology
 
