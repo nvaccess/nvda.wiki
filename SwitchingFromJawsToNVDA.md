@@ -169,9 +169,9 @@ There is an [NVDA Developer Guide](https://www.nvaccess.org/files/nvda/documenta
 
 ## Screen Shade
 
-From version 2019.3, NVDA includes an equivalent to JAWS' Screen Shade feature called Screen Curtain, which will blacken the screen. By default, it is not assigned to a keystroke, but you can assign one from the input gestures dialogue. See the user guide for details on how to do this.
+From version 2019.3, NVDA includes an equivalent to JAWS' Screen Shade feature called Screen Curtain, which will blacken the screen. By default, this is accessed by pressing NVDA+CTRL+Escape.
 
-Activating the command once will enable or disable the screen curtain until you restart your computer, whereas doing so twice quickly will enable it permanently until you disable it. You can also toggle it in the vision category in Settings. 
+pressing this keystroke once will enable or disable the screen curtain until you restart your computer, whereas doing so twice quickly will enable it permanently until you disable it. You can also toggle it in the vision category in Settings. 
 
 ## Remote access
 
