@@ -1,17 +1,17 @@
 # Translating using the automatic workflow process
 This page describes the process of translating NvDA and related files using the automatic workflow process. For more information about the overall translation process, please read the [translate intro page](https://github.com/nvaccess/nvda/wiki/Translating).
 
-The automatic workflow process consists of receiving translation files, working on your translations, then submitting your translations to the translations server. This is done via the old, but still actual  version control system called Subversion (SVN) that is used only for the files related to the user's guide, changelog and add-on translations. Crowdin is used for the file related to the interface messages. NV Access is going to completely pass to Crowdin with all the translation files in the near future.
+The automatic workflow process consists of receiving translation files, working on your translations, then submitting your translations to the translations server. This is done using the old version control system called Subversion (SVN) that is used only for the files related to the user's guide, changelog and add-on translations. Crowdin is used for the file related to the interface messages. NV Access is going to completely switch over to Crowdin with all the translation files in the future.
 
-From time to time, you'll receive new translations (along with new translation notices via email or Twitter( optional; follow "@SRT_" for tweets), and your translations are included in NVDA periodically so you can test your translations.
+From time to time, you'll receive new translations, along with new translation notices via email or X ( optional; follow "@SRT_" for tweets), and your translations are included in NVDA periodically so you can test your translations.
 
-Note that you need to keep the translations up to date and test your translation work to make sure it works as intended. Also, read the [release process](https://github.com/nvaccess/nvda/wiki/ReleaseProcess) document to remind yourself about release dates.
+Note that you need to keep the translations up to date and test your translation work to make sure it works as intended. Also, read the [release process](https://github.com/nvaccess/nvda/blob/master/projectDocs/community/releaseProcess.md) document to remind yourself about release dates.
 
-The workflow details are described below for the old SVN System.
+The workflow details are described below for the SVN System.
 
 ## Creating an account
 
-To begin the workflow process, start by subscribing to the [NVDA translations](https://groups.io/g/nvda-translations) mailing list and request an invitation to join the workflow. Once you receive your [Assembla](http://www.assembla.com/) invitation, you can proceed by creating a username/password so that you can use the svn server. Once you are logged in, you need to accept the invitation to the screenReaderTranslations team. After that, you don't need to come back to the website.
+To begin the workflow process, start by subscribing to the [NVDA translations](https://groups.io/g/nvda-translations) mailing list and request, an invitation to join the workflow. Once you receive your [Assembla](http://www.assembla.com/) invitation, you can proceed by creating a username and password so that you can use the svn server. Once you are logged in, you need to accept the invitation to the screenReaderTranslations team. After that, you don't need to come back to the website.
 
 ## Download and install Subversion
 
@@ -26,7 +26,7 @@ To checkout the screenreader translations repository, create a directory e.g. na
 https://subversion.assembla.com/svn/screenReaderTranslations
 ```
 
-You can see that it is successful when the last line that it printed says something like `Completed; Path: At revision: 1234`
+You can see that it is successful when the last line that it prints says something like `Completed; Path: At revision: 1234`
 
 ## Repository structure
 
@@ -125,15 +125,14 @@ If you deleted a file by mistake or something like that you can revert the chang
 ## Details for Crowdin
 You have to create a Crowdin account in order to start translating NVDA into your native language. Every translation suggestion must be aproved by a proofreader assigned for every language NVDA is translated into. If you are a language maintainer and your language has not a proofreader assigned, you can request the proofreader role on the [NVDA translations](https://groups.io/g/nvda-translations) mailing list. Note that you must specify your Crowdin username.
 
-To translate, you have to work online from your web browser. After you translate a string, press the save button in order to save your work. If your are a proofreader, you have the possibility to press the aprove or delete button for every translation suggestion coming from you or other contributors. The translation suggestions are found in the activities section of the project.
+To translate, you have to work online from your web browser. After you translate a string, press the save button in order to save your work. If you are a proofreader, you have the option to press the approve or delete button for every translation suggestion coming from you or other contributors. The translation suggestions are found in the activities section of the project.
 
-You can also download the nvda.po file from Crowdin, translate it on your local machine and upload it on the server. Note that you must check the corresponding checkbox for the automatic aproval and your translations will be automatically aproved.
+You can also download the nvda.po file from Crowdin, translate it on your local machine, and upload it to the server. Note that you must check the corresponding checkbox for the automatic approval, and your translations will be automatically approved.
 
 The link for the project is:  
 ```
 https://crowdin.com/project/nvda
 ```
-
 
 ## missing info
 
