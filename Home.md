@@ -1,4 +1,4 @@
-Welcome to the NVDA wiki!
+``Welcome to the NVDA wiki!
 
 This wiki can be edited by anyone.
 If you believe there has been a malicious update or other wiki vandalism, please email <info@nvaccess.org>.
