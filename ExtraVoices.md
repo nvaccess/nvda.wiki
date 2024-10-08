@@ -33,10 +33,14 @@ For more information, for downloading evaluation versions and for purchase, plea
 CereProc offers a range of voices in many accents. We can create amazing new voices quickly due to our innovative voice creation system. Many of our voices are built exclusively for specific customers and applications. The samples on the CereProc site demonstrate CereProc's non-exclusive range of voices.
 For demos and to purchase, please visit the [CereProc Voices page](https://www.cereproc.com/en/products/voices).
 
+<!-- Removed as no longer available
+
 ### Eloquence and Vocalizer Expressive Add-on for NVDA by Code Factory
 This add-on brings the popular Eloquence and Vocalizer Text-To-Speech synthesizers to NVDA, bundled as a single product. It can be used whether you have installed NVDA or are running it portably. With Eloquence, 10 languages are supported, and 45 languages are supported with Vocalizer. 10% of all sales are donated to NV Access to support the NVDA project.
 
 For more information or to try or buy the product, please visit the official [Eloquence and Vocalizer Expressive Add-on for NVDA product page](http://codefactoryglobal.com/app-store/voices-for-nvda/).
+
+-->
 
 ### Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
 This add-on brings the popular Eloquence and Vocalizer voices including
@@ -77,36 +81,32 @@ For more information about Vocalizer with NVDA, trial downloads and a list of di
 
 ### Hear 2 Read
 
-Hear2Read is a group of volunteers who have developed TTS for 11 Indic languages plus English with Indian Accent, as listed below:
+Hear2Read TTS voices for NVDA have been developed by volunteers and are free to download. There is no monetization – no ads, no additional features for purchase.
 
-<UL>
-<LI>Assamese (Female)</LI>
-<LI>Gujarati (Female)</LI>
-<LI>Hindi (Male)</LI>
-<LI>Kannada (Male)</LI>
-<LI>Malayalam (Male)</LI>
-<LI>Marathi (Male)</LI>
-<LI>Nepali (Female)</LI>
-<LI>Odia (Male)</LI>
-<LI>Punjabi (Female)</LI>
-<LI>Sanskrit (Male)</LI>
-<LI>Tamil (Male)</LI>
-<LI>Telugu (Female)</LI>
-<LI>English w/ Indian Accent (Male)</LI>
-</UL>
+The original Hear2Read voices were developed and published during 2016 – 2023, using open source Festvox, Festival and Flite software.
 
-Hear2Read NVDA Add-on installer is available for download from [hear2read](https://hear2read.org/NVDA_Addon.php).  
+Earlier this year, Hear2Read team released the Next Generation (NG) voices for the following languages using Deep Neural Network (DNN) technology.
 
-The installer file is named H2R_Speak_Addon_installer. After the Installer has been downloaded, run it and follow its instructions. The Installer will add two files to your desktop:
+Assamese
+Gujarati
+Hindi
+Kannada
+Malayalam
+Marathi
+Nepali
+Odia
+Punjabi
+Tamil
+Telugu
+English w/ Indian Accent
 
-H2R_Speak.nvda-addon (the NVDA addon code)
-H2R_Speak Voice Manager (which will allow you to add Indic voices to the addon). 
-You can add as many Indic voices as you wish - one at a time.
+The NG voices generate human like natural sounding speech that are superior to the original Hear2Read voices. You can listen to the output on the [demo page](https://hear2read.org/ng-text-to-speech-demo).
 
-For full instructions on how to use Hear2Read Add-on, please click on "How to use this add on with NVDA" on the download page.
+The NG Hear2Read NVDA Add-on installer is available for download at [https://hear2read.org/NVDA_Addon](https://hear2read.org/NVDA_Addon). After the Installer has been downloaded, run it and follow its instructions. It installs Hear2Read NG Manager, which lets you add one or more Indic voices to NVDA.
 
-All Hear2Read Indic voices have been developed using the open source Festvox, Festival and Flite software.
+The [Tutorial page](https://hear2read.org/tutorials) has tutorials in different Indic languages (6 as of Oct 1, ’24, more to be added) narrated by native VI users on how to install and use Hear2Read NG Manager.
 
+In addition, the [Original Hear2Read TTS NVDA Addon is available for Sanskrit](https://hear2read.org/Original_NVDA_Addon).
 
 ### Microsoft Speech Platform
 The Microsoft Speech Platform provides voices for many languages which are normally used in the development of server-based speech applications. These voices can also be used with NVDA.
