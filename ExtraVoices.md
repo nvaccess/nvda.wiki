@@ -86,20 +86,20 @@ Hear2Read TTS voices for NVDA have been developed by volunteers and are free to 
 The original Hear2Read voices were developed and published during 2016 – 2023, using open source Festvox, Festival and Flite software.
 
 Earlier this year, Hear2Read team released the Next Generation (NG) voices for the following languages using Deep Neural Network (DNN) technology.
-
-Assamese
-Gujarati
-Hindi
-Kannada
-Malayalam
-Marathi
-Nepali
-Odia
-Punjabi
-Tamil
-Telugu
-English w/ Indian Accent
-
+<UL>
+<LI>Assamese</LI>
+<LI>Gujarati</LI>
+<LI>Hindi</LI>
+<LI>Kannada</LI>
+<LI>Malayalam</LI>
+<LI>Marathi</LI>
+<LI>Nepali</LI>
+<LI>Odia</LI>
+<LI>Punjabi</LI>
+<LI>Tamil</LI>
+<LI>Telugu</LI>
+<LI>English w/ Indian Accent</LI>
+</UL>
 The NG voices generate human like natural sounding speech that are superior to the original Hear2Read voices. You can listen to the output on the [demo page](https://hear2read.org/ng-text-to-speech-demo).
 
 The NG Hear2Read NVDA Add-on installer is available for download at [https://hear2read.org/NVDA_Addon](https://hear2read.org/NVDA_Addon). After the Installer has been downloaded, run it and follow its instructions. It installs Hear2Read NG Manager, which lets you add one or more Indic voices to NVDA.
