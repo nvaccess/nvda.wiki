@@ -11,7 +11,7 @@ You can also visit [the homepage](https://nvda.groups.io/g/nvda) of the users' e
 
 ### Mastodon
 
-Follow the \#NVDA or \#NVDAsr hashtags (adding the "sr" was popular on Twitter because there was a lot of crypto spam.  It's better on Mastodon but a lot of people still add the extra letters out of habit).
+Follow the [\#NVDA](https://fosstodon.org/tags/nvda) or [\#NVDAsr](https://fosstodon.org/tags/nvdasr) hashtags (adding the "sr" was popular on Twitter because there was a lot of crypto spam.  It's better on Mastodon but a lot of people still add the extra letters out of habit).  You can [Join Mastodon here](https://joinmastodon.org/).
 
 ### Facebook
 A community created group on Facebook for discussion of anything related to NVDA: https://www.facebook.com/groups/nvdaforum/
