@@ -7,7 +7,13 @@ nvda+subscribe@groups.io.
 
 You can also visit [the homepage](https://nvda.groups.io/g/nvda) of the users' email list where you can subscribe, search and read list archives.
 
-## English language Facebook group
+## Social media
+
+### Mastodon
+
+Follow the \#NVDA or \#NVDAsr hashtags (adding the "sr" was popular on Twitter because there was a lot of crypto spam.  It's better on Mastodon but a lot of people still add the extra letters out of habit).
+
+### Facebook
 A community created group on Facebook for discussion of anything related to NVDA: https://www.facebook.com/groups/nvdaforum/
 
 ## Gitter Chat Room
