@@ -1,14 +1,8 @@
 Note: This page is severely out of date.
 More up to date information may be found in [mrconfig - where add-ons are registered for translation](https://github.com/nvaccess/mrconfig).
 
-
 # Translating NVDA Add-ons
 Thank you for your interest in translating various NVDA add-ons in your language.
-
-## What is NVDA add-on
-NVDA add-ons are packages that people can install to add or modify NVDA's functionality. This may include adding support for previously inaccessible applications, support for new speech synthesizers or braille displays and adding features such as viewing system tray icons list and OCR features.
-
-For more information on NvDA add-ons, including steps for add-on installation and a list of available add-ons, go to [NVDA Community website](https://addons.nvda-project.org/index.en.html). Once you find the add-on you wish to translate, download and use the add-on to familiarize yourself with messages provided by the add-on.
 
 ## First steps
 Before translating the add-on, please read [TranslatingTheInterface (archive)](https://github.com/nvaccess/nvda/wiki/TranslatingTheInterface/0b1ad8c21fc5e7d450324fc7431aca04b4ccc337) page, as add-on translation is similar to translating the nvda.po file. The key differences include choosing which add-on to translate using add-on settings (next section) and update frequency (about two weeks between updates).
