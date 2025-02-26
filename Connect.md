@@ -47,8 +47,9 @@ The web resources mentioned in the following list are published independently; t
     * Dutch wiki: https://wiki.nvda-nl.org or send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
  * Finnish: http://groups.yahoo.com/group/nvda-finland
  * French:
-    * French website: http://www.nvda-fr.org
-    * French E-mail List: to subscribe, send a blank e-mail to nvda-fr+subscribe@groups.io and reply to the received message.
+    * French website: http://www.nvda.fr
+    * nvda.fr [Mailing list description](https://lists.nardol.ovh/postorius/lists/communaute.nvda.fr/) and [Join nvda.fr list](mailto:communaute-join@nvda.fr)
+    * French E-mail List (separate from the nvda.fr list): to subscribe, send a blank e-mail to [nvda-fr+subscribe@groups.io](mailto:nvda-fr+subscribe@groups.io) and reply to the received message.
  * German:
     * German Facebook group: https://www.facebook.com/groups/1899444343635975/?fref=nf
     * German Email List: to subscribe, send a blank email to nvda-german-subscribe@ml4free.de with "subscribe" in the subject line.
