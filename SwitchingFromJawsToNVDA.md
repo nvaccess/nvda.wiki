@@ -97,6 +97,10 @@ NVDA's volume can be adjusted using the synth settings ring. By default, the vol
 By default, there are no NVDA commands to change your system's audio output. Either use the windows volume mixer or  the volume keys on your keyboard if present.  
 alternatively, at time of writing there is an add-on in the add-on store called Audio Manager that can add this functionality to NVDA. See the scripts section for info about the store.
 
+## Setting punctuation / symbol pronunciation level
+
+In recent versions of Jaws, you can adjust the punctuation level on the fly.  In NVDA, the same can be achieved by pressing NVDA+p.  This cycles through four levels of punctuation: "None", "Some", "Most", and "All".  "None" reads almost no punctuation, and "All" reads every symbol.  The setting applies to all synthesizers, not just the current one.  Unlike Jaws, this is persistent and will stay the same until changed (or until switching to a profile which uses a different punctuation level.  This can also be set from [NVDA's Speech Settings](https://download.nvaccess.org/documentation/userGuide.html#SpeechSettingsSymbolLevel).
+
 ## Terminology
 
 Most of the time, both NVDA and JAWS share a lot of the same terminology to describe controls e.g., radio buttons, combo boxes, checkboxes etc.
