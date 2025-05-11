@@ -29,11 +29,6 @@ Commercial synthesizers are not free.  These generally come with a trial period 
 Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NVDA, in several languages. Acapela TTS voices for NVDA is a highly responsive speech synthesizer that provides a seamless navigation experience together with NVDA. Two type of voices are available, the High-Quality voices with a very natural and pleasant sound, and the Colibri voices with a slightly more robotic sound but highly performing and intelligible, particularly at higher speech rates. Acapela TTS voices for NVDA can be purchased online, for each sale a donation of 10 Euros is donated to NV Access to support the NVDA project.
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
-### CereProc Voices
-CereProc offers a range of voices in many accents. We can create amazing new voices quickly due to our innovative voice creation system. Many of our voices are built exclusively for specific customers and applications. The samples on the CereProc site demonstrate CereProc's non-exclusive range of voices.
-For demos and to purchase, please visit the [CereProc Voices page](https://www.cereproc.com/en/products/voices).
-
-<!-- Removed as no longer available
 
 ### Eloquence and Vocalizer Expressive Add-on for NVDA by Code Factory
 This add-on brings the popular Eloquence and Vocalizer Text-To-Speech synthesizers to NVDA, bundled as a single product. It can be used whether you have installed NVDA or are running it portably. With Eloquence, 10 languages are supported, and 45 languages are supported with Vocalizer. 10% of all sales are donated to NV Access to support the NVDA project.
@@ -51,19 +46,6 @@ For more information or to buy the product, please visit [www.saksham.org](http:
 ### Harpo Software voices
 
 Harpo Software have sold voices under a range of brands, Speech2Go, Ivona and Cerence TTS.  You can listen to a sample of voices from their website, however in order to download and use voices with NVDA, a license needs to be purchased from [https://harposoftware.com/en/](https://harposoftware.com/en/)
-
-### Infovox4 from Acapela Group _(Commercial)_
-Infovox4 is a product based on the text-to-speech voices from Acapela-Group,
-available in more than 20 languages. It is shipped as a USB drive containing a copy of NVDA, pre-configured to use the included Acapela voices. It provides instantaneous access to any PC by just plugging in the USB, without need of
-local installation or administration rights. It also supports local
-installation on up to 3 computers. Two levels of voice quality are available
-in each language: high quality voices which are ideal for long reading, and
-compressed voices (called Colibri voices) to provide better performance when
-browsing text and menus at high reading speed. A
-donation to NVDA is granted for each sold unit of infovox4. For more information, evaluation versions and a list of distributors, please
-visit the official [Infovox4 page](http://www.acapela-group.com/infovox/).
-
-<!-- Removed Next Up Ivona, following discussion with NextUp support on 27/06/2022 confirming that: "Due to an update on our reseller agreement, Ivona voices are now only for use in TextAloud.    If you already purchased Ivona Sapi5 voices in the past, you may continue using them as they were licensed when you bought them, but if NextUp sells you any additional Ivona voices they will be licensed only for use in TextAloud."
 
 ### Next Up Ivona
 Ivona™ voices may be purchased with TextAloud 4 or alone for use with SAPI5 speech software.  They are available in over 20 languages with multiple voices for each language.  Visit the official [Next Up Ivona TTS page](https://nextup.com/ivona/) to listen to a demo of each voice, and purchase.
