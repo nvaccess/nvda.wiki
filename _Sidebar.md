@@ -12,9 +12,6 @@
 * [Log Files And Crash Dumps](https://github.com/nvaccess/nvda/wiki/LogFilesAndCrashDumps)
 * [Log Levels (move to userguide / delete?)](https://github.com/nvaccess/nvda/wiki/LogLevels (move to userguide / delete?))
 
-# Translating
-* [Translating Addons](https://github.com/nvaccess/nvda/wiki/TranslatingAddons)
-
 # Development
 ## Process
 This section will be moved to the NVDA repository as a priority
