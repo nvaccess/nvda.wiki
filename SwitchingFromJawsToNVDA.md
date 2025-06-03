@@ -19,7 +19,7 @@ Selecting the laptop keyboard layout does not automatically set the Caps Lock ke
 
 ## Getting Started With NVDA
 
-The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html) contains all NVDA commands.  Here are some basic commands which are used frequently.  All commands are configurable, so these are the default keystrokes for these functions.  As noted previously, your NVDA key can be either insert or caps lock.
+The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html) contains all NVDA commands.  It also includes a '[Quick Start Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#NVDAQuickStartGuide)" to downloading, setting up and running NVDA.  Here are some basic commands which are used frequently.  All commands are configurable, so these are the default keystrokes for these functions.  As noted previously, your NVDA key can be either insert or caps lock.
 
 Most NVDA functions can be enabled or changed via the NVDA settings.  Settings, and other options, are available via NVDA's menu.  To open NVDA's menu, press NVDA+n.  To open NVDA's settings dialog directly, press NVDA+control+g.  Many settings screens have keystrokes to open them directly, such as NVDA+control+s for synthesizer, or NVDA+control+v for other voice options.
 
@@ -58,6 +58,8 @@ Keep this in mind the next time you're editing text while using NVDA and find yo
 ## Quick Navigation
 
 NVDA includes many "[Single Letter Navigation](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SingleLetterNavigation)" keys.  These include H for the next heading, T for the next Table, D for the next Landmark (what Jaws calls a "Region").  Hold SHIFT with the letter to jump back to the previous element of that type.  Note that NVDA stops when it gets to the last element of a given type on the page, and reports, for instance, "No next heading".  To make these single letter commands "Wrap" similar to Jaws, use the "Screen Wrapping for NVDA" add-on, available in the NVDA add-on store.  See the section titled "Scripts" for information about NVDA add-ons.
+
+NVDA includes some [navigation commands which are not assigned a keystroke](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#OtherNavigationCommands) by default.  Jumping between "Articles" on a web page, which is assigned o and shift+o in Jaws, is not assigned a keystroke in NVDA by default.  Assign a keystroke using Input Gestures (next topic).
 
 ## Keyboard Manager / Navigation Quick Key Manager / Input Gestures
 
