@@ -25,35 +25,24 @@ There are many other synthesizers available, both free and commercial.  This lis
 Commercial synthesizers are not free.  These generally come with a trial period for evaluation.  These are not sold or supported by NV Access. 
  See the product page or contact the supplier for the current cost and terms of use.
 
-### Acapela TTS Voices for NVDA
+<A NAME="Acapela"></A>### Acapela TTS Voices for NVDA
 Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NVDA, in several languages. Acapela TTS voices for NVDA is a highly responsive speech synthesizer that provides a seamless navigation experience together with NVDA. Two type of voices are available, the High-Quality voices with a very natural and pleasant sound, and the Colibri voices with a slightly more robotic sound but highly performing and intelligible, particularly at higher speech rates. Acapela TTS voices for NVDA can be purchased online, for each sale a donation of 10 Euros is donated to NV Access to support the NVDA project.
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
 
-### Eloquence and Vocalizer Expressive Add-on for NVDA by Code Factory
-This add-on brings the popular Eloquence and Vocalizer Text-To-Speech synthesizers to NVDA, bundled as a single product. It can be used whether you have installed NVDA or are running it portably. With Eloquence, 10 languages are supported, and 45 languages are supported with Vocalizer. 10% of all sales are donated to NV Access to support the NVDA project.
-
-For more information or to try or buy the product, please visit the official [Eloquence and Vocalizer Expressive Add-on for NVDA product page](http://codefactoryglobal.com/app-store/voices-for-nvda/).
-
--->
-
-### Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
+<A NAME="saksham"></A>### Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
 This add-on brings the popular Eloquence and Vocalizer voices including
 Lekha and Sangita to NVDA, bundled as a single product. 10% of all sales
 will go towards supporting the development of the NVDA project.
 For more information or to buy the product, please visit [www.saksham.org](http://www.saksham.org).
 
-### Harpo Software voices
+<A NAME="harpo"></A>### Harpo Software voices
 
 Harpo Software have sold voices under a range of brands, Speech2Go, Ivona and Cerence TTS.  You can listen to a sample of voices from their website, however in order to download and use voices with NVDA, a license needs to be purchased from [https://harposoftware.com/en/](https://harposoftware.com/en/)
 
-### Next Up Ivona
-Ivona™ voices may be purchased with TextAloud 4 or alone for use with SAPI5 speech software.  They are available in over 20 languages with multiple voices for each language.  Visit the official [Next Up Ivona TTS page](https://nextup.com/ivona/) to listen to a demo of each voice, and purchase.
 
--->
-
-### Vocalizer by Nuance
-The Vocalizer range of voices from Nuance, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. Whether you use NVDA installed on one computer, or carry it around with you for access at anytime on a USB flash drive, these performant and high-quality voices will be there when you need them. Purchasing Vocalizer from Tiflotecnia or its resellers today gives you access to over 50 different voices covering more than 30 major languages.
+<A NAME="vocalizer"></A>### Vocalizer by Tiflotechnia
+The Vocalizer range of voices, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. Whether you use NVDA installed on one computer, or carry it around with you for access at anytime on a USB flash drive, these performant and high-quality voices will be there when you need them. Purchasing Vocalizer from Tiflotecnia or its resellers today gives you access to over 50 different voices covering more than 30 major languages.
 
 For more information about Vocalizer with NVDA, trial downloads and a list of distributors, please visit the official  [Vocalizer NVDA website](http://www.vocalizer-nvda.com/). 
 
@@ -61,7 +50,7 @@ For more information about Vocalizer with NVDA, trial downloads and a list of di
 
 ## Free synthesizers
 
-### Hear 2 Read
+<A NAME="hear2read"></A>### Hear 2 Read
 
 Hear2Read TTS voices for NVDA have been developed by volunteers and are free to download. There is no monetization – no ads, no additional features for purchase.
 
@@ -90,7 +79,7 @@ The [Tutorial page](https://hear2read.org/tutorials) has tutorials in different 
 
 In addition, the [Original Hear2Read TTS NVDA Addon is available for Sanskrit](https://hear2read.org/Original_NVDA_Addon).
 
-### Microsoft Speech Platform
+<A NAME="microsoft"></A>### Microsoft Speech Platform
 The Microsoft Speech Platform provides voices for many languages which are normally used in the development of server-based speech applications. These voices can also be used with NVDA.
 
 To use these voices, you will need to install two components:
@@ -104,7 +93,7 @@ To use these voices, you will need to install two components:
   You don't need to install the MSSpeech_SR MSI files, as those are not
  voices, rather they are for speech recognition.
 
-### Mongolian Female TTS
+<A NAME="mongolian"></A>### Mongolian Female TTS
 
 Mongolian Female TTS is a free Sapi5 speech synthesis for the
 Mongolian language by Innovation Development Centre for the Blind,
@@ -112,7 +101,7 @@ Mongolia
 
 [Download Mongolian Female TTS](https://www.idc-mn.info/)
 
-### NV Speech Player
+<A NAME="nvspeech"></A>### NV Speech Player
 NV Speech Player is a free and open-source speech synthesizer.  It was originally developed by NV Access, and strived to provide a voice similar to Eloquence or Dectalk.
 This Klatt-based formant synthesizer is is now included as an alternate Klatt implementation in eSpeak-NG (the "Edward" voice).
 
@@ -124,7 +113,7 @@ This includes the speechPlayer core itself, plus the nvSpeechPlayer NVDA add-on 
 
 [Original NV Speech Player add-on page](https://addons.nvda-project.org/addons/nvSpeechPlayer.en.html).
 
-### RHVoice
+<A NAME="rhvoice"></A>### RHVoice
 RHVoice is a free speech synthesizer.  As of June 2024, it supports the following [languages](https://rhvoice.org/languages/): Albanian, Croatian, Czech, English, Esperanto, Georgian, Kyrgyz, Macedonian, Nepali, Polish, Brazilian Portuguese, Russian, Serbian, Setswana, Slovak, Tatar, Turkmen, Ukrainian, Uzbek, and Southern Vietnamese.
 
 RHVoice is a portable voices which can be installed in to your NVDA user configuration directory, meaning that it can be carried around with NVDA on a USB key or other storage device where ever you go. RHVoice will of course also work with an installed copy of NVDA. 
