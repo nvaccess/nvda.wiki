@@ -45,10 +45,11 @@ Harpo Software have sold voices under a range of brands, Speech2Go, Ivona and Ce
 
 
 <A NAME="vocalizer"></A>
-### Vocalizer by Tiflotechnia
-The Vocalizer range of voices, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. Whether you use NVDA installed on one computer, or carry it around with you for access at anytime on a USB flash drive, these performant and high-quality voices will be there when you need them. Purchasing Vocalizer from Tiflotecnia or its resellers today gives you access to over 50 different voices covering more than 30 major languages.
+### Tiflotecnia Voices
 
-For more information about Vocalizer with NVDA, trial downloads and a list of distributors, please visit the official  [Vocalizer NVDA website](http://www.vocalizer-nvda.com/). 
+The Vocalizer range of voices, now called Cerence TTS, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. You can use the voices on 3 computers. Purchasing Tiflotecnia voices from Tiflotecnia or its resellers today gives you access to over 150 different voices covering more than 50 major languages.
+For more information about Tiflotecnia voices, trial downloads and a list of distributors, please visit the [Official Tiflotecnia Voices website](https://tiflotecnia.com/).
+
 
 <A NAME="free"></A>
 
