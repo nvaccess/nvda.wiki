@@ -7,7 +7,7 @@ All community members are expected to follow the [NVDA Citizen and Contributor C
 ## NVDA Mailing list
 
 [The official NVDA User Group mailing list](https://groups.google.com/a/nvaccess.org/g/nvda-users).
-You can join the list through the web interface linked above or send a blank email to: <nvda-users+subscribe@nvaccess.org>
+You can join the list through the web interface linked above or send a blank email to: <nvda-users+subscribe@nvaccess.org>.
 For language-specific groups, please see the links below (Resources for specific languages).
 
 ## Social media
