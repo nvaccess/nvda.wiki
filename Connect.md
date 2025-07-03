@@ -1,19 +1,24 @@
 # Connect with the NVDA Community
 
-There are many vibrant and welcoming communities around the world dedicated to NVDA, and in many different languages.  If you know of any not listed here, please reach out to us at [info@nvaccess.org](mailto:info@nvaccess.org) so we can add them.  All community members are expected to follow the [NVDA Citizen and Contributor Code of Conduct](https://github.com/nvaccess/nvda/blob/master/CODE_OF_CONDUCT.md).
+There are many vibrant and welcoming communities around the world dedicated to NVDA, and in many different languages.
+If you know of any not listed here, please reach out to us at [info@nvaccess.org](mailto:info@nvaccess.org) so we can add them.
+All community members are expected to follow the [NVDA Citizen and Contributor Code of Conduct](https://github.com/nvaccess/nvda/blob/master/CODE_OF_CONDUCT.md).
 
-<!--
 ## NVDA Mailing list
 
 [The official NVDA community mailing list](https://groups.google.com/a/nvaccess.org/g/nvda-users).
 This is operated by NV Access.
 You can join the list through the web interface linked above or send a blank email to: <nvda-users+subscribe@nvaccess.org>
--->
+
 ## Social media
 
 ### Mastodon
 
-Follow the [\#NVDA](https://fosstodon.org/tags/nvda) or [\#NVDAsr](https://fosstodon.org/tags/nvdasr) hashtags (adding the "sr" was popular on Twitter because there was a lot of crypto spam.  It's better on Mastodon but a lot of people still add the extra letters out of habit).  You can [Join Mastodon here](https://joinmastodon.org/).
+Follow [NV Access](https://fosstodon.org/@NVAccess) on Mastodon.
+You can also follow the [\#NVDA](https://fosstodon.org/tags/nvda) or [\#NVDASR](https://fosstodon.org/tags/nvdasr) hashtags.
+Adding the "SR" was popular on Twitter because there was a lot of crypto spam and references to the NVIDIA stock ticker. 
+It's better on Mastodon but a lot of people still add the extra letters out of habit.
+You can [Join Mastodon here](https://joinmastodon.org/).
 
 ### Facebook
 A community created group on Facebook for discussion of anything related to NVDA: https://www.facebook.com/groups/nvdaforum/
