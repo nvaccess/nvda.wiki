@@ -31,6 +31,13 @@ Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NV
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
 
+<A NAME="saksham"></A>
+### Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
+This add-on brings the popular Eloquence and Vocalizer voices including
+Lekha and Sangita to NVDA, bundled as a single product. 10% of all sales
+will go towards supporting the development of the NVDA project.
+For more information or to buy the product, please visit [www.saksham.org](http://www.saksham.org).
+
 <A NAME="eloquence"></A>
 ### Eloquence SAPI 5 voices from Code Factory
 
@@ -40,15 +47,7 @@ Speech rate and pitch configuration.
 User Dictionary: possibility to add, edit or remove words from a dictionary to customize the pronunciation.
 Ability to share dictionaries.
 
-[Code Factory](https://codefactoryglobal.com/usecases/apps/eloquence-for-windows/).
-
-
-<A NAME="saksham"></A>
-### Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
-This add-on brings the popular Eloquence and Vocalizer voices including
-Lekha and Sangita to NVDA, bundled as a single product. 10% of all sales
-will go towards supporting the development of the NVDA project.
-For more information or to buy the product, please visit [www.saksham.org](http://www.saksham.org).
+Download and purchase from [Code Factory](https://codefactoryglobal.com/usecases/apps/eloquence-for-windows/).
 
 <A NAME="harpo"></A>
 ### Harpo Software voices
