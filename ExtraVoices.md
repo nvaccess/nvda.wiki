@@ -31,6 +31,18 @@ Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NV
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
 
+<A NAME="eloquence"></A>
+### Eloquence SAPI 5 voices from Code Factory
+
+ETI Eloquence for Windows is a SAPI 5 version of the popular Eloquence Text-To-Speech synthesizer that you can use in a wide range of applications.
+10 languages included with a single purchase: US English, UK English, German, Finnish, Canadian French, French, Italian, Brazilian Portuguese, Castilian Spanish and Mexican Spanish.
+Speech rate and pitch configuration.
+User Dictionary: possibility to add, edit or remove words from a dictionary to customize the pronunciation.
+Ability to share dictionaries.
+
+[Code Factory](https://codefactoryglobal.com/usecases/apps/eloquence-for-windows/).
+
+
 <A NAME="saksham"></A>
 ### Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
 This add-on brings the popular Eloquence and Vocalizer voices including
@@ -47,8 +59,10 @@ Harpo Software have sold voices under a range of brands, Speech2Go, Ivona and Ce
 <A NAME="vocalizer"></A>
 ### Tiflotecnia Voices
 
-The Vocalizer range of voices, now called Cerence TTS, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. You can use the voices on 3 computers. Purchasing Tiflotecnia voices from Tiflotecnia or its resellers today gives you access to over 150 different voices covering more than 50 major languages.
-For more information about Tiflotecnia voices, trial downloads and a list of distributors, please visit the [Official Tiflotecnia Voices website](https://tiflotecnia.com/).
+The Vocalizer range of voices, now called Cerence TTS, which have proven to be popular on iPhones and the Mac, can now all be purchased for one affordable price for use with NVDA. You can use the voices in 3 computers. Purchasing Tiflotecnia voices from Tiflotecnia or its resellers today gives you access to over 150 different voices covering more than 50 major languages.
+For more information about Tiflotecnia voices, trial downloads and a list of distributors, please visit the [Official Tiflotecnia website](https://tiflotecnia.com/).
+
+Tiflotecnia offer a discount to anyone who has previously purchased either their older Vocalizer add-on for NVDA, or the Code Factory Eloquence and Vocalizer bundle.
 
 
 <A NAME="free"></A>
