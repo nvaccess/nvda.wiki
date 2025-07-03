@@ -1,11 +1,14 @@
 # Connect with the NVDA Community
 
+There are many vibrant and welcoming communities around the world dedicated to NVDA, and in many different languages.  If you know of any not listed here, please reach out to us at [info@nvaccess.org](mailto:info@nvaccess.org) so we can add them.  All community members are expected to follow the [NVDA Citizen and Contributor Code of Conduct](https://github.com/nvaccess/nvda/blob/master/CODE_OF_CONDUCT.md).
+
+<!--
 ## NVDA Mailing list
 
 [The official NVDA community mailing list](https://groups.google.com/a/nvaccess.org/g/nvda-users).
 This is operated by NV Access.
 You can join the list through the web interface linked above or send a blank email to: <nvda-users+subscribe@nvaccess.org>
-
+-->
 ## Social media
 
 ### Mastodon
@@ -15,21 +18,21 @@ Follow the [\#NVDA](https://fosstodon.org/tags/nvda) or [\#NVDAsr](https://fosst
 ### Facebook
 A community created group on Facebook for discussion of anything related to NVDA: https://www.facebook.com/groups/nvdaforum/
 
+## The Discord server
+This is the server of the NVDA Community. You can join by clicking the following link: https://discord.gg/YCpWVqEnvQ
+
 ## Gitter Chat Room
 There is an [NVDA chat room on Gitter](https://gitter.im/nvaccess/NVDA). It is a chat room which has been set up for discussions of all things related to NVDA. Also, you may share tips and personal stories about using NVDA, and you may ask relevant questions after reviewing the website and product documentation, or feel free to chat about more expected features and/or bug fixes.
 NV Access is not active in the gitter channel and should be contacted through other channels (eg GitHub).
 
 If you prefer using IRC, you can also [connect to Gitter using an IRC client](https://irc.gitter.im/).
 
-## The Discord server
-This is the server of the NVDA Community. You can join by clicking the following link: https://discord.gg/YCpWVqEnvQ
-
 ## Resources for specific languages
 Since the creation of NVDA, the community has created a number of independent websites, blogs and mailing lists to discuss all issues related to NVDA in their native languages. The following list shows those web resources in alphabetical order.
 
 Note:
 
-The web resources mentioned in the following list are published independently; that's to say, they are written entirely by NVDA community around the world and thus the information/opinions expressed may not be the same as that held by the NVDA project team.
+The web resources mentioned in the following list are published independently; that's to say, they are written entirely by NVDA community around the world and thus the information/opinions expressed may not be the same as that held by NV Access.
 
  * Arabic:
     * Arabic website: https://www.nvda-ar.org
