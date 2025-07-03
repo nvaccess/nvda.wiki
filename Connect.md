@@ -1,11 +1,10 @@
 # Connect with the NVDA Community
 
-## International users' mailing List (English)
+## NVDA Mailing list
 
-To join the users' list, send a blank email to: 
-nvda+subscribe@groups.io.
-
-You can also visit [the homepage](https://nvda.groups.io/g/nvda) of the users' email list where you can subscribe, search and read list archives.
+[The official NVDA community mailing list](https://groups.google.com/a/nvaccess.org/g/nvda-users).
+This is operated by NV Access.
+You can join the list through the web interface linked above or send a blank email to: <nvda-users+subscribe@nvaccess.org>
 
 ## Social media
 
