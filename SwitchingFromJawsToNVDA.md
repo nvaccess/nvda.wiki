@@ -189,7 +189,7 @@ pressing this keystroke once will enable or disable the screen curtain until you
 
 ## Remote access
 
-In 2015, Christopher Toth and Tyler Spivey released a free add-on to allow NVDA users to provide remote support, similar to JAWS Tandem. To learn more about this add-on, go to the [NVDA Remote site](http://www.nvdaremote.com).
+In 2015, Christopher Toth and Tyler Spivey released a free add-on to allow NVDA users to provide remote support, similar to JAWS Tandem. This add-on is now part of NVDA's core functionality as of version 2025.1. More information is available in section 13.3 of NVDA's user guide.
 
 ## Application-specific settings
 
