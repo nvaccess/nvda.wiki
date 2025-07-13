@@ -94,7 +94,7 @@ Earlier this year, Hear2Read team released the Next Generation (NG) voices for t
 </UL>
 The NG voices generate human like natural sounding speech that are superior to the original Hear2Read voices. You can listen to the output on the [demo page](https://hear2read.org/ng-text-to-speech-demo).
 
-The NG Hear2Read NVDA Add-on installer is available for download at [https://hear2read.org/NVDA_Addon](https://hear2read.org/NVDA_Addon). After the Installer has been downloaded, run it and follow its instructions. It installs Hear2Read NG Manager, which lets you add one or more Indic voices to NVDA.
+The NG Hear2Read NVDA Add-on installer is available for download [here](https://hear2read.org/NVDA_Addon). After the Installer has been downloaded, run it and follow its instructions. It installs Hear2Read NG Manager, which lets you add one or more Indic voices to NVDA.
 
 The [Tutorial page](https://hear2read.org/tutorials) has tutorials in different Indic languages (6 as of Oct 1, ’24, more to be added) narrated by native VI users on how to install and use Hear2Read NG Manager.
 
