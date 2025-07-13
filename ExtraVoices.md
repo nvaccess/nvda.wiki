@@ -92,6 +92,7 @@ Earlier this year, Hear2Read team released the Next Generation (NG) voices for t
 <LI>Telugu</LI>
 <LI>English w/ Indian Accent</LI>
 </UL>
+
 The NG voices generate human like natural sounding speech that are superior to the original Hear2Read voices. You can listen to the output on the [demo page](https://hear2read.org/ng-text-to-speech-demo).
 
 The NG Hear2Read NVDA Add-on installer is available for download [here](https://hear2read.org/NVDA_Addon). After the Installer has been downloaded, run it and follow its instructions. It installs Hear2Read NG Manager, which lets you add one or more Indic voices to NVDA.
@@ -144,7 +145,7 @@ This includes the speechPlayer core itself, plus the nvSpeechPlayer NVDA add-on 
 
 <A NAME="rhvoice"></A>
 ### RHVoice
-RHVoice is a free speech synthesizer. As of June 2024, it supports the following [languages](https://rhvoice.org/languages/): Albanian, Croatian, Czech, English, Esperanto, Georgian, Kyrgyz, Macedonian, Nepali, Polish, Brazilian Portuguese, Russian, Serbian, Setswana, Slovak, Tatar, Turkmen, Ukrainian, Uzbek, and Southern Vietnamese.
+RHVoice is a free speech synthesizer. As of June 2025, it supports the following [languages](https://rhvoice.org/languages/): Albanian, Croatian, Czech, English, Esperanto, Georgian, Kyrgyz, Macedonian, Nepali, Polish, Brazilian Portuguese, Russian, Serbian, Setswana, Slovak, Spanish, Tatar, Turkmen, Ukrainian, Uzbek, and Southern Vietnamese.
 
 RHVoice is a portable voices which can be installed in to your NVDA user configuration directory, meaning that it can be carried around with NVDA on a USB key or other storage device where ever you go. RHVoice will of course also work with an installed copy of NVDA.
 
