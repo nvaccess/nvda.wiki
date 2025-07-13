@@ -1,29 +1,31 @@
 # Extra Voices for NVDA
 
-Jump directly to [commercial](#commercial) or [free](#free) options.
+Jump directly to [commercial](#commercial), [free](#free) or [legacy](#legacy) options.
 
-NVDA uses the Windows OneCore Voices by default.  These are natural sounding voices which are included with Windows 10.  Install other Windows OneCore Voices from within Windows settings.  On the "Speech settings" page, activate the "Add Voices" button, and select a language to install.  A list of voices is available from: [Microsoft's supported languages and Voices](https://support.microsoft.com/en-au/help/22805/windows-10-supported-narrator-languages-voices) page.
+NVDA uses the Windows OneCore Voices by default. These are natural sounding voices which are included with Windows 10. Install other Windows OneCore Voices from within Windows settings. On the "Speech settings" page, activate the "Add Voices" button, and select a language to install. A list of voices is available from: [Microsoft's supported languages and Voices](https://support.microsoft.com/en-au/help/22805/windows-10-supported-narrator-languages-voices) page.
 
-NVDA also comes packaged with a speech synthesizer called [eSpeak-NG](https://github.com/espeak-ng/espeak-ng). It is very responsive and has the ability to speak in over 120 languages and dialects.  eSpeak-NG is understandable at fast rates, and is very tiny. As it comes bundled with NVDA, it will be available on any system you choose to run NVDA.
+NVDA also comes packaged with a speech synthesizer called [eSpeak-NG](https://github.com/espeak-ng/espeak-ng). It is very responsive and has the ability to speak in over 120 languages and dialects. eSpeak-NG is understandable at fast rates, and is very tiny. As it comes bundled with NVDA, it will be available on any system you choose to run NVDA.
 
-To select the synthesizer to use, press **NVDA+control+s** to open NVDA's synthesizer dialog.  Depending on how NVDA is setup, the NVDA key will be either **insert** or **caps lock**.  The first option on the synthesizer dialog, is a combo box to set the synthesizer.  Use the **arrow keys** to select an option from the list, and press **enter** to activate it.  There is more information on the [Select Synthesizer Dialog in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SelectSynthesizer).
+To select the synthesizer to use, press **NVDA+control+s** to open NVDA's synthesizer dialog. Depending on how NVDA is setup, the NVDA key will be either **insert** or **caps lock**. The first option on the synthesizer dialog, is a combo box to set the synthesizer. Use the **arrow keys** to select an option from the list, and press **enter** to activate it. There is more information on the [Select Synthesizer Dialog in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SelectSynthesizer).
 
-To adjust the options for the current synthesizer, open NVDA's speech settings.  Press **NVDA+control+v** to open the speech settings directly, or open NVDA's settings dialog and select the "Speech" page.  On this page, the speech rate, pitch and other options can be set.  One option is to select the "Voice" used.  Some synthesizers provide male and female options, or different regional dialects or accents.  More information is available on [Speech Settings in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SpeechSettings).
+To adjust the options for the current synthesizer, open NVDA's speech settings. Press **NVDA+control+v** to open the speech settings directly, or open NVDA's settings dialog and select the "Speech" page. On this page, the speech rate, pitch and other options can be set. One option is to select the "Voice" used. Some synthesizers provide male and female options, or different regional dialects or accents. More information is available on [Speech Settings in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SpeechSettings).
 
-The Synth Settings ring is a set of keystrokes to change voice options from anywhere.  Press **NVDA+control+arrows** (Laptop: **NVDA+shift+control+arrows**) to use the synth settings ring.  More information is available on the [Synth Settings Ring in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SynthSettingsRing).
+The Synth Settings ring is a set of keystrokes to change voice options from anywhere. Press **NVDA+control+arrows** (Laptop: **NVDA+shift+control+arrows**) to use the synth settings ring. More information is available on the [Synth Settings Ring in the NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SynthSettingsRing).
 
-NVDA also supports Microsoft Speech API version 5 (SAPI5) voices.  These voices are also included with Windows from Windows XP through to Windows 10.  There are also many other SAPI 5 voices available for purchase or download.  To use a SAPI 5 voice, select "Microsoft Speech API Version 5" in the Synthesizer dialog.  Set the specific SAPI 5 voice on other options from the speech settings.
+NVDA also supports Microsoft Speech API version 5 (SAPI5) voices. These voices are also included with Windows from Windows XP through to Windows 10. There are also many other SAPI 5 voices available for purchase or download. To use a SAPI 5 voice, select "Microsoft Speech API Version 5" in the Synthesizer dialog. Set the specific SAPI 5 voice on other options from the speech settings.
 
-There are many other synthesizers available, both free and commercial.  This list of speech synthesizers has been created to help you find a voice that suits your needs. Each synthesizer in the list works with the [Current Release of NVDA](https://www.nvaccess.org/download/).  The list below is separated into commercial and free offerings.  At the bottom of the page is a section of "Legacy" synthesizers.  These are no longer supported and only work with older versions of NVDA.  The entries within each section are in alphabetical order.
+Many free synthesizers, and other useful add-ons, can be conveniently installed directly from the NVDA Add-on Store. To access it, open the NVDA menu (NVDA+N), go to `Tools`, and select `Add-on Store`. You can then browse available add-ons and install them with ease.
 
-<EM>Please note, this list is maintained as a resource to users.  NV Access does not explicitly endorse any specific product listed here.  Please [Contact NV Access](mailto://info@nvaccess.org) with any updates, errors or concerns.</EM>
+There are many other synthesizers available, both free and commercial. This list of speech synthesizers has been created to help you find a voice that suits your needs. Each synthesizer in the list works with the [Current Release of NVDA](https://www.nvaccess.org/download/). The list below is separated into commercial and free offerings. At the bottom of the page is a section of "Legacy" synthesizers. These are no longer supported and only work with older versions of NVDA. The entries within each section are in alphabetical order.
+
+<EM>Please note, this list is maintained as a resource to users. NV Access does not explicitly endorse any specific product listed here. Please [Contact NV Access](mailto://info@nvaccess.org) with any updates, errors or concerns.</EM>
 
 <A NAME="commercial"></A>
 
 ## Commercial synthesizers
 
-Commercial synthesizers are not free.  These generally come with a trial period for evaluation.  These are not sold or supported by NV Access. 
- See the product page or contact the supplier for the current cost and terms of use.
+Commercial synthesizers are not free. These generally come with a trial period for evaluation. These are not sold or supported by NV Access.
+See the product page or contact the supplier for the current cost and terms of use.
 
 <A NAME="Acapela"></A>
 ### Acapela TTS Voices for NVDA
@@ -52,7 +54,7 @@ Download and purchase from [Code Factory](https://codefactoryglobal.com/usecases
 <A NAME="harpo"></A>
 ### Harpo Software voices
 
-Harpo Software have sold voices under a range of brands, Speech2Go, Ivona and Cerence TTS.  You can listen to a sample of voices from their website, however in order to download and use voices with NVDA, a license needs to be purchased from [https://harposoftware.com/en/](https://harposoftware.com/en/)
+Harpo Software have sold voices under a range of brands, Speech2Go, Ivona and Cerence TTS. You can listen to a sample of voices from their website, however in order to download and use voices with NVDA, a license needs to be purchased from [https://harposoftware.com/en/](https://harposoftware.com/en/)
 
 
 <A NAME="vocalizer"></A>
@@ -122,9 +124,14 @@ Mongolia
 
 [Download Mongolian Female TTS](https://www.idc-mn.info/)
 
+<A NAME="newfon"></A>
+### Newfon
+Newfon is a free speech synthesizer primarily supporting Russian and Ukrainian languages. Originally a legacy synthesizer, it is now actively maintained by other developers and compatible with current versions of NVDA.
+For more information and downloads, please visit the [Newfon GitHub repository releases page](https://github.com/DraganRatkovich/newfon/releases/latest). You will need to download the `.nvda-addon` file from this page.
+
 <A NAME="nvspeech"></A>
 ### NV Speech Player
-NV Speech Player is a free and open-source speech synthesizer.  It was originally developed by NV Access, and strived to provide a voice similar to Eloquence or Dectalk.
+NV Speech Player is a free and open-source speech synthesizer. It was originally developed by NV Access, and strived to provide a voice similar to Eloquence or Dectalk.
 This Klatt-based formant synthesizer is is now included as an alternate Klatt implementation in eSpeak-NG (the "Edward" voice).
 
 NV Access is no longer maintaining this project. If you make use of this project or find it interesting, and you have the time and expertise to maintain it, please feel free to fork it and let us know you are interested in taking it on.
@@ -137,16 +144,24 @@ This includes the speechPlayer core itself, plus the nvSpeechPlayer NVDA add-on 
 
 <A NAME="rhvoice"></A>
 ### RHVoice
-RHVoice is a free speech synthesizer.  As of June 2024, it supports the following [languages](https://rhvoice.org/languages/): Albanian, Croatian, Czech, English, Esperanto, Georgian, Kyrgyz, Macedonian, Nepali, Polish, Brazilian Portuguese, Russian, Serbian, Setswana, Slovak, Tatar, Turkmen, Ukrainian, Uzbek, and Southern Vietnamese.
+RHVoice is a free speech synthesizer. As of June 2024, it supports the following [languages](https://rhvoice.org/languages/): Albanian, Croatian, Czech, English, Esperanto, Georgian, Kyrgyz, Macedonian, Nepali, Polish, Brazilian Portuguese, Russian, Serbian, Setswana, Slovak, Tatar, Turkmen, Ukrainian, Uzbek, and Southern Vietnamese.
 
-RHVoice is a portable voices which can be installed in to your NVDA user configuration directory, meaning that it can be carried around with NVDA on a USB key or other storage device where ever you go. RHVoice will of course also work with an installed copy of NVDA. 
+RHVoice is a portable voices which can be installed in to your NVDA user configuration directory, meaning that it can be carried around with NVDA on a USB key or other storage device where ever you go. RHVoice will of course also work with an installed copy of NVDA.
 
 [Main website](https://rhvoice.org/)
 [GitHub project page](https://github.com/Olga-Yakovleva/RHVoice/wiki)
 
+<A NAME="sonata"></A>
+### Sonata Neural Voices
+This add-on implements a speech synthesizer driver for NVDA using neural TTS models. It supports [Piper](https://github.com/rhasspy/piper).
+Piper is a fast, local neural text to speech system that sounds great and is optimized for low-end devices such as the Raspberry Pi.
+The add-on is just a driver, it comes with no voices by default. You need to download and install the voices you want from the voice manager.
+Upon installing the add-on and restarting NVDA, the add-on will ask you to download and install at least one voice, and it will give you the option to open the voice manager.
+You can also open the voice manager from NVDA's main menu.
+For more information and to download the latest version, please visit the [Sonata NVDA releases page](https://github.com/mush42/sonata-nvda/releases/latest). You will need to locate and download the `.nvda-addon` file from this page.
 
 ## Legacy voices
-The following voices are no longer supported and do not work with the current version of NVDA.  The last known NVDA version each worked with is listed (where known).
+The following voices are no longer supported and do not work with the current version of NVDA. The last known NVDA version each worked with is listed (where known).
 
 ### Festival *(Free)* _(Last known compatible version: NVDA 2019.2.1)_
 A synthesizer which attempts to offer more natural sounding voices though slightly larger and less responsive than SVox Pico (listed below).
@@ -154,19 +169,11 @@ This package provides two English and one Czech voices.
 
 [Download Festival for NVDA 2012.2 or higher](http://files.nvaccess.org/nvda-addons/festivalTts-2.0.nvda-addon)
 
-To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
-
-### Newfon *(Free)* _(Last known compatible version: NVDA 2019.2.1)_
-Newfon is a synthesizer by Sergey Shishmintzev which supports the Russian and Ukrainian languages.
-
-[Download NewFon for NVDA](http://files.nvaccess.org/nvda-addons/newfon.nvda-addon)
-
-To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
+To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer.
 
 ### Svox Pico *(Free)* _(Last known compatible version: NVDA 2019.2.1)_
-Svox Pico is a rather small but human sounding  synthesizer that supports English U.S., English U.K., Spanish, French, Italian, and German languages.
+Svox Pico is a rather small but human sounding synthesizer that supports English U.S., English U.K., Spanish, French, Italian, and German languages.
 
 * [Download SVox Pico for NVDA 2012.2 and higher](http://files.nvaccess.org/nvda-addons/svox-pico-2.0.nvda-addon)
 
-To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer. 
-
+To install this synthesizer in to your currently running copy of NVDA, go to manage Add-ons found under Tools in the NVDA menu, press the Install... button and locate the downloaded nvda-addon file on your computer.
