@@ -32,6 +32,12 @@ See the product page or contact the supplier for the current cost and terms of u
 Acapela TTS Voices for NVDA brings the quality of the Acapela Group voices to NVDA, in several languages. Acapela TTS voices for NVDA is a highly responsive speech synthesizer that provides a seamless navigation experience together with NVDA. Two type of voices are available, the High-Quality voices with a very natural and pleasant sound, and the Colibri voices with a slightly more robotic sound but highly performing and intelligible, particularly at higher speech rates. Acapela TTS voices for NVDA can be purchased online, for each sale a donation of 10 Euros is donated to NV Access to support the NVDA project.
 For more information, for downloading evaluation versions and for purchase, please visit the official website: [www.acapela-nvda.com](http://www.acapela-nvda.com)
 
+### Blastbay Studios voices
+We are proud to announce the release of our first two US English text to speech voices for Windows. These voices are high quality, and they run locally on your machine. They work with any application that uses the Microsoft Speech API (SAPI) Version 5, which includes screen readers, games and many other software applications.
+
+To download trial versions and listen to audio samples, go to [Blastbay Voices.](https://www.blastbay.com/voices.php)
+If you like what you hear, you may wish to visit the [Blastbay Store](https://www.blastbay.com/store.php) where you can purchase the full versions of the voices.
+
 
 <A NAME="saksham"></A>
 ### Eloquence and Vocalizer voices Add-on for NVDA for South Asia from Saksham
