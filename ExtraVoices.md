@@ -14,7 +14,7 @@ The Synth Settings ring is a set of keystrokes to change voice options from anyw
 
 NVDA also supports Microsoft Speech API version 5 (SAPI5) voices. These voices are also included with Windows from Windows XP through to Windows 10. There are also many other SAPI 5 voices available for purchase or download. To use a SAPI 5 voice, select "Microsoft Speech API Version 5" in the Synthesizer dialog. Set the specific SAPI 5 voice on other options from the speech settings.
 
-Many free synthesizers, and other useful add-ons, can be conveniently installed directly from the NVDA Add-on Store. To access it, open the NVDA menu (NVDA+N), go to `Tools`, and select `Add-on Store`. You can then browse available add-ons and install them with ease.
+Many free synthesizers, and other useful add-ons, can be conveniently installed directly from the NVDA Add-on Store. To access it, open the NVDA menu (NVDA+N), go to Tools, and select Add-on Store. You can then browse available add-ons and install them with ease.
 
 There are many other synthesizers available, both free and commercial. This list of speech synthesizers has been created to help you find a voice that suits your needs. Each synthesizer in the list works with the [Current Release of NVDA](https://www.nvaccess.org/download/). The list below is separated into commercial and free offerings. At the bottom of the page is a section of "Legacy" synthesizers. These are no longer supported and only work with older versions of NVDA. The entries within each section are in alphabetical order.
 
@@ -165,7 +165,7 @@ Piper is a fast, local neural text to speech system that sounds great and is opt
 The add-on is just a driver, it comes with no voices by default. You need to download and install the voices you want from the voice manager.
 Upon installing the add-on and restarting NVDA, the add-on will ask you to download and install at least one voice, and it will give you the option to open the voice manager.
 You can also open the voice manager from NVDA's main menu.
-For more information and to download the latest version, please visit the [Sonata NVDA releases page](https://github.com/mush42/sonata-nvda/releases/latest). You will need to locate and download the `.nvda-addon` file from this page.
+For more information and to download the latest version, please visit the [Sonata NVDA releases page](https://github.com/mush42/sonata-nvda/releases/latest). You will need to locate and download the .nvda-addon file from this page.
 
 ## Legacy voices
 The following voices are no longer supported and do not work with the current version of NVDA. The last known NVDA version each worked with is listed (where known).
