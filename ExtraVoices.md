@@ -134,7 +134,7 @@ Mongolia
 <A NAME="newfon"></A>
 ### Newfon
 Newfon is a free speech synthesizer primarily supporting Russian and Ukrainian languages. Originally a legacy synthesizer, it is now actively maintained by other developers and compatible with current versions of NVDA.
-For more information and downloads, please visit the [Newfon GitHub repository releases page](https://github.com/DraganRatkovich/newfon/releases/latest). You will need to download the `.nvda-addon` file from this page.
+For more information and downloads, please visit the [Newfon GitHub repository releases page](https://github.com/DraganRatkovich/newfon/releases/latest). You will need to download the .nvda-addon file from this page.
 
 <A NAME="nvspeech"></A>
 ### NV Speech Player
