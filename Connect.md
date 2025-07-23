@@ -25,16 +25,17 @@ You can [Join Mastodon here](https://joinmastodon.org/).
 ### Facebook
 A community created group on Facebook for discussion of anything related to NVDA: https://www.facebook.com/groups/nvdaforum/
 
-## The Discord server
+### The Discord server
 This is the server of the NVDA Community. You can join by clicking the following link: https://discord.gg/YCpWVqEnvQ
 
-## Gitter Chat Room
+### Gitter Chat Room
 There is an [NVDA chat room on Gitter](https://gitter.im/nvaccess/NVDA). It is a chat room which has been set up for discussions of all things related to NVDA. Also, you may share tips and personal stories about using NVDA, and you may ask relevant questions after reviewing the website and product documentation, or feel free to chat about more expected features and/or bug fixes.
 NV Access is not active in the gitter channel and should be contacted through other channels (eg GitHub).
 
+### IRC
 If you prefer using IRC, you can also [connect to Gitter using an IRC client](https://irc.gitter.im/).
 
-#### RBlind / Lemmy
+### RBlind / Lemmy
 While not exclusive to NVDA, [RBlind](https://rblind.com/) is a popular forum on various blindness topics and very enthusiastic for NVDA.  This group was formed as a replacement for the old Reddit of the same name.
 
 ## Resources for specific languages
@@ -48,7 +49,7 @@ The web resources mentioned in the following list are published independently; t
     * Arabic website: https://www.nvda-ar.org
     * Arabic discussion list: https://groups.io/g/nvda-ar
 
-    Algerian organisation [UnseenLight](https://unseenlight.ct.ws/) runs several telegram groups:
+      Algerian organisation [UnseenLight](https://unseenlight.ct.ws/) runs several telegram groups:
     * There is also an Algerian Telegram group in Arabic: https://t.me/ultech_ar
     * As well as an English language group: https://t.me/ultechi12
 
