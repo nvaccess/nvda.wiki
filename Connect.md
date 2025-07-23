@@ -50,8 +50,8 @@ The web resources mentioned in the following list are published independently; t
     * Arabic discussion list: https://groups.io/g/nvda-ar
 
       Algerian organisation [UnseenLight](https://unseenlight.ct.ws/) runs several telegram groups:
-    * There is also an Algerian Telegram group in Arabic: https://t.me/ultech_ar
-    * As well as an English language group: https://t.me/ultechi12
+    * Arabic language Algerian Telegram group: https://t.me/ultech_ar
+    * As well as an English language Algerian Telegram group: https://t.me/ultechi12
 
  * Chinese (Simplified): NVDA Simplified Chinese website: http://www.nvdacn.com The official website of NVDA China Mainland. 
  It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
