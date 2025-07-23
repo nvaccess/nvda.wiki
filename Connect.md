@@ -7,8 +7,10 @@ All community members are expected to follow the [NVDA Citizen and Contributor C
 ## NVDA Mailing list
 
 [The official NVDA User Group mailing list](https://groups.google.com/a/nvaccess.org/g/nvda-users).
-You can join the list through the web interface linked above or send a blank email to: <nvda-users+subscribe@nvaccess.org>.
+You can join the list through the web interface (or at the easier to remember link: [https://nvaccess.org/nvda-users](https://nvaccess.org/nvda-users), or send a blank email to: <nvda-users+subscribe@nvaccess.org>.
 For language-specific groups, please see the links below (Resources for specific languages).
+
+Please note, the mailing list is different to the email newsletters you can sign up to from NV Access to receive notification of new versions, blog posts and other organisational news.  For THOSE communications, sign up at [https://nvaccess.org/newsletter](https://nvaccess.org/newsletter).
 
 ## Social media
 
@@ -32,6 +34,9 @@ NV Access is not active in the gitter channel and should be contacted through ot
 
 If you prefer using IRC, you can also [connect to Gitter using an IRC client](https://irc.gitter.im/).
 
+#### RBlind / Lemmy
+While not exclusive to NVDA, [RBlind](https://rblind.com/) is a popular forum on various blindness topics and very enthusiastic for NVDA.  This group was formed as a replacement for the old Reddit of the same name.
+
 ## Resources for specific languages
 Since the creation of NVDA, the community has created a number of independent websites, blogs and mailing lists to discuss all issues related to NVDA in their native languages. The following list shows those web resources in alphabetical order.
 
@@ -42,6 +47,11 @@ The web resources mentioned in the following list are published independently; t
  * Arabic:
     * Arabic website: https://www.nvda-ar.org
     * Arabic discussion list: https://groups.io/g/nvda-ar
+
+    Algerian organisation [UnseenLight](https://unseenlight.ct.ws/) runs several telegram groups:
+    * There is also an Algerian Telegram group in Arabic: https://t.me/ultech_ar
+    * As well as an English language group: https://t.me/ultechi12
+
  * Chinese (Simplified): NVDA Simplified Chinese website: http://www.nvdacn.com The official website of NVDA China Mainland. 
  It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
  * Czech/Slovak Blog: http://nvda-project.cz
