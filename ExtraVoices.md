@@ -160,7 +160,7 @@ RHVoice is a portable voices which can be installed in to your NVDA user configu
 
 <A NAME="sonata"></A>
 ### Sonata Neural Voices
-This add-on implements a speech synthesizer driver for NVDA using neural TTS models. It supports [Piper](https://github.com/rhasspy/piper).
+This add-on implements a speech synthesizer driver for NVDA using neural TTS models. It supports [Piper](https://github.com/OHF-Voice/piper1-gpl).
 Piper is a fast, local neural text to speech system that sounds great and is optimized for low-end devices such as the Raspberry Pi.
 The add-on is just a driver, it comes with no voices by default. You need to download and install the voices you want from the voice manager.
 Upon installing the add-on and restarting NVDA, the add-on will ask you to download and install at least one voice, and it will give you the option to open the voice manager.
