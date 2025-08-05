@@ -114,7 +114,7 @@ The Microsoft Speech Platform provides voices for many languages which are norma
 To use these voices, you will need to install two components:
  * [Microsoft Speech Platform - Runtime (Version 11), x86](https://www.microsoft.com/en-gb/download/details.aspx?id=27225)
   Note that you must install the x86 version even if your system is 64-bit, otherwise you will get a "Synthesizer Error - Could not load the
- mssp synthesizer" message when trying to select Microsoft Speech platform in the Synthesizer settings.
+ mssp synthesizer" message when trying to select Microsoft Speech platform in the Synthesizer settings.  Note that the file name for x86 is the same, SpeechPlatformRuntime.msi, as for x64.  The difference is the file size.  x86 is 2.2MB and x64 is 2.6MB.
  * [Microsoft Speech Platform - Runtime Languages (Version 11)](https://www.microsoft.com/en-us/download/details.aspx?id=27224)
   This page includes many files for both speech recognition and text-to- speech. Choose the files containing the TTS data for the desired languages/voices. For example, the file MSSpeech_TTS_en-US_ZiraPro.msi is a U.S. English voice.
   You don't need to install the MSSpeech_SR MSI files, as those are not
