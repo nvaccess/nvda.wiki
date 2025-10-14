@@ -14,14 +14,11 @@
 
 # Development
 
-## Process
+## Design
 
 This section will be moved to the NVDA repository as a priority:
 
 * [Dependency Updates (outdated/draft)](https://github.com/nvaccess/nvda/wiki/DependencyUpdates)
-* [Making Automated Builds](https://github.com/nvaccess/nvda/wiki/MakingAutomatedBuilds)
-
-## Design
 * [Internals](https://github.com/nvaccess/nvda/wiki/internals)
 * [Notes Adding support for aria attributes to browsers](https://github.com/nvaccess/nvda/wiki/Notes.-Adding-support-for-aria-attributes-to-browsers)
 * [Using COM with NVDA and Microsoft Word](https://github.com/nvaccess/nvda/wiki/Using-COM-with-NVDA-and-Microsoft-Word)
