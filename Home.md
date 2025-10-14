@@ -24,9 +24,11 @@ A list of living pages in this wiki exist below:
 * [Log Levels (move to userguide / delete?)](https://github.com/nvaccess/nvda/wiki/LogLevels (move to userguide / delete?))
 
 # Development
+
 ## Process
+
 This section will be moved to the NVDA repository as a priority
-* [Copyright headers](https://github.com/nvaccess/nvda/wiki/Copyright-headers)
+
 * [Dependency Updates (outdated/draft)](https://github.com/nvaccess/nvda/wiki/DependencyUpdates)
 * [Making Automated Builds](https://github.com/nvaccess/nvda/wiki/MakingAutomatedBuilds)
 
