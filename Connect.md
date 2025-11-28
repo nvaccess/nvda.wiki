@@ -10,7 +10,7 @@ All community members are expected to follow the [NVDA Citizen and Contributor C
 You can join the list through the web interface (or at the easier to remember link: [https://nvaccess.org/nvda-users](https://nvaccess.org/nvda-users), or send a blank email to: <nvda-users+subscribe@nvaccess.org>.
 For language-specific groups, please see the links below (Resources for specific languages).
 
-Please note, the mailing list is different to the email newsletters you can sign up to from NV Access to receive notification of new versions, blog posts and other organisational news.  For THOSE communications, sign up at [https://nvaccess.org/newsletter](https://nvaccess.org/newsletter).
+Please note, the user mailing list is independently run and is not moderated by NV Access. It is run by NVDA users, for NVDA users. Official NV Access newsletters containing notifications of new NVDA versions, blog posts and other organisational news are available from [https://nvaccess.org/newsletter](https://nvaccess.org/newsletter).
 
 ## Social media
 
