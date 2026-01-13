@@ -96,8 +96,8 @@ You select the audio output device you want to use in the settings dialog in the
 A few presses of the tab key will move you to the Sound split mode combo box where you can select the one you'd like to use. You can also cycle through a selection of the various modes by pressing NVDA+ALT+s. See the user guide for details on how to change the modes this keystroke toggles through.
 
 NVDA's volume can be adjusted using the synth settings ring. By default, the volume of NVDA's sounds will match the speech volume. see the User Guide for details.
-By default, there are no NVDA commands to change your system's audio output. Either use the windows volume mixer or  the volume keys on your keyboard if present.  
-alternatively, at time of writing there is an add-on in the add-on store called Audio Manager that can add this functionality to NVDA. See the scripts section for info about the store.
+By default, there are no NVDA commands to change your system's audio output. Either use the windows volume mixer or the volume keys on your keyboard if present.  
+alternatively, at time of writing there is an add-on in the add-on store called [Audio Manager](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2025.3.2&addonId=audioManager) that can add this functionality to NVDA. See the scripts section for info about the store.
 
 ## Setting punctuation / symbol pronunciation level
 
@@ -109,7 +109,7 @@ Most of the time, both NVDA and JAWS share a lot of the same terminology to desc
 
 One notable difference is that NVDA differentiates between single and multi-line edit fields and will also tell you if a field is "protected" (anything you type will be replaced by asterisks).  It will also alert you if text is selected in a field when you tab over to it.  If so, typing will replace the highlighted text.
 
-NVDA  refers to the different languages a speech synthesizer can speak as voices, and the different voices supported by your synthesizer as variants.
+NVDA refers to the different languages a speech synthesizer can speak as voices, and the different voices supported by your synthesizer as variants.
 
 ## Cursors
 
@@ -131,7 +131,7 @@ NVDA does not provide a dialog to access the notification area, as this is acces
 
 If the first item in the notification area is "Notification chevron button", Windows is not set to show all icons.  Press ENTER or spacebar to open this and then arrow through the items.  To set Windows to always show all notification area icons, open "notification area" windows settings, or "select which icons appear on the taskbar” and ensure "Always show all icons in the notification area" is checked.
 
-If you prefer to have a dialog you can access with NVDA+F11, there is a "SysTrayList" add-on available in the Add-on store.
+If you prefer to have a dialog you can access with NVDA+F11, there is a "[SysTrayList](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2025.3.2&addonId=systrayList)" add-on available in the Add-on store.
 
 ### Accessing the ribbon
 
@@ -161,7 +161,7 @@ The equivalent of forms mode in NVDA is focus mode, and it behaves very similar 
 
 Details about Focus Mode can be found in the user guide.
 
-## the Speech dictionary
+## Speech dictionary
 	
 NVDA has always included a function to edit "Speech Dictionaries", which are similar to JAWS' dictionary manager files.  There is a group of radio buttons in the Add/edit dictionary entry labelled type, which determines how the text in the pattern, (NVDA speak for actual word), box will be treated.
 
@@ -175,7 +175,7 @@ Access the speech dictionaries with NVDA+n (to open the NVDA menu), then P for p
 
 ## Scripts
 
-Like JAWS, scripts can be added to NVDA to provide support for other applications or to add new features that can be accessed from anywhere.  These script packages are called NVDA Add-ons.  You can find add-ons in NVDA's Add-on Store. Press NVDA+n to open the NVDA menu, then t for tools, then a to open the "Add-on Store".
+Like JAWS, scripts can be added to NVDA to provide support for other applications or to add new features that can be accessed from anywhere.  These script packages are called NVDA Add-ons.  You can find add-ons in NVDA's Add-on Store. Press NVDA+n to open the NVDA menu, then t for tools, then a to open the "Add-on Store".  An online interface for [NVDA's Add-on Store](https://addonstore.nvaccess.org/) is available.
 
 These add-ons include a few that emulate JAWS features not currently present in NVDA such as a system tray list, virtualise window function and ability to append text to clipboard. Scripts for popular applications such as GoldWave are also available. The user guide has details on installing add-ons, and you can read help documentation that comes with each add-on to learn more about how to use the add-on.
 
@@ -185,11 +185,11 @@ There is an [NVDA Developer Guide](https://www.nvaccess.org/files/nvda/documenta
 
 From version 2019.3, NVDA includes an equivalent to JAWS' Screen Shade feature called Screen Curtain, which will blacken the screen. By default, this is accessed by pressing NVDA+CTRL+Escape.
 
-pressing this keystroke once will enable or disable the screen curtain until you restart your computer, whereas doing so twice quickly will enable it permanently until you disable it. You can also toggle it in the vision category in Settings. 
+Pressing this keystroke once will enable or disable the screen curtain until you restart your computer, whereas doing so twice quickly will enable it permanently until you disable it. You can also toggle it in the vision category in Settings. 
 
-## Remote access
+## Remote Access
 
-In 2015, Christopher Toth and Tyler Spivey released a free add-on to allow NVDA users to provide remote support, similar to JAWS Tandem. This add-on is now part of NVDA's core functionality as of version 2025.1. More information is available in section 13.3 of NVDA's user guide.
+In 2015, Christopher Toth and Tyler Spivey released a free add-on to allow NVDA users to provide remote support, similar to JAWS Tandem. This add-on is now part of NVDA's core functionality as of version 2025.1. More information is available in [section 13.3 of NVDA's user guide](https://download.nvaccess.org/documentation/userGuide.html#RemoteAccess).
 
 ## Application-specific settings
 
@@ -207,7 +207,7 @@ Here are the steps.
 2. Create a new profile by tabbing to the *new* button or press alt, N.
 3. After you name your profile, tab to the profile usage radio buttons. arrow down until you hear "say all". Hit *OK* 
 
-while this profile is active, you need to complete the process by configuring the synthesizer while the say all profile is active.
+While this profile is active, you need to complete the process by configuring the synthesizer while the say all profile is active.
 
 ## Common Problems and their Solutions
 
