@@ -137,15 +137,21 @@ For more information and downloads, please visit the [Newfon GitHub repository r
 <A NAME="nvspeech"></A>
 ### NV Speech Player
 NV Speech Player is a free and open-source speech synthesizer. It was originally developed by NV Access, and strived to provide a voice similar to Eloquence or Dectalk.
-This Klatt-based formant synthesizer is is now included as an alternate Klatt implementation in eSpeak-NG (the "Edward" voice).
+This Klatt-based formant synthesizer is now included as an alternate Klatt implementation in eSpeak-NG (the "Edward" voice).
 
 NV Access is no longer maintaining this project. If you make use of this project or find it interesting, and you have the time and expertise to maintain it, please feel free to fork it and let us know you are interested in taking it on.
+
+#### Download source code
 
 This includes the speechPlayer core itself, plus the nvSpeechPlayer NVDA add-on also in this repository.
 
 [NV Speech Player GitHub page](https://github.com/nvaccess/NVSpeechPlayer)
 
 [Original NV Speech Player add-on page](https://addons.nvda-project.org/addons/nvSpeechPlayer.en.html).
+
+#### Tgeczy NV Speech Player fork
+
+Tgeczy has forked NV Speech Player and you can find that fork on [Tgeczy's GitHub page](https://github.com/tgeczy/NVSpeechPlayer) (Please direct any questions about that fork to Tgeczy)
 
 <A NAME="rhvoice"></A>
 ### RHVoice
