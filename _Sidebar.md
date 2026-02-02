@@ -7,6 +7,7 @@
 * [Guides](https://github.com/nvaccess/nvda/wiki/Guides)
   - [Switching from Window Eyes to NVDA](https://github.com/nvaccess/nvda/wiki/Switching-from-Window-Eyes-to-NVDA)
   - [Switching From JAWS To NVDA](https://github.com/nvaccess/nvda/wiki/SwitchingFromJawsToNVDA)
+  - [Switching from VoiceOver to NVDA](https://github.com/nvaccess/nvda/wiki/SwitchingfromVoiceOvertoNVDA)
   - [Using the Ribbon with NVDAListTagged](https://github.com/nvaccess/nvda/wiki/Using-the-Ribbon-with-NVDAListTagged(UserArticles))
 * [Extra Voices](https://github.com/nvaccess/nvda/wiki/ExtraVoices)
 * [Log Files And Crash Dumps](https://github.com/nvaccess/nvda/wiki/LogFilesAndCrashDumps)
