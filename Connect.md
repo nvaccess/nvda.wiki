@@ -75,6 +75,8 @@ The web resources mentioned in the following list are published independently; t
     * Τεχνολογία και προσβασιμότητα technology and accessibility (Facebook): https://www.facebook.com/groups/technology.and.accessibility/
     * Τεχνολογία και προσβασιμότητα technology and accessibility (Email): http://lists.playfm.gr/mailman/listinfo/mirasou
     * Ψηφιακή προσβασιμότητα digital accessibility (Facebook): https://www.facebook.com/groups/588621864625675/
+ * Hebrew:
+    * Hebrew website: https://nvaccess.org.il/
  * Hungarian:
     * Hungarian website: http://www.nvda.hu
     * Hungarian Email List: http://nvda.hu/mailman/listinfo/lista_nvda.hu
