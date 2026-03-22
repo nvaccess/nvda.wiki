@@ -65,6 +65,8 @@ NVDA includes some [navigation commands which are not assigned a keystroke](http
 
 NVDA has one feature to edit keystrokes, called Input Gestures.  Input Gestures is found on NVDA's "Preferences menu".  Any feature can use keystrokes, touch gestures or Braille display buttons.  When Input Gestures is loaded, the focus starts in a tree view.  Use the arrows or first letter navigation to locate categories and options inside categories.  Alternatively, press SHIFT+TAB or ALT+F to move to the filter edit field and type the name of the feature to find.  Any feature can have multiple gestures defined, or none.  When adding a gesture, you can add the gesture for the current keyboard layout only, or all layouts.
 
+Refer to [Input Gestures in the user guide](https://download.nvaccess.org/documentation/userGuide.html#InputGestures), or this walkthrough of [Input Gestures from the In-Process blog](https://www.nvaccess.org/post/in-process-22nd-february-2022/#emulating).
+
 ## Alternative Synthesizers
 
 Windows OneCore voices, included in Windows 10, is used by NVDA as the default synthesizer in Windows 10.  Windows OneCore voices are responsive, natural-sounding and available in many languages.  To add extra voices, install a new language in Windows 10 itself, including the language pack.  Variants of a language, such as "English (United Kingdom)" and "English (United States)" each include different voices.
@@ -160,6 +162,17 @@ The virtual cursor in NVDA is known as browse mode. It functions in much the sam
 The equivalent of forms mode in NVDA is focus mode, and it behaves very similar to JAWS, Even switching modes automatically when navigating through a webpage. It will play a sound alerting you to which mode you are in.  If desired, NVDA can speak the mode change rather than use a sound.
 
 Details about Focus Mode can be found in the user guide.
+
+## Place Markers
+
+There is an add-on for NVDA called "Place Markers".  The [Place Markers GitHub page](https://github.com/nvdaes/placeMarkers) describes it as "used for saving and searching specific text strings or placemarkers. It can be used on web pages or documents in NVDA's browse mode. It can also be used for saving or searching strings of text in multi-line controls; in this case, if it's not possible to update the caret, the corresponding string will be copied to the clipboard, so that it can be searched using other tools. The plugin saves the specified strings and placemarkers to files whose name is based on the title and URL of the current document."
+
+The keys are different to those in the Jaws feature, but can be changed with [NVDA's Input Gestures](#keyboard-manager--navigation-quick-key-manager--input-gestures).  Some keys include:
+
+* control+shift+NVDA+y: Saves the current position as a placemarker.
+* control+shift+NVDA+delete: Deletes the placemarker
+* NVDA+y: Moves to the next placemarker.
+* shift+NVDA+y: Moves to the previous placemarker
 
 ## Speech dictionary
 	
