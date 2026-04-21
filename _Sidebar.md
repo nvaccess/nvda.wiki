@@ -27,7 +27,6 @@ This section will be moved to the NVDA repository as a priority:
 * [Debugging crashes](https://github.com/nvaccess/nvda/wiki/Debugging-crashes)
 * [Debugging Braille Display Drivers](https://github.com/nvaccess/nvda/wiki/DebuggingBrailleDisplayDrivers)
 * [Log Files And Crash Dumps](https://github.com/nvaccess/nvda/wiki/LogFilesAndCrashDumps)
-* [Log Levels (move to userguide / delete?)](https://github.com/nvaccess/nvda/wiki/LogLevels)
 
 ## Braille
 * [Adding Support For A Braille Display](https://github.com/nvaccess/nvda/wiki/AddingSupportForABrailleDisplay)
