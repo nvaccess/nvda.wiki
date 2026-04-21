@@ -21,7 +21,6 @@ A list of living pages in this wiki exist below:
   - [Using the Ribbon with NVDAListTagged](https://github.com/nvaccess/nvda/wiki/Using-the-Ribbon-with-NVDAListTagged(UserArticles))
 * [Extra Voices](https://github.com/nvaccess/nvda/wiki/ExtraVoices)
 * [Log Files And Crash Dumps](https://github.com/nvaccess/nvda/wiki/LogFilesAndCrashDumps)
-* [Log Levels (move to userguide / delete?)](https://github.com/nvaccess/nvda/wiki/LogLevels (move to userguide / delete?))
 
 # Development
 
