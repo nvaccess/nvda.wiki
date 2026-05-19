@@ -57,7 +57,7 @@ Keep this in mind the next time you're editing text while using NVDA and find yo
 
 ## Quick Navigation
 
-NVDA includes many "[Single Letter Navigation](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SingleLetterNavigation)" keys.  These include H for the next heading, T for the next Table, D for the next Landmark (what Jaws calls a "Region").  Hold SHIFT with the letter to jump back to the previous element of that type.  Note that NVDA stops when it gets to the last element of a given type on the page, and reports, for instance, "No next heading".  To make these single letter commands "Wrap" similar to Jaws, use the "Screen Wrapping for NVDA" add-on, available in the NVDA add-on store.  See the section titled "Scripts" for information about NVDA add-ons.
+NVDA includes many "[Single Letter Navigation](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SingleLetterNavigation)" keys.  These include H for the next heading, T for the next Table, D for the next Landmark (what Jaws calls a "Region").  Hold SHIFT with the letter to jump back to the previous element of that type.  Note that NVDA stops when it gets to the last element of a given type on the page, and reports, for instance, "No next heading".  To make these single letter commands "Wrap" similar to Jaws, use the "[Screen Wrapping for NVDA](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2026.1.1&addonId=screenWrapping)" add-on, available in the NVDA add-on store.  See the section titled "Scripts" for information about NVDA add-ons.
 
 NVDA includes some [navigation commands which are not assigned a keystroke](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#OtherNavigationCommands) by default.  Jumping between "Articles" on a web page, which is assigned o and shift+o in Jaws, is not assigned a keystroke in NVDA by default.  Assign a keystroke using Input Gestures (next topic).
 
@@ -81,7 +81,9 @@ However, you may find that, for whatever reason, neither Windows OneCore, nor eS
 
 ### Eloquence
 
-Code Factory used to sell an Eloquence and Vocalizer bundle for NVDA, however they have stopped selling this.  [Tiflotechnia](http://www.tiflotecnia.com/) have updated their Vocalizer add-ons and offer this at a discount to former Code Factory customers.  Please visit [Tiflotechnia](http://www.tiflotecnia.com/) for more information
+Code Factory used to sell an Eloquence and Vocalizer bundle for NVDA, however they have stopped selling this.  [Tiflotechnia](http://www.tiflotecnia.com/) have updated their Vocalizer add-ons and offer this at a discount to former Code Factory customers.
+
+Code Factory do still sell [Eloquence for Windows](https://codefactoryglobal.com/usecases/apps/eloquence-for-windows/), a SAPI 5 version of Eloquence which works with NVDA, as well as any other programs which can use SAPI 5.
 
 See the section titled "Scripts" for information about NVDA add-ons.
 
@@ -159,13 +161,13 @@ The virtual cursor in NVDA is known as browse mode. It functions in much the sam
 
 ## Forms Mode
 
-The equivalent of forms mode in NVDA is focus mode, and it behaves very similar to JAWS, Even switching modes automatically when navigating through a webpage. It will play a sound alerting you to which mode you are in.  If desired, NVDA can speak the mode change rather than use a sound.
+The equivalent of forms mode in NVDA is [focus mode](https://download.nvaccess.org/documentation/userGuide.html#SystemFocus), and it behaves very similar to JAWS, Even switching modes automatically when navigating through a webpage. It will play a sound alerting you to which mode you are in.  If desired, NVDA can speak the mode change rather than use a sound.
 
-Details about Focus Mode can be found in the user guide.
+Details about Focus Mode can be found in the [user guide](https://download.nvaccess.org/documentation/userGuide.html#SystemFocus).
 
 ## Place Markers
 
-There is an add-on for NVDA called "Place Markers".  The [Place Markers GitHub page](https://github.com/nvdaes/placeMarkers) describes it as "used for saving and searching specific text strings or placemarkers. It can be used on web pages or documents in NVDA's browse mode. It can also be used for saving or searching strings of text in multi-line controls; in this case, if it's not possible to update the caret, the corresponding string will be copied to the clipboard, so that it can be searched using other tools. The plugin saves the specified strings and placemarkers to files whose name is based on the title and URL of the current document."
+There is an add-on for NVDA called "Place Markers".  The [Place Markers add-on](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2026.1.1&addonId=placeMarkers) describes it as "used for saving and searching specific text strings or placemarkers. It can be used on web pages or documents in NVDA's browse mode. It can also be used for saving or searching strings of text in multi-line controls; in this case, if it's not possible to update the caret, the corresponding string will be copied to the clipboard, so that it can be searched using other tools. The plugin saves the specified strings and placemarkers to files whose name is based on the title and URL of the current document."
 
 The keys are different to those in the Jaws feature, but can be changed with [NVDA's Input Gestures](#keyboard-manager--navigation-quick-key-manager--input-gestures).  Some keys include:
 
