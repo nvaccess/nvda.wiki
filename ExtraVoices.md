@@ -171,6 +171,9 @@ Upon installing the add-on and restarting NVDA, the add-on will ask you to downl
 You can also open the voice manager from NVDA's main menu.
 For more information and to download the latest version, please visit the [Sonata NVDA releases page](https://github.com/mush42/sonata-nvda/releases/latest). You will need to locate and download the .nvda-addon file from this page.
 
+EDIT: <EM>May 2026</EM>
+[Musharraf advised that he is not able to continue](https://fosstodon.org/@FreakyFwoof@universeodon.com/116611632847517074) maintaining the add-on.  As an interim measure, user Andre Louis created a package of the [Piper voices which work with NVDA 2026.1](https://3.onj.me/piper/).  If anyone is able to create a full fork to continue updating this into the future, (please do let Andre know](https://fosstodon.org/@FreakyFwoof@universeodon.com/116611219836799366)
+
 ## Legacy voices
 The following voices are no longer supported and do not work with the current version of NVDA. The last known NVDA version each worked with is listed (where known).
 
