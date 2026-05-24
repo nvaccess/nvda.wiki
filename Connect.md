@@ -61,7 +61,7 @@ The web resources mentioned in the following list are published independently; t
     * Danish Email list: http://www.freelists.org/list/nvdadk
     * Danish NVDA Facebook group: https://www.facebook.com/groups/925586388266758
  * Dutch:
-    * Dutch website: https://www.nvda-nl.org
+    * Dutch NVDA news: https://artin.net/categories/nvda/
     * Dutch mailinglist: https://groups.io/g/nvdadutch or send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
  * Finnish: http://groups.yahoo.com/group/nvda-finland
  * French:
