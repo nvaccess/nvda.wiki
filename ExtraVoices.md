@@ -2,7 +2,7 @@
 
 Jump directly to [commercial](#commercial), [free](#free) or [legacy](#legacy) options.
 
-NVDA uses the Windows OneCore Voices by default. These are natural sounding voices which are included with Windows 10. Install other Windows OneCore Voices from within Windows settings. On the "Speech settings" page, activate the "Add Voices" button, and select a language to install. A list of voices is available from: [Microsoft's supported languages and Voices](https://support.microsoft.com/en-au/help/22805/windows-10-supported-narrator-languages-voices) page.
+NVDA uses the Windows OneCore Voices by default. These are natural sounding voices which are included with Windows 10. Install other Windows OneCore Voices from within Windows settings. On the "Speech settings" page, activate the "Add Voices" button, and select a language to install. A list of voices is available from: [Microsoft's supported languages and Voices](https://support.microsoft.com/en-au/help/22805/windows-10-supported-narrator-languages-voices) page.  To install new Windows OneCore voices, please refer to the steps in [this In-Process blog post on installing new voices](https://www.nvaccess.org/post/in-process-14th-january-2021/#OneCore).
 
 NVDA also comes packaged with a speech synthesizer called [eSpeak-NG](https://github.com/espeak-ng/espeak-ng). It is very responsive and has the ability to speak in over 120 languages and dialects. eSpeak-NG is understandable at fast rates, and is very tiny. As it comes bundled with NVDA, it will be available on any system you choose to run NVDA.
 
