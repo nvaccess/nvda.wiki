@@ -108,4 +108,7 @@ The web resources mentioned in the following list are published independently; t
  * Ukrainian:
     * Telegram channel with the publication of addons translated into Ukrainian and news about new versions in Ukrainian: [https://t.me/nvdaukr](https://t.me/nvdaukr)
     * Telegram group to discuss any questions about NVDA: [https://t.me/nvdaukrchat](https://t.me/nvdaukrchat)
-
+ * Vietnamese:
+    * NVDA Vietnam Community Website: [nvda.vn](https://nvda.vn/)
+    * NVDA Vietnam Support Group on Telegram: [t.me/nvdavietnam](htpps://t.me/nvdavietnam)
+    * NVDA Vietnam Community on Facebook: [facebook.com/groups/nvdavietnam](https://www.facebook.com/groups/nvdavietnam)
