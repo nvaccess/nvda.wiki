@@ -17,6 +17,8 @@ NVDA uses "Desktop" keyboard layout by default.  This layout uses the number pad
 
 Selecting the laptop keyboard layout does not automatically set the Caps Lock key to act as the NVDA modifier key.  Keyboard layout and NVDA key can be set independently from NVDA's keyboard settings.  Checkboxes are provided to select caps lock, numpad insert, or extended insert.  Any combination of these keys can be selected regardless of the keyboard layout selected.  Press NVDA+control+k to open NVDA's keyboard layout settings.
 
+Laptop mode was originally designed for keyboards without a number pad.  If using laptop keyboard layout on a keyboard with a number pad, the number pad keys are still bound to desktop keystrokes.  The [Numpad Nav Mode add-on](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2026.2.0&addonId=numpadNavMode) allows switching the number pad between NVDA navigation functionality and Windows numpad functions with numlock off.
+
 ## Getting Started With NVDA
 
 The [NVDA User Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html) contains all NVDA commands.  It also includes a '[Quick Start Guide](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#NVDAQuickStartGuide)" to downloading, setting up and running NVDA.  Here are some basic commands which are used frequently.  All commands are configurable, so these are the default keystrokes for these functions.  As noted previously, your NVDA key can be either insert or caps lock.
@@ -60,6 +62,8 @@ Keep this in mind the next time you're editing text while using NVDA and find yo
 NVDA includes many "[Single Letter Navigation](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#SingleLetterNavigation)" keys.  These include H for the next heading, T for the next Table, D for the next Landmark (what Jaws calls a "Region").  Hold SHIFT with the letter to jump back to the previous element of that type.  Note that NVDA stops when it gets to the last element of a given type on the page, and reports, for instance, "No next heading".  To make these single letter commands "Wrap" similar to Jaws, use the "[Screen Wrapping for NVDA](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2026.1.1&addonId=screenWrapping)" add-on, available in the NVDA add-on store.  See the section titled "Scripts" for information about NVDA add-ons.
 
 NVDA includes some [navigation commands which are not assigned a keystroke](https://www.nvaccess.org/files/nvda/documentation/userGuide.html#OtherNavigationCommands) by default.  Jumping between "Articles" on a web page, which is assigned o and shift+o in Jaws, is not assigned a keystroke in NVDA by default.  Assign a keystroke using Input Gestures (next topic).
+
+NVDA does not report a summary of elements when a page loads.  The [Page Reporter](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2026.2.0&addonId=pageReporter&searchQuery=web+summary) add-on provides similar functionality, if desired.
 
 ## Keyboard Manager / Navigation Quick Key Manager / Input Gestures
 
@@ -195,6 +199,10 @@ Like JAWS, scripts can be added to NVDA to provide support for other application
 These add-ons include a few that emulate JAWS features not currently present in NVDA such as a system tray list, virtualise window function and ability to append text to clipboard. Scripts for popular applications such as GoldWave are also available. The user guide has details on installing add-ons, and you can read help documentation that comes with each add-on to learn more about how to use the add-on.
 
 There is an [NVDA Developer Guide](https://www.nvaccess.org/files/nvda/documentation/developerGuide.html) with information on how to create add-ons.
+
+## Useful Add-ons
+
+NVDA has many useful add-ons which can change the way NVDA behaves.  These can be found by searching in the "[Add-on store](https://download.nvaccess.org/documentation/userGuide.html#Addons)".  Some have been listed through this document which users have made specifically to provide similar functionality to Jaws.  A [search for "Jaws" on the add-on store](https://addonstore.nvaccess.org/?language=en&apiVersion=2026.2.0&channel=stable&searchQuery=jaws) (link to the web interface) finds others which may be of interest when switching from Jaws.  For instance [Window State](https://addonstore.nvaccess.org/?channel=stable&language=en&apiVersion=2026.2.0&addonId=windowState): "Adds a command to announce the state of the current foreground window (maximized, restored, minimized, or snapped to a side or quarter of the screen). Optionally appends the window state to NVDA+T like JAWS does."
 
 ## Screen Shade
 
