@@ -40,7 +40,7 @@ Note:
 
 The web resources mentioned in the following list are published independently; that's to say, they are written entirely by NVDA community around the world and thus the information/opinions expressed may not be the same as that held by NV Access.
 
- * Arabic:
+### Arabic
     * Arabic website: https://www.nvda-ar.org
     * Arabic discussion list: https://groups.io/g/nvda-ar
 
@@ -48,61 +48,71 @@ The web resources mentioned in the following list are published independently; t
     * Arabic language Algerian Telegram group: https://t.me/ultech_ar
     * As well as an English language Algerian Telegram group: https://t.me/ultechi12
 
- * Brazillian Portuguese: https://nvda.com.br/
- * Chinese (Simplified): NVDA Simplified Chinese website: http://www.nvdacn.com The official website of NVDA China Mainland. 
+### Brazillian Portuguese
+    * Brazillian website: https://nvda.com.br/
+### Chinese
+    * NVDA Simplified Chinese website: http://www.nvdacn.com The official website of NVDA China Mainland. 
  It provides the latest tutorials on NVDA Simplified Chinese news and plugins.
- * Czech/Slovak Blog: http://nvda-project.cz
- * Danish:
+### Czech/Slovak
+    * Blog: http://nvda-project.cz
+### Danish
     * Danish website: https://www.nvda.dk
     * Danish Email list: http://www.freelists.org/list/nvdadk
     * Danish NVDA Facebook group: https://www.facebook.com/groups/925586388266758
- * Dutch:
+### Dutch
     * Dutch NVDA news: https://artin.net/categories/nvda/
     * Dutch mailinglist: https://groups.io/g/nvdadutch or send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
- * French:
+### French
     * French website: http://www.nvda.fr
     * French E-mail List: to subscribe, send a blank e-mail to [nvda-fr+subscribe@groups.io](mailto:nvda-fr+subscribe@groups.io) and reply to the received message.
- * German:
+### German
     * German Facebook group: https://www.facebook.com/groups/1899444343635975/?fref=nf
     * German Email List: to subscribe, send a blank email to nvda-german-subscribe@ml4free.de with "subscribe" in the subject line.
- * Greek (both general accessibility groups so topics other than NVDA may be discussed):
+### Greek
+    (these general accessibility groups so topics other than NVDA may be discussed, but they do have a heavy focus on NVDA):
     * Τεχνολογία και προσβασιμότητα technology and accessibility (Facebook): https://www.facebook.com/groups/technology.and.accessibility/
     * Τεχνολογία και προσβασιμότητα technology and accessibility (Email): http://lists.playfm.gr/mailman/listinfo/mirasou
     * Ψηφιακή προσβασιμότητα digital accessibility (Facebook): https://www.facebook.com/groups/588621864625675/
- * Hebrew:
+### Hebrew
     * Hebrew website: https://nvaccess.org.il/
- * Hungarian:
+### Hungarian
     * Hungarian website: http://www.nvda.hu
     * Hungarian Email List: http://nvda.hu/mailman/listinfo/lista_nvda.hu
- * Italian: http://www.nvda.it
- * Japanese:
+### Italian
+    * Website: http://www.nvda.it
+### Japanese
     * Japanese website: http://www.nvda.jp/
     * Japanese mailing list: Send a blank message to nvda-japanese-users+subscribe@googlegroups.com with subscribe as the subject line.
- * Kazakh
+### Kazakh
     * Kazakhstani Telegram channel for receiving news about new versions of NVDA and news from the NV Access website: [t.me/nvdakz](http://t.me/nvdakz)
     * Telegram group where Kazakh users can ask their questions and get help: [t.me/nvdakzchat](http://t.me/nvdakzchat)
- * Korean users forum on Facebook: https://www.facebook.com/groups/nvdakr
- * Polish: http://www.nvda.pl
- * Portuguese mailing list: to subscribe, send a blank email to nvdaemportugues+subscribe@googlegroups.com. Note that this list was formerly on Yahoo Groups.
- * Romanian:
+### Korean
+    * Korean users forum on Facebook: https://www.facebook.com/groups/nvdakr
+### Polish
+    * Website: http://www.nvda.pl
+### Portuguese
+    * Mailing list: to subscribe, send a blank email to nvdaemportugues+subscribe@googlegroups.com. Note that this list was formerly on Yahoo Groups.
+### Romanian
     * Romanian website: http://www.nvda.ro
     * Romanian mailing list: To subscribe, send an e-mail to NVDA-romanian-comunity+subscribe@googlegroups.com or you can access the link https://groups.google.com/forum/#!forum/nvda-romanian-comunity to subscribe via web.
     * Romanian [facebook group](https://m.facebook.com/groups/1303967403023597?refid=46&sld=eyJzZWFyY2hfc2lkIjoiZTI4MjQ1OGI0NTIzZDIxNjk4ZDczZDU4Y2JkZjc5MGEiLCJxdWVyeSI6ImNvbXVuaXRhdGVhIHJvbVx1MDBlMm5lYXNjXHUwMTAzIE5WREEiLCJzZWFyY2hfdHlwZSI6IlNlYXJjaCIsInNlcXVlbmNlX2lkIjozMDA1NjM1NjIsInBhZ2VfbnVtYmVyIjoxLCJmaWx0ZXJfdHlwZSI6IlNlYXJjaCIsImVudF9pZCI6MTMwMzk2NzQwMzAyMzU5NywicG9zaXRpb24iOjAsInJlc3VsdF90eXBlIjo2OX0%3D)
- * Russian mailing list: To subscribe, send a blank email to nvda-rus-subscribe@tiflo.info and reply to the received message.
- * Spanish community (two different teams):
+### Russian
+    * mailing list: To subscribe, send a blank email to nvda-rus-subscribe@tiflo.info and reply to the received message.
+### Spanish
+    (two different community teams):
     * NVDA en español (owner: [@nvda-es](https://github.com/nvda-es))
         * Spanish website: https://nvda.es
         * Spanish mailing list: To subscribe, send a blank e-mail to nvda-es+subscribe@googlegroups.com
     * Comunidad hispanohablante de NVDA (owner: [@nvdaes](https://github.com/nvdaes))
         * Spanish website: https://nvdaes.github.io
         * Spanish mailing list: To subscribe, send a blank e-mail to lista+subscribe@nvdaes.groups.io
- * Turkish:
+### Turkish
     * NVDA Turkey Web page: https://nvdatr.com/
     * Turkish Mailing list Groups.io page: https://groups.io/g/NVDATR or to join, send an email to: [NVDATR+subscribe@groups.io](mailto:NVDATR%2Bsubscribe@groups.io)
- * Ukrainian:
+### Ukrainian
     * Telegram channel with the publication of addons translated into Ukrainian and news about new versions in Ukrainian: [https://t.me/nvdaukr](https://t.me/nvdaukr)
     * Telegram group to discuss any questions about NVDA: [https://t.me/nvdaukrchat](https://t.me/nvdaukrchat)
- * Vietnamese:
+### Vietnamese
     * NVDA Vietnam Community Website: [nvda.vn](https://nvda.vn/)
     * NVDA Vietnam Support Group on Telegram: [t.me/nvdavietnam](https://t.me/nvdavietnam)
     * NVDA Vietnam Community on Facebook: [facebook.com/groups/nvdavietnam](https://www.facebook.com/groups/nvdavietnam)
