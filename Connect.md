@@ -85,7 +85,7 @@ The web resources mentioned in the following list are published independently; t
 
 ### Greek
 
-    (these general accessibility groups so topics other than NVDA may be discussed, but they do have a heavy focus on NVDA):
+(these general accessibility groups so topics other than NVDA may be discussed, but they do have a heavy focus on NVDA):
   * Τεχνολογία και προσβασιμότητα technology and accessibility (Facebook): https://www.facebook.com/groups/technology.and.accessibility/
   * Τεχνολογία και προσβασιμότητα technology and accessibility (Email): http://lists.playfm.gr/mailman/listinfo/mirasou
   * Ψηφιακή προσβασιμότητα digital accessibility (Facebook): https://www.facebook.com/groups/588621864625675/
@@ -137,7 +137,7 @@ The web resources mentioned in the following list are published independently; t
 
 ### Spanish
 
-    (two different community teams):
+(two different community teams):
   * NVDA en español (owner: [@nvda-es](https://github.com/nvda-es))
       * Spanish website: https://nvda.es
       * Spanish mailing list: To subscribe, send a blank e-mail to nvda-es+subscribe@googlegroups.com
