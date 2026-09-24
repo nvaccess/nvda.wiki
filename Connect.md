@@ -41,12 +41,13 @@ Note:
 The web resources mentioned in the following list are published independently; that's to say, they are written entirely by NVDA community around the world and thus the information/opinions expressed may not be the same as that held by NV Access.
 
 ### Arabic
-    * Arabic website: https://www.nvda-ar.org
-    * Arabic discussion list: https://groups.io/g/nvda-ar
 
-      Algerian organisation [UnseenLight](https://unseenlight.ct.ws/) runs several telegram groups:
-    * Arabic language Algerian Telegram group: https://t.me/ultech_ar
-    * As well as an English language Algerian Telegram group: https://t.me/ultechi12
+  * Arabic website: https://www.nvda-ar.org
+  * Arabic discussion list: https://groups.io/g/nvda-ar
+
+    Algerian organisation [UnseenLight](https://unseenlight.ct.ws/) runs several telegram groups:
+  * Arabic language Algerian Telegram group: https://t.me/ultech_ar
+  * As well as an English language Algerian Telegram group: https://t.me/ultechi12
 
 ### Brazillian Portuguese
     * Brazillian website: https://nvda.com.br/
