@@ -44,8 +44,12 @@ This section will be moved to the NVDA repository as a priority
 * [Debugging Braille Display Drivers](https://github.com/nvaccess/nvda/wiki/DebuggingBrailleDisplayDrivers)
 
 ## Projects
+
+* [Magnifier](https://github.com/nvaccess/nvda/wiki/Magnifier)
 * [Improving the console experience with UI Automation](https://github.com/nvaccess/nvda/wiki/Improving-the-console-experience-with-UI-Automation)
+
 ## Projects (Archived)
+
 * [GSOC 2019 Ideas List](https://github.com/nvaccess/nvda/wiki/GSOC-2019-Ideas-List)
 * [GSOC 2020 Ideas List](https://github.com/nvaccess/nvda/wiki/GSOC-2020-Ideas-List)
 * [nvda Py3 upgrade](https://github.com/nvaccess/nvda/wiki/nvdaPy3)
