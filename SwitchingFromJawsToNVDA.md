@@ -139,6 +139,8 @@ For users who prefer the way the JAWS cursor navigates in dialogs, using the up 
 2. Press NVDA+Numpad 7 (Laptop: NVDA+Page up) to switch to screen review mode.
 3. Press Numpad 7 (Laptop: NVDA+up arrow) and Numpad 9 (Laptop: NVDA+down arrow) to move line by line through the screen.
 
+In other programs, like Notepad, the regular arrows, or the object review mode offers better line-by-line results for reading text using the same keys.
+
 ### Accessing the notification area (system tray)
 
 NVDA does not provide a dialog to access the notification area, as this is accessible natively.  Press WINDOWS+B to access the notification area.  To move between notification area items, either use the arrow keys or press the first letter of an item.  Pressing the spacebar on an icon is the same as left-clicking the mouse.  Pressing enter is the same as double-clicking the left mouse button (there is no distinction between these in Windows 10).  Pressing the applications key or shift+f10 to open the context menu for an item.
