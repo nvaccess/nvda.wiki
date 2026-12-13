@@ -70,7 +70,7 @@ The web resources mentioned in the following list are published independently; t
 
 ### Dutch
 
-  * Dutch NVDA news: https://artin.net/categories/nvda/
+  * Dutch NVDA website: https://www.nvdanl.org
   * Dutch mailinglist: https://groups.io/g/nvdadutch or send a blank email to nvdadutch+subscribe@groups.io and reply to the received message.
 
 ### French
